@@ -105,11 +105,11 @@
       "price": 449,
       "mrp": 499,
       "weight": "spg-061",
-      "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_970422e8-04f7-4d03-948d-9b0fd0e25f76.jpg?v=1773053885",
+      "image": "/assets/variants/spg-061.jpg",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_970422e8-04f7-4d03-948d-9b0fd0e25f76.jpg?v=1773053885",
+        "/assets/variants/spg-061.jpg",
+        "/assets/variants/spg-062.jpg",
         "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/2_7f78b2e2-d9f6-4449-aa58-4f1bb3a4abca.jpg?v=1773053885",
-        "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/061_03.jpg?v=1794219863",
         "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/061_04.jpg?v=1794219863"
       ],
       "rating": 4.8,
@@ -119,31 +119,49 @@
       "variants": [
         {
           "label": "spg-061",
+          "shadeName": "Sage Olive Green",
+          "color": "#aebaae",
+          "image": "/assets/variants/spg-061.jpg",
           "price": 449,
           "mrp": 499
         },
         {
           "label": "spg-062",
+          "shadeName": "Dusty Rose Mauve",
+          "color": "#9d7375",
+          "image": "/assets/variants/spg-062.jpg",
           "price": 449,
           "mrp": 499
         },
         {
           "label": "spg-063",
+          "shadeName": "Eucalyptus Green",
+          "color": "#748773",
+          "image": "/assets/variants/spg-063.jpg",
           "price": 449,
           "mrp": 499
         },
         {
           "label": "spg-064",
+          "shadeName": "Warm Berry Rose",
+          "color": "#b07d83",
+          "image": "/assets/variants/spg-064.jpg",
           "price": 449,
           "mrp": 499
         },
         {
           "label": "spg-065",
+          "shadeName": "Smoky Mauve Plum",
+          "color": "#645362",
+          "image": "/assets/variants/spg-065.jpg",
           "price": 426,
           "mrp": 499
         },
         {
           "label": "spg-066",
+          "shadeName": "Velvet Blackberry",
+          "color": "#3e283b",
+          "image": "/assets/variants/spg-066.jpg",
           "price": 449,
           "mrp": 499
         }
@@ -171,12 +189,14 @@
         {
           "label": "spg-121",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/121-01.jpg?v=1773642902"
         },
         {
           "label": "spg-122",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/122_01.jpg?v=1773642922"
         },
         {
           "label": "spg-123",
@@ -222,12 +242,14 @@
         {
           "label": "spg-133",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/133_01.jpg?v=1773645117"
         },
         {
           "label": "spg-134",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/134_01.jpg?v=1773646696"
         },
         {
           "label": "spg-135",
@@ -273,12 +295,14 @@
         {
           "label": "spg-217",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/217_1.jpg?v=1773817316"
         },
         {
           "label": "spg-218",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/218_1.jpg?v=1773817328"
         },
         {
           "label": "spg-219",
@@ -324,12 +348,14 @@
         {
           "label": "spg-226",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/226_1.jpg?v=1773817473"
         },
         {
           "label": "spg-227",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/227_1_9d5ae15e-2f7b-42d1-a6d5-0497cebea84f.jpg?v=1773819528"
         },
         {
           "label": "spg-228",
@@ -375,12 +401,14 @@
         {
           "label": "spg-229",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/229_1_53bfe9c6-b62d-4842-a2ed-72fc62512e43.jpg?v=1773822353"
         },
         {
           "label": "spg-230",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/230_1.jpg?v=1773825439"
         },
         {
           "label": "spg-231",
@@ -426,12 +454,14 @@
         {
           "label": "spg-237",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/237_1.jpg?v=1773828795"
         },
         {
           "label": "spg-238",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/238_1.jpg?v=1773828805"
         },
         {
           "label": "spg-239",
@@ -467,12 +497,14 @@
         {
           "label": "spg-241",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/241_1.jpg?v=1773830863"
         },
         {
           "label": "spg-242",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/242_1.jpg?v=1773830872"
         },
         {
           "label": "spg-243",
@@ -518,12 +550,14 @@
         {
           "label": "spg-251",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/251_1.jpg?v=1773832055"
         },
         {
           "label": "spg-252",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/252_1.jpg?v=1773832065"
         },
         {
           "label": "spg-253",
@@ -569,12 +603,14 @@
         {
           "label": "spg-260",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/260_1.jpg?v=1773833727"
         },
         {
           "label": "spg-261",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/261_1.jpg?v=1773833737"
         },
         {
           "label": "spg-262",
@@ -620,12 +656,14 @@
         {
           "label": "spg-267",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/267_1.jpg?v=1773834523"
         },
         {
           "label": "spg-268",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/268_1.jpg?v=1773834542"
         },
         {
           "label": "spg-269",
@@ -671,12 +709,14 @@
         {
           "label": "spg-274",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/274_1.jpg?v=1774005860"
         },
         {
           "label": "spg-275",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/275_1.jpg?v=1774005881"
         },
         {
           "label": "spg-276",
@@ -722,12 +762,14 @@
         {
           "label": "spg-280",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/280_1.jpg?v=1774007564"
         },
         {
           "label": "spg-281",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/281_1.jpg?v=1774007574"
         },
         {
           "label": "spg-282",
@@ -768,12 +810,14 @@
         {
           "label": "spg-285",
           "price": 539,
-          "mrp": 559
+          "mrp": 559,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/285_1.jpg?v=1774007933"
         },
         {
           "label": "spg-286",
           "price": 539,
-          "mrp": 559
+          "mrp": 559,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/286_1.jpg?v=1774007941"
         }
       ]
     },
@@ -799,12 +843,14 @@
         {
           "label": "SPG-299",
           "price": 269,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/299_1.jpg?v=1774009684"
         },
         {
           "label": "SPG-300",
           "price": 269,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/300_1.jpg?v=1774009714"
         },
         {
           "label": "SPG-301",
@@ -850,12 +896,14 @@
         {
           "label": "spg-287",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/287_1.jpg?v=1774008413"
         },
         {
           "label": "spg-288",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/288_1.jpg?v=1774009019"
         },
         {
           "label": "spg-289",
@@ -901,12 +949,14 @@
         {
           "label": "SPG-309",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/309_1.jpg?v=1774012747"
         },
         {
           "label": "SPG-310",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/310_1.jpg?v=1774012786"
         },
         {
           "label": "SPG-311",
@@ -952,12 +1002,14 @@
         {
           "label": "spg-317",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/317_1.jpg?v=1774013549"
         },
         {
           "label": "spg-318",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/318_1.jpg?v=1774013938"
         },
         {
           "label": "spg-319",
@@ -1003,12 +1055,14 @@
         {
           "label": "spg-330",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/330_1.jpg?v=1774252572"
         },
         {
           "label": "spg-331",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/331_1.jpg?v=1774252584"
         },
         {
           "label": "spg-332",
@@ -1054,12 +1108,14 @@
         {
           "label": "SPG-343",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/343_01.jpg?v=1774251172"
         },
         {
           "label": "SPG-344",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/344_01.jpg?v=1774251189"
         },
         {
           "label": "SPG-345",
@@ -1105,12 +1161,14 @@
         {
           "label": "SPG-357",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/357.jpg?v=1771414507"
         },
         {
           "label": "SPG-358",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPG-358_4.jpg?v=1771414507"
         },
         {
           "label": "spg-359",
@@ -1156,12 +1214,14 @@
         {
           "label": "SPG-363",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/363_01.jpg?v=1774521198"
         },
         {
           "label": "SPG-364",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/364_01.jpg?v=1774521213"
         },
         {
           "label": "SPG-365",
@@ -1207,12 +1267,14 @@
         {
           "label": "SPG-375",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/375_01.jpg?v=1774522757"
         },
         {
           "label": "SPG-376",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/376_01.jpg?v=1774522779"
         },
         {
           "label": "SPG-377",
@@ -1258,12 +1320,14 @@
         {
           "label": "SPG-387",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/387_01.jpg?v=1774258660"
         },
         {
           "label": "SPG-388",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/388_01.jpg?v=1774258671"
         },
         {
           "label": "SPG-389",
@@ -1309,7 +1373,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/4IN1BASE_0b9870c2-0908-41bc-8f4c-75291fde9e88.jpg?v=1766494277"
         }
       ]
     },
@@ -1335,7 +1400,8 @@
         {
           "label": "1 Unit",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPPR.jpg?v=1766489473"
         }
       ]
     },
@@ -1361,7 +1427,8 @@
         {
           "label": "1 Unit",
           "price": 284,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_4186d98f-3aa3-48cb-b612-a682deb173c1.jpg?v=1766489709"
         }
       ]
     },
@@ -1387,7 +1454,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/01_273d58d8-aacb-470b-a44b-6797013e2a3c.jpg?v=1774338643"
         }
       ]
     },
@@ -1413,7 +1481,8 @@
         {
           "label": "1 Unit",
           "price": 2849,
-          "mrp": 2999
+          "mrp": 2999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/WhatsApp_Image_2026-03-05_at_12.33.04_PM.jpg?v=1772694667"
         }
       ]
     },
@@ -1439,7 +1508,8 @@
         {
           "label": "1 Unit",
           "price": 3324,
-          "mrp": 3499
+          "mrp": 3499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPPRINCES.jpg?v=1766488198"
         }
       ]
     },
@@ -1501,7 +1571,8 @@
         {
           "label": "1 Unit",
           "price": 2374,
-          "mrp": 2499
+          "mrp": 2499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPFINGRERING.jpg?v=1766491977"
         }
       ]
     },
@@ -1527,7 +1598,8 @@
         {
           "label": "1 Unit",
           "price": 427,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/HALFCOVERNATURAL-6.jpg?v=1766484994"
         }
       ]
     },
@@ -1553,7 +1625,8 @@
         {
           "label": "1 Unit",
           "price": 449,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/LDJ001-NATURAL-6.jpg?v=1766485034"
         }
       ]
     },
@@ -1579,7 +1652,8 @@
         {
           "label": "1 Unit",
           "price": 404,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/S-ROUNDNATURAL-1.jpg?v=1766485079"
         }
       ]
     },
@@ -1605,7 +1679,8 @@
         {
           "label": "1 Unit",
           "price": 4749,
-          "mrp": 4999
+          "mrp": 4999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/Shills_Professional_UV_LED_Nail_Lamp_1.png?v=1795065630"
         }
       ]
     },
@@ -1631,7 +1706,8 @@
         {
           "label": "1 Unit",
           "price": 249,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/Pink_crystal_dual-ended_nail_art_picker.png?v=1795002764"
         }
       ]
     },
@@ -1657,7 +1733,8 @@
         {
           "label": "Unicorn Dusting Brush NHD-01 / NAIL ART / NAIL ART BRUSH",
           "price": 427,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/NHD-01.jpg?v=1766485609"
         },
         {
           "label": "Unicorn Dusitng Brush White-NHD-03 / NAIL ART / NAIL ART BRUSH",
@@ -1693,7 +1770,8 @@
         {
           "label": "1 Unit",
           "price": 2522,
-          "mrp": 2803
+          "mrp": 2803,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SMART2.0-T2-72W_6.jpg?v=1766485731"
         }
       ]
     },
@@ -1719,7 +1797,8 @@
         {
           "label": "1 Unit",
           "price": 2655,
-          "mrp": 2950
+          "mrp": 2950,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPSATLING_6.jpg?v=1766486054"
         }
       ]
     },
@@ -1745,7 +1824,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/6_75010bed-d886-43f0-8e17-95303080d091.jpg?v=1766485888"
         }
       ]
     },
@@ -1771,7 +1851,8 @@
         {
           "label": "1 Unit",
           "price": 549,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/PT24-NATURAL-1.jpg?v=1766485472"
         }
       ]
     },
@@ -1797,7 +1878,8 @@
         {
           "label": "1 Unit",
           "price": 522,
-          "mrp": 550
+          "mrp": 550,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SOFT_3D_GEL_430x_5ed9aac7-b264-4c02-a398-04bb955fc687.jpg?v=1766486087"
         }
       ]
     },
@@ -1823,7 +1905,8 @@
         {
           "label": "1 Unit",
           "price": 2699,
-          "mrp": 2999
+          "mrp": 2999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPSIGNATURE.jpg?v=1766486389"
         }
       ]
     },
@@ -1849,7 +1932,8 @@
         {
           "label": "1 Unit",
           "price": 664,
-          "mrp": 699
+          "mrp": 699,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/ChatGPT_Image_Jan_14_2026_06_24_55_PM.png?v=1768395446"
         }
       ]
     },
@@ -1875,7 +1959,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/RUBBERMATTETOPCOAT.jpg?v=1774338766"
         }
       ]
     },
@@ -1901,7 +1986,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_5b9ed5a4-136d-44b0-bae0-334aadfd8c41.jpg?v=1766486652"
         }
       ]
     },
@@ -1927,7 +2013,8 @@
         {
           "label": "spn687",
           "price": 202,
-          "mrp": 225
+          "mrp": 225,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/687.jpg?v=1774606300"
         },
         {
           "label": "spn688",
@@ -1968,7 +2055,8 @@
         {
           "label": "1 Unit",
           "price": 404,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/ALMONDNATURAL_35cc1d91-84d3-45ca-a290-c087accc2423.jpg?v=1766488727"
         }
       ]
     },
@@ -1994,7 +2082,8 @@
         {
           "label": "1 Unit",
           "price": 449,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/S-OVALNATURAL-1.jpg?v=1766485051"
         }
       ]
     },
@@ -2020,7 +2109,8 @@
         {
           "label": "1 Unit",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/TOENAILSNATURAL.jpg?v=1766488649"
         }
       ]
     },
@@ -2046,7 +2136,8 @@
         {
           "label": "1 Unit",
           "price": 426,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/T-SHAPECLEAR-6.jpg?v=1766482344"
         }
       ]
     },
@@ -2072,7 +2163,8 @@
         {
           "label": "1 Unit",
           "price": 426,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/T-SHAPENATURAL-6.jpg?v=1766482315"
         }
       ]
     },
@@ -2098,7 +2190,8 @@
         {
           "label": "1 Unit",
           "price": 426,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/STILETTOTIPS_2.png?v=1783332669"
         }
       ]
     },
@@ -2124,7 +2217,8 @@
         {
           "label": "1 Unit",
           "price": 426,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/S-ROUNDCLEAR-1.jpg?v=1766498358"
         }
       ]
     },
@@ -2150,7 +2244,8 @@
         {
           "label": "1 Unit",
           "price": 426,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/S-BALLETCLEAR-1.jpg?v=1766498311"
         }
       ]
     },
@@ -2176,7 +2271,8 @@
         {
           "label": "1 Unit",
           "price": 426,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/S-OVALCLEAR-1.jpg?v=1766498327"
         }
       ]
     },
@@ -2202,7 +2298,8 @@
         {
           "label": "1 Unit",
           "price": 426,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/TOENAILSCLEAR_6.jpg?v=1766482284"
         }
       ]
     },
@@ -2228,7 +2325,8 @@
         {
           "label": "1 Unit",
           "price": 404,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/OVALCLEAR-1.jpg?v=1766488703"
         }
       ]
     },
@@ -2254,7 +2352,8 @@
         {
           "label": "1 Unit",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/STILETTOTIPS.png?v=1783332617"
         }
       ]
     },
@@ -2280,7 +2379,8 @@
         {
           "label": "1 Unit",
           "price": 427,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/FULLCOVER-CLEAR-6.jpg?v=1766484982"
         }
       ]
     },
@@ -2306,7 +2406,8 @@
         {
           "label": "1 Unit",
           "price": 404,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/ALMONDCLEAR-1.jpg?v=1766488736"
         }
       ]
     },
@@ -2363,7 +2464,8 @@
         {
           "label": "1 Unit",
           "price": 426,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/FRENCHCLEAR-1.jpg?v=1766498196"
         }
       ]
     },
@@ -2389,7 +2491,8 @@
         {
           "label": "1 Unit",
           "price": 427,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/FRENCHPOINT-6.jpg?v=1766484970"
         }
       ]
     },
@@ -2415,7 +2518,8 @@
         {
           "label": "1 Unit",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/2_1e457378-1f39-436a-a934-a54ea4b6ec9e.jpg?v=1775475043"
         }
       ]
     },
@@ -2441,7 +2545,8 @@
         {
           "label": "1 Unit",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/2_43aa24d7-4f64-4e7b-bfc2-1d87feb8e261.jpg?v=1775475152"
         }
       ]
     },
@@ -2467,7 +2572,8 @@
         {
           "label": "1 Unit",
           "price": 719,
-          "mrp": 799
+          "mrp": 799,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/2_cafd0c3c-99bd-45a6-8ee4-8f163dd22cbf.jpg?v=1775475249"
         }
       ]
     },
@@ -2493,7 +2599,8 @@
         {
           "label": "1 Unit",
           "price": 719,
-          "mrp": 799
+          "mrp": 799,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/2_d8d42db8-1bb6-4164-ad38-9c12711e701c.jpg?v=1775485390"
         }
       ]
     },
@@ -2519,7 +2626,8 @@
         {
           "label": "1 Unit",
           "price": 404,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/2_d4274707-4e06-4fc2-94c2-3ae6eca2eb76.jpg?v=1775474927"
         }
       ]
     },
@@ -2545,7 +2653,8 @@
         {
           "label": "1 Unit",
           "price": 202,
-          "mrp": 225
+          "mrp": 225,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/PT-26.jpg?v=1766488433"
         }
       ]
     },
@@ -2571,7 +2680,8 @@
         {
           "label": "1 Unit",
           "price": 989,
-          "mrp": 1099
+          "mrp": 1099,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/MaximumAdhesion_2.png?v=1783071442"
         }
       ]
     },
@@ -2597,7 +2707,8 @@
         {
           "label": "1 Unit",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPSL.jpg?v=1766486246"
         }
       ]
     },
@@ -2623,7 +2734,8 @@
         {
           "label": "1 Unit",
           "price": 202,
-          "mrp": 225
+          "mrp": 225,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPPB.jpg?v=1766488502"
         }
       ]
     },
@@ -2649,7 +2761,8 @@
         {
           "label": "1 Unit",
           "price": 809,
-          "mrp": 899
+          "mrp": 899,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-1246.jpg?v=1766496250"
         }
       ]
     },
@@ -2675,7 +2788,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPGCS.jpg?v=1766496196"
         }
       ]
     },
@@ -2701,7 +2815,8 @@
         {
           "label": "1 Unit",
           "price": 3134,
-          "mrp": 3299
+          "mrp": 3299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-21096_6.jpg?v=1766482254"
         }
       ]
     },
@@ -2814,7 +2929,8 @@
         {
           "label": "1 Unit",
           "price": 522,
-          "mrp": 550
+          "mrp": 550,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/01_3.jpg?v=1791981820"
         }
       ]
     },
@@ -2840,7 +2956,8 @@
         {
           "label": "1 Unit",
           "price": 179,
-          "mrp": 199
+          "mrp": 199,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-6634_1.jpg?v=1766488468"
         }
       ]
     },
@@ -2865,7 +2982,8 @@
         {
           "label": "1 Unit",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPSG_430x_ef1bcbe3-e1d2-4a21-9fb4-9494a880ca93.jpg?v=1766485923"
         }
       ]
     },
@@ -2891,7 +3009,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_2cd9b4fc-0a0f-45c1-8d3d-6f55c89f8205.jpg?v=1766489860"
         }
       ]
     },
@@ -2948,7 +3067,8 @@
         {
           "label": "1 Unit",
           "price": 949,
-          "mrp": 999
+          "mrp": 999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/EMA-1.jpg?v=1766492409"
         }
       ]
     },
@@ -3010,22 +3130,26 @@
         {
           "label": "Tweezer 1",
           "price": 699,
-          "mrp": 699
+          "mrp": 699,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/ELT-01.jpg?v=1766500941"
         },
         {
           "label": "Tweezer 2",
           "price": 699,
-          "mrp": 699
+          "mrp": 699,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/ELT-01.jpg?v=1766500941"
         },
         {
           "label": "Tweezer 3",
           "price": 699,
-          "mrp": 699
+          "mrp": 699,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/ELT-03.jpg?v=1766500943"
         },
         {
           "label": "Tweezer 4",
           "price": 699,
-          "mrp": 699
+          "mrp": 699,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/ELT-01.jpg?v=1766500941"
         }
       ]
     },
@@ -3051,7 +3175,8 @@
         {
           "label": "1 Unit",
           "price": 1449,
-          "mrp": 1698
+          "mrp": 1698,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_089bcd2f-e005-43f7-8470-1e76045e6444.jpg?v=1781004396"
         }
       ]
     },
@@ -3077,7 +3202,8 @@
         {
           "label": "1 Unit",
           "price": 404,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/Shills_Pink_Builder_Gel_Jar.png?v=1794483988"
         }
       ]
     },
@@ -3103,7 +3229,8 @@
         {
           "label": "1 Unit",
           "price": 629,
-          "mrp": 699
+          "mrp": 699,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/BuilderColorGel30gCoffee-SPN-1212_01.jpg?v=1792574145"
         }
       ]
     },
@@ -3129,7 +3256,8 @@
         {
           "label": "BIAB 01",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/Milky_White_BIAB_Gel_Polish_Swatch_1.png?v=1794910115"
         },
         {
           "label": "BIAB 02",
@@ -3139,12 +3267,14 @@
         {
           "label": "BIAB 04",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470833149_4_70b8b060-a15d-49b9-aa8b-cbaa85e29524.jpg?v=1794836795"
         },
         {
           "label": "BIAB 11",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/Milky_White_BIAB_Gel_Polish_Swatch_1.png?v=1794910115"
         },
         {
           "label": "BIAB 22",
@@ -3180,27 +3310,32 @@
         {
           "label": "Clear 30ml",
           "price": 629,
-          "mrp": 699
+          "mrp": 699,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470800578_2.jpg?v=1795173067"
         },
         {
           "label": "White 30ml",
           "price": 629,
-          "mrp": 699
+          "mrp": 699,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470800578_2.jpg?v=1795173067"
         },
         {
           "label": "Pink 30ml",
           "price": 629,
-          "mrp": 699
+          "mrp": 699,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470800578_2.jpg?v=1795173067"
         },
         {
           "label": "Nude 30ml",
           "price": 629,
-          "mrp": 699
+          "mrp": 699,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470800578_2.jpg?v=1795173067"
         },
         {
           "label": "Peach 30ml",
           "price": 629,
-          "mrp": 699
+          "mrp": 699,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470800578_2.jpg?v=1795173067"
         }
       ]
     },
@@ -3269,7 +3404,8 @@
         {
           "label": "1 Unit",
           "price": 5699,
-          "mrp": 5999
+          "mrp": 5999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-21056.jpg?v=1766498171"
         }
       ]
     },
@@ -3295,7 +3431,8 @@
         {
           "label": "1 Unit",
           "price": 2993,
-          "mrp": 3150
+          "mrp": 3150,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470840550_1.jpg?v=1793268691"
         }
       ]
     },
@@ -3318,7 +3455,8 @@
         {
           "label": "1 Unit",
           "price": 2374,
-          "mrp": 2499
+          "mrp": 2499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/Untitleddesign_91.png?v=1770096882"
         }
       ]
     },
@@ -3341,7 +3479,8 @@
         {
           "label": "1 Unit",
           "price": 2993,
-          "mrp": 3150
+          "mrp": 3150,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-3143_430x_3a94e3d2-f409-43d3-bf55-5ad44dcda62e.jpg?v=1766492357"
         }
       ]
     },
@@ -3367,7 +3506,8 @@
         {
           "label": "1 Unit",
           "price": 899,
-          "mrp": 999
+          "mrp": 999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/LEGEND-48W.jpg?v=1766486518"
         }
       ]
     },
@@ -3391,7 +3531,8 @@
         {
           "label": "1 Unit",
           "price": 2803,
-          "mrp": 2950
+          "mrp": 2950,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/GAL-3137_2.jpg?v=1766491508"
         }
       ]
     },
@@ -3417,7 +3558,8 @@
         {
           "label": "1 Unit",
           "price": 2374,
-          "mrp": 2499
+          "mrp": 2499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPDIVINE_3f144f00-001b-4b6a-9216-4daf5a9c55c2.jpg?v=1766492556"
         }
       ]
     },
@@ -3443,7 +3585,8 @@
         {
           "label": "1 Unit",
           "price": 2184,
-          "mrp": 2299
+          "mrp": 2299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPDIAMOND.jpg?v=1766492636"
         }
       ]
     },
@@ -3469,7 +3612,8 @@
         {
           "label": "1 Unit",
           "price": 3509,
-          "mrp": 3899
+          "mrp": 3899,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/WhatsApp_Image_2026-03-05_at_12.33.04_PM_1.jpg?v=1772694646"
         }
       ]
     },
@@ -3495,7 +3639,8 @@
         {
           "label": "1 Unit",
           "price": 3704,
-          "mrp": 3899
+          "mrp": 3899,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPC-988-1.jpg?v=1766494212"
         }
       ]
     },
@@ -3521,7 +3666,8 @@
         {
           "label": "1 Unit",
           "price": 1899,
-          "mrp": 1999
+          "mrp": 1999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/A462-Photoroom_6.png?v=1766511950"
         }
       ]
     },
@@ -3545,7 +3691,8 @@
         {
           "label": "1 Unit",
           "price": 525,
-          "mrp": 699
+          "mrp": 699,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/ChatGPTImageJun4_2026_01_03_34PM.png?v=1780558548"
         }
       ]
     },
@@ -3571,7 +3718,8 @@
         {
           "label": "1 Unit",
           "price": 4049,
-          "mrp": 4499
+          "mrp": 4499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/Pollex.png?v=1789636993"
         }
       ]
     },
@@ -3597,7 +3745,8 @@
         {
           "label": "1 Unit",
           "price": 4499,
-          "mrp": 4999
+          "mrp": 4999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/ChatGPTImageSep26_2026_06_14_54PM.png?v=1790427061"
         }
       ]
     },
@@ -3623,7 +3772,8 @@
         {
           "label": "1 Unit",
           "price": 5399,
-          "mrp": 5999
+          "mrp": 5999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/ChatGPTImageSep26_2026_05_49_04PM_a3f4a12c-b9b0-44ab-8f7d-3a306c9a50c4.png?v=1790426742"
         }
       ]
     },
@@ -3649,7 +3799,8 @@
         {
           "label": "1 Unit",
           "price": 4499,
-          "mrp": 4999
+          "mrp": 4999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_905f9dd1-9791-4e61-9adb-a78d45c270c7.jpg?v=1790581093"
         }
       ]
     },
@@ -3675,7 +3826,8 @@
         {
           "label": "1 Unit",
           "price": 1349,
-          "mrp": 1499
+          "mrp": 1499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_0430ae63-eeba-469c-b9c7-253871759cb2.jpg?v=1792139202"
         }
       ]
     },
@@ -3698,7 +3850,8 @@
         {
           "label": "1 Unit",
           "price": 189,
-          "mrp": 199
+          "mrp": 199,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-710.jpg?v=1766498219"
         }
       ]
     },
@@ -3721,7 +3874,8 @@
         {
           "label": "Empty Tips Box SPN-1116 / NAIL ART / NAIL ART ACCESSORIES",
           "price": 89,
-          "mrp": 99
+          "mrp": 99,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-1116_430x_8e8aa9f5-c895-416f-a00b-48559f8ae13b.jpg?v=1766492399"
         }
       ]
     },
@@ -3747,7 +3901,8 @@
         {
           "label": "1 Unit",
           "price": 323,
-          "mrp": 359
+          "mrp": 359,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8900000000167_1.jpg?v=1795072085"
         }
       ]
     },
@@ -3773,7 +3928,8 @@
         {
           "label": "1 Unit",
           "price": 949,
-          "mrp": 999
+          "mrp": 999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470813011_7.jpg?v=1793270685"
         }
       ]
     },
@@ -3799,7 +3955,8 @@
         {
           "label": "1 Unit",
           "price": 189,
-          "mrp": 199
+          "mrp": 199,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470830681_1.jpg?v=1793270615"
         }
       ]
     },
@@ -3825,7 +3982,8 @@
         {
           "label": "1 Unit",
           "price": 189,
-          "mrp": 199
+          "mrp": 199,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470830612_1.jpg?v=1793271741"
         }
       ]
     },
@@ -3851,7 +4009,8 @@
         {
           "label": "1 Unit",
           "price": 189,
-          "mrp": 199
+          "mrp": 199,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470830605_1.jpg?v=1793270441"
         }
       ]
     },
@@ -3874,7 +4033,8 @@
         {
           "label": "1 Unit",
           "price": 189,
-          "mrp": 199
+          "mrp": 199,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-709.jpg?v=1766498217"
         }
       ]
     },
@@ -3897,7 +4057,8 @@
         {
           "label": "1 Unit",
           "price": 189,
-          "mrp": 199
+          "mrp": 199,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-708.jpg?v=1766498216"
         }
       ]
     },
@@ -3923,7 +4084,8 @@
         {
           "label": "1 Unit",
           "price": 284,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_ae584b82-59d2-432d-b3f9-9cb0ea4e1821.jpg?v=1793270089"
         }
       ]
     },
@@ -3949,7 +4111,8 @@
         {
           "label": "1 Unit",
           "price": 284,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470807546_1.jpg?v=1793269499"
         }
       ]
     },
@@ -3974,17 +4137,20 @@
         {
           "label": "SPN-21144",
           "price": 166,
-          "mrp": 175
+          "mrp": 175,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-21144.jpg?v=1766498181"
         },
         {
           "label": "SPN-21146",
           "price": 166,
-          "mrp": 175
+          "mrp": 175,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-21146.jpg?v=1766498186"
         },
         {
           "label": "SPN-21149",
           "price": 166,
-          "mrp": 175
+          "mrp": 175,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-21149.jpg?v=1766498192"
         }
       ]
     },
@@ -4007,7 +4173,8 @@
         {
           "label": "1 Unit",
           "price": 89,
-          "mrp": 99
+          "mrp": 99,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-1287.jpg?v=1766498175"
         }
       ]
     },
@@ -4033,7 +4200,8 @@
         {
           "label": "1 Unit",
           "price": 89,
-          "mrp": 99
+          "mrp": 99,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470840567_1.jpg?v=1793269125"
         }
       ]
     },
@@ -4056,7 +4224,8 @@
         {
           "label": "1 Unit",
           "price": 56,
-          "mrp": 59
+          "mrp": 59,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-1232.jpg?v=1766498173"
         }
       ]
     },
@@ -4082,7 +4251,8 @@
         {
           "label": "1 Unit",
           "price": 142,
-          "mrp": 149
+          "mrp": 149,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470830698_1.jpg?v=1793268966"
         }
       ]
     },
@@ -4105,7 +4275,8 @@
         {
           "label": "1 Unit",
           "price": 142,
-          "mrp": 149
+          "mrp": 149,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-21143_430x_720e82db-e943-4719-a16b-8df70c0b03b1.jpg?v=1766494348"
         }
       ]
     },
@@ -4128,7 +4299,8 @@
         {
           "label": "1 Unit",
           "price": 142,
-          "mrp": 149
+          "mrp": 149,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-21132_430x_4f4706fd-aec9-4723-8d16-461820e13e4a.jpg?v=1766494340"
         }
       ]
     },
@@ -4187,7 +4359,8 @@
         {
           "label": "1 Unit",
           "price": 142,
-          "mrp": 149
+          "mrp": 149,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-21041.jpg?v=1766493064"
         }
       ]
     },
@@ -4210,7 +4383,8 @@
         {
           "label": "1 Unit",
           "price": 56,
-          "mrp": 59
+          "mrp": 59,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-1380_430x_d1b28bd4-3aca-4036-a830-4585aa9b97c1.jpg?v=1766492655"
         }
       ]
     },
@@ -4233,7 +4407,8 @@
         {
           "label": "1 Unit",
           "price": 284,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/PT29-CLEAR_430x_3b8ac981-2ebd-4025-bbcb-cab7319e3642.jpg?v=1766492580"
         }
       ]
     },
@@ -4256,7 +4431,8 @@
         {
           "label": "1 Unit",
           "price": 142,
-          "mrp": 149
+          "mrp": 149,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-21042_430x_c4965ddd-04be-43ff-8043-892f3510ded3.jpg?v=1766489672"
         }
       ]
     },
@@ -4279,7 +4455,8 @@
         {
           "label": "1 Unit",
           "price": 1519,
-          "mrp": 1599
+          "mrp": 1599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-6625_430x_c49fd552-0ef3-48fe-b340-a2da889725ed.jpg?v=1766489652"
         }
       ]
     },
@@ -4302,12 +4479,14 @@
         {
           "label": "N8",
           "price": 426,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/EZFLOW-N10.png?v=1766498282"
         },
         {
           "label": "N10",
           "price": 426,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/EZFLOW-N10.png?v=1766498282"
         }
       ]
     },
@@ -4330,7 +4509,8 @@
         {
           "label": "1 Unit",
           "price": 379,
-          "mrp": 399
+          "mrp": 399,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-6177_430x_3adadcb2-27a3-4630-9b29-b6fbb787cb9c.jpg?v=1766494349"
         }
       ]
     },
@@ -4356,7 +4536,8 @@
         {
           "label": "1 Unit",
           "price": 284,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470840338_1.jpg?v=1793268841"
         }
       ]
     },
@@ -4379,7 +4560,8 @@
         {
           "label": "1 Unit",
           "price": 189,
-          "mrp": 199
+          "mrp": 199,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-6639_430x_905b5c48-58cc-4fd8-a2aa-8f3372a330b8.jpg?v=1766492551"
         }
       ]
     },
@@ -4402,7 +4584,8 @@
         {
           "label": "1 Unit",
           "price": 427,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/NFD-01_430x_2a8b837f-16a9-4d6e-9efb-48c012cb3538.jpg?v=1766491901"
         }
       ]
     },
@@ -4425,7 +4608,8 @@
         {
           "label": "1 Unit",
           "price": 284,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-6635_430x_fada069f-ba16-4b1f-b3df-b5ef7dfd67eb.jpg?v=1766491898"
         }
       ]
     },
@@ -4448,7 +4632,8 @@
         {
           "label": "1 Unit",
           "price": 119,
-          "mrp": 125
+          "mrp": 125,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/NB-42_430x_a981ddc2-5ff5-4b9d-a5ef-66205b100af2.jpg?v=1766491506"
         }
       ]
     },
@@ -4471,7 +4656,8 @@
         {
           "label": "1 Unit",
           "price": 237,
-          "mrp": 249
+          "mrp": 249,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/NB-37_430x_a15ba7d2-e382-4700-ba17-5d2c6a08da58.jpg?v=1766491473"
         }
       ]
     },
@@ -4494,7 +4680,8 @@
         {
           "label": "1 Unit",
           "price": 1899,
-          "mrp": 1999
+          "mrp": 1999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-6618.jpg?v=1766489845"
         }
       ]
     },
@@ -4517,7 +4704,8 @@
         {
           "label": "1 Unit",
           "price": 189,
-          "mrp": 199
+          "mrp": 199,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/NB-35_430x_94193a69-1e90-49ba-8f7c-512baadc8404.jpg?v=1766489844"
         }
       ]
     },
@@ -4540,7 +4728,8 @@
         {
           "label": "1 Unit",
           "price": 284,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/NB-21_430x_836e7ae9-3c5b-4fa3-ae78-338cb8a53927.jpg?v=1766489843"
         }
       ]
     },
@@ -4563,7 +4752,8 @@
         {
           "label": "1 Unit",
           "price": 285,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/NB-36_430x_e68bf4a2-0726-47c1-b839-ec79f30d6f0a.jpg?v=1766489842"
         }
       ]
     },
@@ -4586,7 +4776,8 @@
         {
           "label": "1 Unit",
           "price": 1899,
-          "mrp": 1999
+          "mrp": 1999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-6619_430x_a1ab54a3-85e4-4ff0-9fe9-45374b93dadf.jpg?v=1766489841"
         }
       ]
     },
@@ -4609,7 +4800,8 @@
         {
           "label": "1 Unit",
           "price": 189,
-          "mrp": 199
+          "mrp": 199,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/NB-34_430x_35b12143-adce-4475-9a0f-d620b1f30cd2.jpg?v=1766489840"
         }
       ]
     },
@@ -4632,7 +4824,8 @@
         {
           "label": "1 Unit",
           "price": 284,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/NB-20_430x_a0238466-00f7-4243-a206-ae96db5aff82.jpg?v=1766489733"
         }
       ]
     },
@@ -4658,7 +4851,8 @@
         {
           "label": "1 Unit",
           "price": 142,
-          "mrp": 149
+          "mrp": 149,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470811963_6_8b122833-1023-49e5-b2c4-a1092346e1c0.jpg?v=1795158981"
         }
       ]
     },
@@ -4684,7 +4878,8 @@
         {
           "label": "1 Unit",
           "price": 711,
-          "mrp": 749
+          "mrp": 749,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-21082_430x_ffdbc3c9-3519-47f9-80be-57a9966fda12.jpg?v=1766486698"
         }
       ]
     },
@@ -4710,7 +4905,8 @@
         {
           "label": "1 Unit",
           "price": 249,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-1612_430x_e48e0469-635c-4aa9-9e35-700939d6be11.jpg?v=1766485614"
         }
       ]
     },
@@ -4734,12 +4930,14 @@
         {
           "label": "Professional Acrylic Brush 8 NB-39",
           "price": 1709,
-          "mrp": 1799
+          "mrp": 1799,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/NB-38.jpg?v=1766485108"
         },
         {
           "label": "Professional Acrylic Brush 10 NB-38",
           "price": 1709,
-          "mrp": 1799
+          "mrp": 1799,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/NB-38.jpg?v=1766485108"
         }
       ]
     },
@@ -4765,12 +4963,14 @@
         {
           "label": "Copper-NLD-01",
           "price": 331,
-          "mrp": 349
+          "mrp": 349,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/NLD-01.jpg?v=1766484714"
         },
         {
           "label": "Red-NLD-03",
           "price": 331,
-          "mrp": 349
+          "mrp": 349,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/NLD-03.jpg?v=1766484716"
         },
         {
           "label": "Gold-NLD-05",
@@ -4780,7 +4980,8 @@
         {
           "label": "Rainbow-NLD-06",
           "price": 331,
-          "mrp": 349
+          "mrp": 349,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/NLD-01.jpg?v=1766484714"
         },
         {
           "label": "Gold-NLD-08",
@@ -4790,7 +4991,8 @@
         {
           "label": "Pink-NLD-02",
           "price": 331,
-          "mrp": 349
+          "mrp": 349,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/NLD-02.jpg?v=1766484715"
         }
       ]
     },
@@ -4816,12 +5018,14 @@
         {
           "label": "Dusting Brush Rose Gold-NRD-01",
           "price": 426,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/NRD-01.jpg?v=1766484309"
         },
         {
           "label": "Dusting Brush Rainbow NDD-02",
           "price": 426,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/NDD-02.jpg?v=1766484310"
         },
         {
           "label": "Dusting Brush pink N",
@@ -4854,7 +5058,8 @@
         {
           "label": "1 Unit",
           "price": 314,
-          "mrp": 349
+          "mrp": 349,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/18mm_jpg.jpg?v=1774445388"
         }
       ]
     },
@@ -4880,7 +5085,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470819105_7.jpg?v=1793267227"
         }
       ]
     },
@@ -4906,7 +5112,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/HIGH-SHINY-TOP-COAT-1.jpg?v=1766491177"
         }
       ]
     },
@@ -4932,7 +5139,8 @@
         {
           "label": "1 Unit",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/GLOWTOPCOAT_f701f68c-4ea8-436d-abcf-37dff8e65544.jpg?v=1766497324"
         }
       ]
     },
@@ -4958,7 +5166,8 @@
         {
           "label": "1 Unit",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470835426_6.jpg?v=1793266891"
         }
       ]
     },
@@ -4981,7 +5190,8 @@
         {
           "label": "1 Unit",
           "price": 426,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/RTC.jpg?v=1766486679"
         }
       ]
     },
@@ -5007,7 +5217,8 @@
         {
           "label": "1 Unit",
           "price": 549,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPVTC.jpg?v=1766485677"
         }
       ]
     },
@@ -5033,7 +5244,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SUPER-TOP-COAT-1.jpg?v=1766485814"
         }
       ]
     },
@@ -5059,7 +5271,8 @@
         {
           "label": "1 Unit",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SUPERSHINE.jpg?v=1766485848"
         }
       ]
     },
@@ -5085,7 +5298,8 @@
         {
           "label": "1 Unit",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPTC.jpg?v=1766486412"
         }
       ]
     },
@@ -5111,7 +5325,8 @@
         {
           "label": "1 Unit",
           "price": 426,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/RSTC_d2907b1f-0c2a-4a96-8a86-aee678e26727.jpg?v=1766486688"
         }
       ]
     },
@@ -5137,7 +5352,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/POWDER-TOP-COAT-1.jpg?v=1766488303"
         }
       ]
     },
@@ -5163,7 +5379,8 @@
         {
           "label": "1 Unit",
           "price": 284,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1.jpg?v=1766489678"
         }
       ]
     },
@@ -5189,7 +5406,8 @@
         {
           "label": "1 Unit",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPGTC.jpg?v=1766491315"
         }
       ]
     },
@@ -5215,7 +5433,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/GLASS-TOP-COAT-1.jpg?v=1766491352"
         }
       ]
     },
@@ -5241,7 +5460,8 @@
         {
           "label": "1 Unit",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPDTC_2.jpg?v=1766492595"
         }
       ]
     },
@@ -5267,7 +5487,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/DIAMOND-TOP-COAT-ROUND-1.jpg?v=1766492607"
         }
       ]
     },
@@ -5293,7 +5514,8 @@
         {
           "label": "1 Unit",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPCTC.jpg?v=1766492791"
         }
       ]
     },
@@ -5319,7 +5541,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/CONSTRUCTION-TOP-COAT-1.jpg?v=1766492818"
         }
       ]
     },
@@ -5345,7 +5568,8 @@
         {
           "label": "1 Unit",
           "price": 284,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_6dbe3a7d-9d94-428c-bce1-06ea7f0add14.jpg?v=1766498073"
         }
       ]
     },
@@ -5371,7 +5595,8 @@
         {
           "label": "1 Unit",
           "price": 1199,
-          "mrp": 1497
+          "mrp": 1497,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_69aa25bc-1a7a-4fd3-b4e2-6891e8565d33.jpg?v=1781003972"
         }
       ]
     },
@@ -5397,7 +5622,8 @@
         {
           "label": "1 Unit",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/Enlarged_pastel-blue_water-drop_nail_art.png?v=1795687422"
         }
       ]
     },
@@ -5423,7 +5649,8 @@
         {
           "label": "1 Unit",
           "price": 899,
-          "mrp": 999
+          "mrp": 999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/Shills_Professional_Shiny_Top_It_Off_Bottle.png?v=1794900027"
         }
       ]
     },
@@ -5449,7 +5676,8 @@
         {
           "label": "1 Unit",
           "price": 284,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPBNG_6.jpg?v=1771065356"
         }
       ]
     },
@@ -5475,7 +5703,8 @@
         {
           "label": "1 Unit",
           "price": 189,
-          "mrp": 199
+          "mrp": 199,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/GLUEOFF_c543d150-7439-4e6f-8df0-e0241a2d6fea.jpg?v=1766491296"
         }
       ]
     },
@@ -5501,7 +5730,8 @@
         {
           "label": "1 Unit",
           "price": 284,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_6a9dc2ed-3ac9-4801-a544-a015855f9609.jpg?v=1766498017"
         }
       ]
     },
@@ -5527,7 +5757,8 @@
         {
           "label": "1 Unit",
           "price": 427,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-1292.jpg?v=1766498167"
         }
       ]
     },
@@ -5550,7 +5781,8 @@
         {
           "label": "1 Unit",
           "price": 209,
-          "mrp": 220
+          "mrp": 220,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-1217.jpg?v=1766498166"
         }
       ]
     },
@@ -5576,7 +5808,8 @@
         {
           "label": "1 Unit",
           "price": 236,
-          "mrp": 249
+          "mrp": 249,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/8904470840802_6.jpg?v=1793269055"
         }
       ]
     },
@@ -5602,7 +5835,8 @@
         {
           "label": "1 Unit",
           "price": 189,
-          "mrp": 199
+          "mrp": 199,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-21122_430x_cb2a12f3-0210-4701-b233-7e1255ae3d44.jpg?v=1766492397"
         }
       ]
     },
@@ -5628,7 +5862,8 @@
         {
           "label": "1 Unit",
           "price": 404,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SP401_6.jpg?v=1766494270"
         }
       ]
     },
@@ -5654,7 +5889,8 @@
         {
           "label": "1 Unit",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/01_2.jpg?v=1785564032"
         }
       ]
     },
@@ -5680,7 +5916,8 @@
         {
           "label": "1 Unit",
           "price": 719,
-          "mrp": 799
+          "mrp": 799,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/Luxury_Russian_Glass_Shine_Top_Coat.png?v=1794635063"
         }
       ]
     },
@@ -5706,7 +5943,8 @@
         {
           "label": "1 Unit",
           "price": 1199,
-          "mrp": 1999
+          "mrp": 1999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/CE48-A.jpg?v=1773229307"
         }
       ]
     },
@@ -5731,7 +5969,8 @@
         {
           "label": "1 Unit",
           "price": 3249,
-          "mrp": 6499
+          "mrp": 6499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/CE12-B.jpg?v=1773229307"
         }
       ]
     },
@@ -5757,7 +5996,8 @@
         {
           "label": "1 Unit",
           "price": 3249,
-          "mrp": 6499
+          "mrp": 6499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1-3.jpg?v=1773299496"
         }
       ]
     },
@@ -5781,7 +6021,8 @@
         {
           "label": "1 Unit",
           "price": 2499,
-          "mrp": 4999
+          "mrp": 4999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/CE10-A.jpg?v=1773229307"
         }
       ]
     },
@@ -5806,7 +6047,8 @@
         {
           "label": "1 Unit",
           "price": 3249,
-          "mrp": 6499
+          "mrp": 6499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/ChatGPTImageMay28_2026_12_51_59PM.png?v=1779952946"
         }
       ]
     },
@@ -5832,7 +6074,8 @@
         {
           "label": "1 Unit",
           "price": 1199,
-          "mrp": 1999
+          "mrp": 1999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/CE46-A.jpg?v=1773229308"
         }
       ]
     },
@@ -5858,7 +6101,8 @@
         {
           "label": "1 Unit",
           "price": 3249,
-          "mrp": 6499
+          "mrp": 6499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/5-3.jpg?v=1773299551"
         }
       ]
     },
@@ -5884,7 +6128,8 @@
         {
           "label": "1 Unit",
           "price": 3249,
-          "mrp": 6499
+          "mrp": 6499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/6-3.jpg?v=1773295911"
         }
       ]
     },
@@ -5908,7 +6153,8 @@
         {
           "label": "1 Unit",
           "price": 1599,
-          "mrp": 1999
+          "mrp": 1999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/CE44-A.jpg?v=1773229307"
         }
       ]
     },
@@ -5934,7 +6180,8 @@
         {
           "label": "1 Unit",
           "price": 3249,
-          "mrp": 6499
+          "mrp": 6499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/4-3.jpg?v=1773299516"
         }
       ]
     },
@@ -5960,7 +6207,8 @@
         {
           "label": "1 Unit",
           "price": 1599,
-          "mrp": 1999
+          "mrp": 1999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/CE45-B.jpg?v=1773229307"
         }
       ]
     },
@@ -5986,7 +6234,8 @@
         {
           "label": "1 Unit",
           "price": 3249,
-          "mrp": 6499
+          "mrp": 6499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/2-3.jpg?v=1773295836"
         }
       ]
     },
@@ -6012,7 +6261,8 @@
         {
           "label": "1 Unit",
           "price": 3249,
-          "mrp": 6499
+          "mrp": 6499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/3-3.jpg?v=1773295163"
         }
       ]
     },
@@ -6038,7 +6288,8 @@
         {
           "label": "1 Unit",
           "price": 3249,
-          "mrp": 6499
+          "mrp": 6499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/7-3.jpg?v=1773294258"
         }
       ]
     },
@@ -6064,12 +6315,14 @@
         {
           "label": "spn501",
           "price": 202,
-          "mrp": 225
+          "mrp": 225,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-501-6.jpg?v=1766480815"
         },
         {
           "label": "spn502",
           "price": 202,
-          "mrp": 225
+          "mrp": 225,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPN-502-6.jpg?v=1766480839"
         },
         {
           "label": "spn503",
@@ -6115,7 +6368,8 @@
         {
           "label": "spn708",
           "price": 202,
-          "mrp": 225
+          "mrp": 225,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/708_f99e59d7-cc0e-4d99-bd4e-7930a20b12ac.jpg?v=1774437927"
         },
         {
           "label": "spn709",
@@ -6166,7 +6420,8 @@
         {
           "label": "SPN699",
           "price": 224,
-          "mrp": 249
+          "mrp": 249,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/699.jpg?v=1774602978"
         },
         {
           "label": "SPN700",
@@ -6227,7 +6482,8 @@
         {
           "label": "spn555",
           "price": 202,
-          "mrp": 225
+          "mrp": 225,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/5_55522804-950a-4c46-bf98-6e5246fdbff6.jpg?v=1766479452"
         },
         {
           "label": "spn556",
@@ -6268,7 +6524,8 @@
         {
           "label": "spn693",
           "price": 224,
-          "mrp": 249
+          "mrp": 249,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/693.jpg?v=1774596631"
         },
         {
           "label": "spn694",
@@ -6283,7 +6540,8 @@
         {
           "label": "spn696",
           "price": 224,
-          "mrp": 249
+          "mrp": 249,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/693.jpg?v=1774596631"
         },
         {
           "label": "spn697",
@@ -6319,12 +6577,14 @@
         {
           "label": "spn691",
           "price": 202,
-          "mrp": 225
+          "mrp": 225,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/691.jpg?v=1774605756"
         },
         {
           "label": "spn692",
           "price": 202,
-          "mrp": 225
+          "mrp": 225,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/fre_0c4f529e-d809-48cb-a392-c85724d69292.jpg?v=1774605768"
         }
       ]
     },
@@ -6375,7 +6635,8 @@
         {
           "label": "SPN662",
           "price": 202,
-          "mrp": 225
+          "mrp": 225,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/2_ce991e32-d8ac-4ea5-a6a4-1e27662359a1.jpg?v=1766480558"
         }
       ]
     },
@@ -6401,7 +6662,8 @@
         {
           "label": "spn747",
           "price": 379,
-          "mrp": 399
+          "mrp": 399,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/747_46002c70-97f3-4a73-b67f-1c3657816733.jpg?v=1774614474"
         },
         {
           "label": "spn748",
@@ -6605,7 +6867,8 @@
         {
           "label": "spn605",
           "price": 202,
-          "mrp": 225
+          "mrp": 225,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/605.jpg?v=1774617315"
         },
         {
           "label": "spn606",
@@ -6809,7 +7072,8 @@
         {
           "label": "SPC-303",
           "price": 180,
-          "mrp": 200
+          "mrp": 200,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPC-303.jpg?v=1766493484"
         },
         {
           "label": "SPC-304",
@@ -6906,7 +7170,8 @@
         {
           "label": "1 Unit",
           "price": 94,
-          "mrp": 99
+          "mrp": 99,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/FM-HYDRA_1.jpg?v=1766512201"
         }
       ]
     },
@@ -6983,7 +7248,8 @@
         {
           "label": "1 Unit",
           "price": 94,
-          "mrp": 99
+          "mrp": 99,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/FM-VITAMIN-C-1-_1.jpg?v=1771058912"
         }
       ]
     },
@@ -7060,7 +7326,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/HB-GEL.jpg?v=1766491164"
         }
       ]
     },
@@ -7117,7 +7384,8 @@
         {
           "label": "1 Unit",
           "price": 94,
-          "mrp": 99
+          "mrp": 99,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/FM-SA_1.jpg?v=1766512400"
         }
       ]
     },
@@ -7220,7 +7488,8 @@
         {
           "label": "1 Unit",
           "price": 94,
-          "mrp": 99
+          "mrp": 99,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/FM-PAPAYA_1.jpg?v=1766512302"
         }
       ]
     },
@@ -7244,7 +7513,8 @@
         {
           "label": "1 Unit",
           "price": 719,
-          "mrp": 799
+          "mrp": 799,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/DE-TAN.jpg_1.jpg?v=1774004388"
         }
       ]
     },
@@ -7270,7 +7540,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SEST_1.jpg?v=1766492763"
         }
       ]
     },
@@ -7296,7 +7567,8 @@
         {
           "label": "1 Unit",
           "price": 94,
-          "mrp": 99
+          "mrp": 99,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/FCM-HYALURONIC_1.jpg?v=1766512176"
         }
       ]
     },
@@ -7319,7 +7591,8 @@
         {
           "label": "1 Unit",
           "price": 112,
-          "mrp": 125
+          "mrp": 125,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/GOLDGEL150G.jpg?v=1792411957"
         }
       ]
     },
@@ -7345,7 +7618,8 @@
         {
           "label": "1 Unit",
           "price": 314,
-          "mrp": 349
+          "mrp": 349,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_359cdaf7-303e-4988-8a21-c6ee0ef1f6c5.jpg?v=1775283387"
         }
       ]
     },
@@ -7397,7 +7671,8 @@
         {
           "label": "1 Unit",
           "price": 284,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/PEEL-OF-6.jpg?v=1766484220"
         }
       ]
     },
@@ -7420,7 +7695,8 @@
         {
           "label": "1 Unit",
           "price": 1139,
-          "mrp": 1199
+          "mrp": 1199,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/RFK000.jpg?v=1766511571"
         }
       ]
     },
@@ -7446,7 +7722,8 @@
         {
           "label": "1 Unit",
           "price": 359,
-          "mrp": 399
+          "mrp": 399,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_c0766699-2951-47cf-8c43-55d1352913da.jpg?v=1775284229"
         }
       ]
     },
@@ -7472,7 +7749,8 @@
         {
           "label": "1 Unit",
           "price": 94,
-          "mrp": 99
+          "mrp": 99,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/FM-H2O-1-_1.jpg?v=1771058996"
         }
       ]
     },
@@ -7498,7 +7776,8 @@
         {
           "label": "1 Unit",
           "price": 94,
-          "mrp": 99
+          "mrp": 99,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/FM-RETINOL_1.jpg?v=1766512352"
         }
       ]
     },
@@ -7524,7 +7803,8 @@
         {
           "label": "1 Unit",
           "price": 1079,
-          "mrp": 1199
+          "mrp": 1199,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_fa5a3cf5-3cc3-4cf8-9cae-67349e9bb0c9.jpg?v=1795069704"
         }
       ]
     },
@@ -7601,7 +7881,8 @@
         {
           "label": "1 Unit",
           "price": 1931,
-          "mrp": 2145
+          "mrp": 2145,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/01_4d651c39-58d5-4783-92e2-5c895c20dfbd.jpg?v=1781004591"
         }
       ]
     },
@@ -7755,7 +8036,8 @@
         {
           "label": "1 Unit",
           "price": 949,
-          "mrp": 999
+          "mrp": 999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/HD-PR_1.jpg?v=1766491222"
         }
       ]
     },
@@ -7778,7 +8060,8 @@
         {
           "label": "1 Unit",
           "price": 664,
-          "mrp": 699
+          "mrp": 699,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPE-06_430x_bd4d2fd6-63fc-431f-9c60-c8f6571340d9.jpg?v=1766490616"
         }
       ]
     },
@@ -7804,7 +8087,8 @@
         {
           "label": "1 Unit",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/MATTE-PR.jpg?v=1766490169"
         }
       ]
     },
@@ -7830,7 +8114,8 @@
         {
           "label": "1 Unit",
           "price": 1424,
-          "mrp": 1499
+          "mrp": 1499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SCULPTCONTOUR.jpg?v=1766486604"
         }
       ]
     },
@@ -7856,7 +8141,8 @@
         {
           "label": "1 Unit",
           "price": 1349,
-          "mrp": 1499
+          "mrp": 1499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/ULTRA_HIGHLIGHTER_430x_ee6755ac-8f40-4166-bbbb-57e7e40ca059.jpg?v=1766485706"
         }
       ]
     },
@@ -7882,7 +8168,8 @@
         {
           "label": "1 Unit",
           "price": 349,
-          "mrp": 399
+          "mrp": 399,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_101faad0-be4b-44a1-b44c-7965cd28e93a.jpg?v=1766485509"
         }
       ]
     },
@@ -7908,7 +8195,8 @@
         {
           "label": "1 Unit",
           "price": 284,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_7363e144-1561-47bc-ba03-3bb980282870.jpg?v=1766490266"
         }
       ]
     },
@@ -7934,7 +8222,8 @@
         {
           "label": "1 Unit",
           "price": 379,
-          "mrp": 399
+          "mrp": 399,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_021e4fd3-1cff-4810-8aad-32ccc08a994b.jpg?v=1766488336"
         }
       ]
     },
@@ -7960,7 +8249,8 @@
         {
           "label": "1 Unit",
           "price": 1044,
-          "mrp": 1099
+          "mrp": 1099,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_647163d9-35b7-4046-860a-cb30ff799585.jpg?v=1766489897"
         }
       ]
     },
@@ -7986,7 +8276,8 @@
         {
           "label": "1 Unit",
           "price": 166,
-          "mrp": 175
+          "mrp": 175,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPC-213_1.jpg?v=1766491515"
         }
       ]
     },
@@ -8009,7 +8300,8 @@
         {
           "label": "1 Unit",
           "price": 214,
-          "mrp": 225
+          "mrp": 225,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPC-263_430x_b4dd5c5e-e495-4724-89b5-f5b5f0286096.jpg?v=1766492811"
         }
       ]
     },
@@ -8032,7 +8324,8 @@
         {
           "label": "1 Unit",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/MAKEUP_FIXER_430x_04142762-3504-40d1-976c-41b7cb397a21.jpg?v=1766492657"
         }
       ]
     },
@@ -8058,7 +8351,8 @@
         {
           "label": "1 Unit",
           "price": 1424,
-          "mrp": 1499
+          "mrp": 1499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/6_299a5b5c-6cf6-4270-a0ae-b0c861a29cb8.jpg?v=1766484255"
         }
       ]
     },
@@ -8084,7 +8378,8 @@
         {
           "label": "1 Unit",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/H2OMIST_dd274ee8-b34d-45aa-8a81-feb1967aa230.jpg?v=1766490021"
         }
       ]
     },
@@ -8108,7 +8403,8 @@
         {
           "label": "1 Unit",
           "price": 224,
-          "mrp": 249
+          "mrp": 249,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SSP-04.jpg?v=1766508330"
         }
       ]
     },
@@ -8134,7 +8430,8 @@
         {
           "label": "1 Unit",
           "price": 712,
-          "mrp": 750
+          "mrp": 750,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_a37784c1-898b-4e64-8721-2bddcf05979f.jpg?v=1766485764"
         }
       ]
     },
@@ -8201,7 +8498,8 @@
         {
           "label": "1 Unit",
           "price": 1349,
-          "mrp": 1499
+          "mrp": 1499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/ROUNGE-BL.jpg?v=1766485741"
         }
       ]
     },
@@ -8435,7 +8733,8 @@
         {
           "label": "1 Unit",
           "price": 899,
-          "mrp": 899
+          "mrp": 899,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/YYY-D-08MM.jpg?v=1766501153"
         }
       ]
     },
@@ -8459,7 +8758,8 @@
         {
           "label": "1 Unit",
           "price": 284,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPC-35-_1.jpg?v=1771059699"
         }
       ]
     },
@@ -8523,7 +8823,8 @@
         {
           "label": "1 Unit",
           "price": 189,
-          "mrp": 199
+          "mrp": 199,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/MIXING_PALETTE_430x_3ed8cc9a-345e-4ba9-99aa-bf4140b485e1.jpg?v=1766490053"
         }
       ]
     },
@@ -8575,7 +8876,8 @@
         {
           "label": "01 FLAT SHADER",
           "price": 379,
-          "mrp": 399
+          "mrp": 399,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/01FLATSHADER.jpg?v=1766499615"
         },
         {
           "label": "02 LARGE SHADER",
@@ -8600,7 +8902,8 @@
         {
           "label": "06 BENT EYE LINER",
           "price": 379,
-          "mrp": 399
+          "mrp": 399,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/01FLATSHADER.jpg?v=1766499615"
         }
       ]
     },
@@ -8623,7 +8926,8 @@
         {
           "label": "1 Unit",
           "price": 854,
-          "mrp": 899
+          "mrp": 899,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPE-05_430x_2c1f69ee-c97d-4f88-a06c-bdaf4a381bce.jpg?v=1766490617"
         }
       ]
     },
@@ -8646,7 +8950,8 @@
         {
           "label": "1 Unit",
           "price": 214,
-          "mrp": 225
+          "mrp": 225,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPE-03_430x_dff7f0f1-aecc-48dd-931b-f68714d2f140.jpg?v=1766490615"
         }
       ]
     },
@@ -8672,7 +8977,8 @@
         {
           "label": "1 Unit",
           "price": 237,
-          "mrp": 249
+          "mrp": 249,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_56.png?v=1766490231"
         }
       ]
     },
@@ -8729,7 +9035,8 @@
         {
           "label": "1 Unit",
           "price": 854,
-          "mrp": 899
+          "mrp": 899,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/KertainHairMask_1.jpg?v=1775475618"
         }
       ]
     },
@@ -8755,7 +9062,8 @@
         {
           "label": "1 Unit",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SHEEN__200ml_1_d136ca09-e703-440b-b247-af710788b823.jpg?v=1775221744"
         }
       ]
     },
@@ -8812,7 +9120,8 @@
         {
           "label": "1 Unit",
           "price": 269,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/CLASSIC__100ml_1.jpg?v=1775107642"
         }
       ]
     },
@@ -8838,7 +9147,8 @@
         {
           "label": "1 Unit",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/PLAYEXTRA_1.jpg?v=1766488531"
         }
       ]
     },
@@ -8864,7 +9174,8 @@
         {
           "label": "1 Unit",
           "price": 284,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/MDR-HS_1.jpg?v=1766491259"
         }
       ]
     },
@@ -8890,7 +9201,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/Hair_Identify_spray_1.jpg?v=1775549305"
         }
       ]
     },
@@ -8916,7 +9228,8 @@
         {
           "label": "1 Unit",
           "price": 664,
-          "mrp": 699
+          "mrp": 699,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/DryShampoo_1.jpg?v=1774602588"
         }
       ]
     },
@@ -8942,7 +9255,8 @@
         {
           "label": "1 Unit",
           "price": 949,
-          "mrp": 999
+          "mrp": 999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/HairBuildingFiber_Black_1.jpg?v=1774528132"
         }
       ]
     },
@@ -8968,7 +9282,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/CLASSIC__200ml_1.jpg?v=1775107714"
         }
       ]
     },
@@ -8994,7 +9309,8 @@
         {
           "label": "1 Unit",
           "price": 190,
-          "mrp": 200
+          "mrp": 200,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/HAIRSPRAYGOLD-1.jpg?v=1766508772"
         }
       ]
     },
@@ -9020,7 +9336,8 @@
         {
           "label": "1 Unit",
           "price": 190,
-          "mrp": 200
+          "mrp": 200,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/HAIRSPRAYGREEN-1.jpg?v=1766508786"
         }
       ]
     },
@@ -9046,7 +9363,8 @@
         {
           "label": "1 Unit",
           "price": 190,
-          "mrp": 200
+          "mrp": 200,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/HS-PINK_13fc11eb-e87d-46f7-a771-018a4ae20f0b.jpg?v=1766508800"
         }
       ]
     },
@@ -9072,7 +9390,8 @@
         {
           "label": "1 Unit",
           "price": 809,
-          "mrp": 899
+          "mrp": 899,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/DamageRepairHairMask_1.jpg?v=1775475391"
         }
       ]
     },
@@ -9098,7 +9417,8 @@
         {
           "label": "1 Unit",
           "price": 854,
-          "mrp": 899
+          "mrp": 899,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/Smoothening_Hair_Mask_1.jpg?v=1775475429"
         }
       ]
     },
@@ -9124,7 +9444,8 @@
         {
           "label": "1 Unit",
           "price": 379,
-          "mrp": 399
+          "mrp": 399,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SHEEN__100ml_1.jpg?v=1775221321"
         }
       ]
     },
@@ -9222,7 +9543,8 @@
         {
           "label": "Mousse+100ml",
           "price": 359,
-          "mrp": 399
+          "mrp": 399,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/MOUSSE__100ml_1_2f5a2aca-9e09-4d28-8876-6941d04fe8ac.jpg?v=1795073055"
         },
         {
           "label": "Mousse+200ml",
@@ -9289,7 +9611,8 @@
         {
           "label": "1 Unit",
           "price": 809,
-          "mrp": 899
+          "mrp": 899,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/HairFallControlHairMask_1.jpg?v=1775475583"
         }
       ]
     },
@@ -9315,7 +9638,8 @@
         {
           "label": "1 Unit",
           "price": 180,
-          "mrp": 200
+          "mrp": 200,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_ff9f6572-627b-4f04-b7d2-c0014a9d60fe.jpg?v=1792584328"
         }
       ]
     },
@@ -9341,7 +9665,8 @@
         {
           "label": "1 Unit",
           "price": 180,
-          "mrp": 200
+          "mrp": 200,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_4eeca7c0-fe2b-4907-aaac-d8cbb75e8118.jpg?v=1792584528"
         }
       ]
     },
@@ -9367,7 +9692,8 @@
         {
           "label": "1 Unit",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPFB.jpg?v=1766493799"
         }
       ]
     },
@@ -9393,7 +9719,8 @@
         {
           "label": "1 Unit",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPDTR.jpg?v=1766492689"
         }
       ]
     },
@@ -9419,7 +9746,8 @@
         {
           "label": "A441",
           "price": 427,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/CarvePatternGel_A441_1.jpg?v=1774504724"
         },
         {
           "label": "A442",
@@ -9444,7 +9772,8 @@
         {
           "label": "A450",
           "price": 427,
-          "mrp": 449
+          "mrp": 449,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/CarvePatternGel_A441_1.jpg?v=1774504724"
         }
       ]
     },
@@ -9470,7 +9799,8 @@
         {
           "label": "1 Unit",
           "price": 349,
-          "mrp": 394
+          "mrp": 394,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_3c2dec14-aad7-482f-8902-184264d70953.jpg?v=1781003524"
         }
       ]
     },
@@ -9537,7 +9867,8 @@
         {
           "label": "1 Unit",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/12-in-1-nail-therapy-629.jpg?v=1770890847"
         }
       ]
     },
@@ -9563,7 +9894,8 @@
         {
           "label": "1 Unit",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/2_509ace66-209f-4206-baf9-da647e257ff2.jpg?v=1775483000"
         }
       ]
     },
@@ -9589,7 +9921,8 @@
         {
           "label": "1 Unit",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/2_7ede1720-14e1-4ab5-a607-46bf01eea798.jpg?v=1775475085"
         }
       ]
     },

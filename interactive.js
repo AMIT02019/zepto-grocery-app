@@ -59,7 +59,9 @@
   }
 
   function getVariantColor(label) {
-    const l = (label || '').toLowerCase().trim();
+    if (!label) return '#e4e4e7';
+    if (/^#|^rgb|^hsl|^linear-gradient/i.test(label)) return label;
+    const l = label.toLowerCase().trim();
     const known = {
       'black': '#111111',
       'dark brown': '#3e2723',
@@ -98,7 +100,41 @@
       'aloe vera': '#4ade80',
       'aqua': '#22d3ee',
       'charcoal': '#334155',
-      'cucumber': '#a3e635'
+      'cucumber': '#a3e635',
+      'spg-061': '#aebaae',
+      'spg-062': '#9d7375',
+      'spg-063': '#748773',
+      'spg-064': '#b07d83',
+      'spg-065': '#645362',
+      'spg-066': '#3e283b',
+      'spg-121': '#f8fafc',
+      'spg-122': '#e08a74',
+      'spg-123': '#f5d0b5',
+      'spg-124': '#e8beac',
+      'spg-125': '#e2b49a',
+      'spg-126': '#fecdd3',
+      'spg-133': '#6d2d3e',
+      'spg-134': '#8a374b',
+      'spg-135': '#581c87',
+      'spg-136': '#701a75',
+      'spg-217': '#d9af89',
+      'spg-218': 'linear-gradient(135deg, #fecdd3, #fb7185, #be123c)',
+      'spg-219': 'linear-gradient(135deg, #fbcfe8, #c084fc, #60a5fa)',
+      'spg-220': 'linear-gradient(135deg, #fed7aa, #f43f5e, #7c3aed)',
+      'spg-226': 'linear-gradient(135deg, #f8fafc, #cbd5e1, #94a3b8)',
+      'spg-227': 'linear-gradient(135deg, #e2e8f0, #94a3b8, #64748b)',
+      'spg-229': 'linear-gradient(135deg, #f1f5f9, #cbd5e1, #94a3b8)',
+      'spg-230': 'linear-gradient(135deg, #ffffff, #e2e8f0, #cbd5e1)',
+      'spg-237': 'linear-gradient(135deg, #fef08a, #eab308, #ca8a04)',
+      'spg-238': 'linear-gradient(135deg, #fde68a, #f59e0b, #d97706)',
+      'spg-241': '#bd484f',
+      'spg-242': '#a5383f',
+      'spg-251': '#e5e9ec',
+      'spg-252': '#d0d5d9',
+      'spg-260': 'linear-gradient(135deg, #fbcfe8, #c084fc, #60a5fa)',
+      'spg-261': 'linear-gradient(135deg, #fed7aa, #f43f5e, #7c3aed)',
+      'spg-267': 'linear-gradient(135deg, #fde68a, #f59e0b, #ec4899)',
+      'spg-268': 'linear-gradient(135deg, #fecdd3, #fb7185, #be123c)'
     };
     if (known[l]) return known[l];
 
@@ -150,26 +186,40 @@
   function getShadeName(label) {
     const l = (label || '').trim();
     const descriptors = {
-      'spg-061': 'Classic Cherry Crimson',
-      'spg-062': 'Velvet Wine Burgundy',
-      'spg-063': 'Scarlet Salon Red',
-      'spg-064': 'Deep Garnet',
-      'spg-065': 'Ruby Shimmer',
-      'spg-066': 'Imperial Berry',
-      'spg-121': 'French Baby Pink',
-      'spg-122': 'Blushing Petal Nude',
+      'spg-061': 'Sage Olive Green',
+      'spg-062': 'Dusty Rose Mauve',
+      'spg-063': 'Eucalyptus Green',
+      'spg-064': 'Warm Berry Rose',
+      'spg-065': 'Smoky Mauve Plum',
+      'spg-066': 'Velvet Blackberry',
+      'spg-121': 'Crystal Clear Glass',
+      'spg-122': 'Coral Nude Jelly',
       'spg-123': 'Soft Cashmere',
       'spg-124': 'Silk Peony',
       'spg-125': 'Warm Nude Veil',
       'spg-126': 'Sweet Almond Rose',
-      'spg-133': 'Royal Majestic Plum',
-      'spg-134': 'Deep Amethyst',
+      'spg-133': 'Deep Wine Plum',
+      'spg-134': 'Black Cherry Crimson',
       'spg-135': 'Midnight Violet',
       'spg-136': 'Berry Sangria',
-      'spg-217': 'Champagne Gold Sparkle',
-      'spg-218': 'Rose Gold Confetti',
+      'spg-217': 'Champagne Shimmer Glitter',
+      'spg-218': 'Rose Gold Shimmer',
       'spg-219': 'Diamond Holographic',
       'spg-220': 'Cosmic Starlight',
+      'spg-226': 'Sparkling Silver',
+      'spg-227': 'Chrome Platinum',
+      'spg-229': 'Metallic Foil Silver',
+      'spg-230': 'Pure Platinum Effect',
+      'spg-237': 'Shiny Diamond Shimmer',
+      'spg-238': 'Sparkling Crystal Diamond',
+      'spg-241': 'Crimson Berry',
+      'spg-242': 'Ruby Red',
+      'spg-251': 'Snowflake Shimmer',
+      'spg-252': 'Frosted Ice White',
+      'spg-260': 'Laser Holographic Rose',
+      'spg-261': 'Laser Holographic Mauve',
+      'spg-267': 'Fireworks Rose Glitter',
+      'spg-268': 'Fireworks Wine Shimmer',
       'bud': 'Soft Coral Peach',
       'fairy': 'Ethereal Rose Blush',
       'lotus': 'Lotus Bloom Pink',
@@ -209,7 +259,7 @@
         price: vPrice,
         mrp: vMrp,
         weight: (variant && variant.label) ? variant.label : (prod.weight || '1 Unit'),
-        image: prod.image || '',
+        image: (variant && variant.image) ? variant.image : (prod.image || ''),
         quantity: next
       };
     }
@@ -1782,6 +1832,26 @@
       const ctaBtn = document.querySelector(`.zp-cta-slot[data-slot-url="${prod.url}"] .zp-add-btn`);
       if (ctaBtn) {
         ctaBtn.innerHTML = `Add to Bag • ₹${v.price}`;
+      }
+
+      // Switch main product image to matching variant image
+      if (mainImg) {
+        let targetImg = v.image;
+        if (!targetImg && prod.images) {
+          const digits = (v.label.match(/\d+/) || [])[0];
+          if (digits) {
+            targetImg = prod.images.find(im => im.includes(digits) || im.includes(v.label.toLowerCase()));
+          }
+        }
+        if (targetImg && mainImg.src !== targetImg) {
+          mainImg.style.opacity = '0.5';
+          mainImg.src = targetImg;
+          setTimeout(() => { mainImg.style.opacity = '1'; }, 100);
+          document.querySelectorAll('.zp-pdp-thumb').forEach(th => {
+            const thSrc = th.dataset.thumbSrc;
+            th.classList.toggle('active', thSrc === targetImg || (targetImg && targetImg.includes(thSrc)));
+          });
+        }
       }
     }
 
