@@ -1345,27 +1345,28 @@ footer img[alt="Shills Professional"] {
    LUXURY FASHION & BEAUTY THEME OVERRIDES
    ==================================================================== */
 
-/* Top Luxury Announcement Bar (Infinite Marquee) */
+/* Top Luxury Announcement Bar (Editorial Minimalist Marquee) */
 .shills-top-announcement-bar {
-  background: linear-gradient(90deg, #13071d 0%, #2c093f 50%, #13071d 100%);
-  color: #f8f6fb;
-  font-size: 0.74rem;
+  background: #0c0c0f;
+  color: #e4e4e7;
+  font-size: 0.69rem;
   font-weight: 500;
-  letter-spacing: 0.045em;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
   padding: 8px 0;
-  border-bottom: 1px solid rgba(231, 198, 126, 0.25);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   overflow: hidden;
   white-space: nowrap;
   position: relative;
 }
 .shills-top-announcement-bar strong {
   color: #e7c67e;
-  font-weight: 700;
+  font-weight: 600;
 }
 .shills-marquee-track {
   display: flex;
   width: max-content;
-  animation: shillsAnnouncementMarquee 28s linear infinite;
+  animation: shillsAnnouncementMarquee 34s linear infinite;
   will-change: transform;
 }
 .shills-top-announcement-bar:hover .shills-marquee-track {
@@ -1374,8 +1375,8 @@ footer img[alt="Shills Professional"] {
 .shills-announcement-inner {
   display: flex;
   align-items: center;
-  gap: 18px;
-  padding-right: 18px;
+  gap: 24px;
+  padding-right: 24px;
   flex-shrink: 0;
 }
 @keyframes shillsAnnouncementMarquee {
@@ -1383,81 +1384,117 @@ footer img[alt="Shills Professional"] {
   100% { transform: translateX(-50%); }
 }
 .shills-announcement-divider {
-  color: #e7c67e;
-  font-size: 0.8rem;
+  color: rgba(231, 198, 126, 0.45);
+  font-size: 0.72rem;
 }
 
-/* Header & Search Bar */
+/* Header & Search Bar (High-Fashion Editorial Architecture) */
 header.oD_gP {
   position: relative !important;
   z-index: 9600 !important;
   background: #ffffff !important;
-  border-bottom: 1px solid #ece9f2 !important;
-  box-shadow: 0 2px 14px rgba(17, 17, 17, 0.03) !important;
+  border-bottom: 1px solid #f0eff4 !important;
+  box-shadow: none !important;
 }
 .__9vKLE {
-  padding-top: 12px !important;
-  padding-bottom: 12px !important;
+  padding-top: 14px !important;
+  padding-bottom: 14px !important;
   justify-content: space-between !important;
 }
 @media (min-width: 900px) {
   .TCkxs {
-    max-width: 580px !important;
+    max-width: 460px !important;
     margin: 0 auto !important;
   }
+}
+.shills-search-wrap {
+  background: #f7f6f9 !important;
+  border: 1px solid #eceaf0 !important;
+  border-radius: 8px !important;
+  padding: 9px 14px !important;
+  transition: border-color 0.2s, background 0.2s, box-shadow 0.2s !important;
+}
+.shills-search-wrap:focus-within {
+  background: #ffffff !important;
+  border-color: #111111 !important;
+  box-shadow: 0 4px 16px rgba(17, 17, 17, 0.05) !important;
+}
+.shills-search-input {
+  font-size: 0.81rem !important;
+  letter-spacing: 0.01em !important;
 }
 .qO5yx button,
 .qYyEi button[data-testid="cart-btn"] {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  border-radius: 9999px !important;
-  padding: 7px 14px !important;
-  transition: all 0.18s ease !important;
+  border-radius: 8px !important;
+  padding: 8px 12px !important;
+  transition: background 0.16s ease, color 0.16s ease !important;
   cursor: pointer !important;
 }
 .qO5yx button {
-  background: #faf9fc !important;
-  border: 1px solid #e7e3f0 !important;
+  background: transparent !important;
+  border: 1px solid transparent !important;
 }
 .qO5yx button:hover {
-  background: #f3effa !important;
-  border-color: #c4b5fd !important;
+  background: #f7f6f9 !important;
 }
 .qYyEi button[data-testid="cart-btn"] {
-  background: #111111 !important;
-  border: 1px solid #111111 !important;
+  background: transparent !important;
+  border: 1px solid #e4e4e7 !important;
+  padding: 8px 14px !important;
 }
 .qYyEi button[data-testid="cart-btn"]:hover {
-  background: #2f0842 !important;
-  border-color: #2f0842 !important;
+  background: #111111 !important;
+  border-color: #111111 !important;
 }
 .qYyEi button[data-testid="cart-btn"] svg path {
-  stroke: #ffffff !important;
+  stroke: #111111 !important;
+  transition: stroke 0.16s ease !important;
 }
 .qYyEi button[data-testid="cart-btn"] svg path:nth-child(1),
 .qYyEi button[data-testid="cart-btn"] svg path:nth-child(2) {
+  fill: #111111 !important;
+  stroke: none !important;
+}
+.qYyEi button[data-testid="cart-btn"]:hover svg path {
+  stroke: #ffffff !important;
+}
+.qYyEi button[data-testid="cart-btn"]:hover svg path:nth-child(1),
+.qYyEi button[data-testid="cart-btn"]:hover svg path:nth-child(2) {
   fill: #ffffff !important;
   stroke: none !important;
 }
 .qYyEi button[data-testid="cart-btn"] span.text-sm {
-  color: #ffffff !important;
+  color: #111111 !important;
   font-weight: 600 !important;
+  font-size: 0.8rem !important;
+  letter-spacing: 0.02em !important;
+  transition: color 0.16s ease !important;
+}
+.qYyEi button[data-testid="cart-btn"]:hover span.text-sm {
+  color: #ffffff !important;
 }
 .qYyEi button[data-testid="cart-btn"] .animate-ping-short {
   display: none !important;
 }
 .qYyEi button[data-testid="cart-btn"] [data-testid="cart-items-number"] {
-  background: #e7c67e !important;
-  color: #111111 !important;
-  font-weight: 800 !important;
+  background: #111111 !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
   font-size: 10px !important;
-  width: 20px !important;
-  height: 20px !important;
+  width: 18px !important;
+  height: 18px !important;
   padding: 0 !important;
   border-radius: 9999px !important;
-  border: 2px solid #ffffff !important;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2) !important;
+  border: 1.5px solid #ffffff !important;
+  box-shadow: none !important;
+}
+.qYyEi button[data-testid="cart-btn"]:hover [data-testid="cart-items-number"] {
+  background: #e7c67e !important;
+  color: #111111 !important;
+  border-color: #111111 !important;
 }
 .qO5yx button > div,
 .qYyEi button[data-testid="cart-btn"] {
@@ -1472,13 +1509,14 @@ header.oD_gP {
 }
 .qO5yx span[data-testid="login-btn"] {
   font-size: 0.8rem !important;
-  font-weight: 600 !important;
+  font-weight: 500 !important;
   color: #18181b !important;
+  letter-spacing: 0.01em !important;
 }
 @media (max-width: 768px) {
   .qO5yx button,
   .qYyEi button[data-testid="cart-btn"] {
-    padding: 5px 9px !important;
+    padding: 5px 8px !important;
   }
   .qO5yx button > div,
   .qYyEi button[data-testid="cart-btn"] {
@@ -1491,8 +1529,8 @@ header.oD_gP {
 
 /* Category Navigation Bar */
 .__6E3Wm {
-  background: #fcfbfd !important;
-  border-bottom: 1px solid #ece9f2 !important;
+  background: #ffffff !important;
+  border-bottom: 1px solid #eceaf0 !important;
 }
 .XzXPq {
   border-bottom: none !important;
@@ -1502,35 +1540,37 @@ header.oD_gP {
   .embla__container {
     width: 100% !important;
     justify-content: space-between !important;
-    gap: 8px !important;
+    gap: 4px !important;
   }
 }
 .__8pvtm {
   cursor: pointer !important;
-  padding: 12px 18px !important;
-  border-radius: 8px 8px 0 0 !important;
-  transition: all 0.15s ease !important;
+  padding: 11px 12px !important;
+  border-radius: 0 !important;
+  transition: color 0.15s ease !important;
 }
 .__8pvtm:hover {
-  background: rgba(112, 26, 117, 0.04) !important;
+  background: transparent !important;
 }
 .__8pvtm.zp-tab-active .c2zll {
   color: #111111 !important;
   font-weight: 700 !important;
-  font-size: 0.82rem !important;
-  letter-spacing: 0.01em !important;
+  font-size: 0.78rem !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
 }
 .__8pvtm.zp-tab-active .mh28o {
   opacity: 1 !important;
-  background: linear-gradient(90deg, #111111, #701a75) !important;
-  height: 2.5px !important;
-  border-radius: 2px !important;
+  background: #111111 !important;
+  height: 2px !important;
+  border-radius: 0 !important;
 }
 .__8pvtm:not(.zp-tab-active) .c2zll {
   color: #52525b !important;
   font-weight: 500 !important;
-  font-size: 0.82rem !important;
-  letter-spacing: 0.01em !important;
+  font-size: 0.78rem !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
   transition: color 0.15s ease !important;
 }
 .__8pvtm:not(.zp-tab-active) .mh28o {
@@ -1538,7 +1578,7 @@ header.oD_gP {
   background-color: transparent !important;
 }
 .__8pvtm:not(.zp-tab-active):hover .c2zll {
-  color: #3c006b !important;
+  color: #111111 !important;
 }
 
 /* Luxury Product Grid & Cards */
