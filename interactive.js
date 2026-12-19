@@ -2628,11 +2628,13 @@
           </div>
 
           <p style="font-size: 0.76rem; font-weight: 700; color: #374151; margin: 0 0 0.5rem 0; text-transform: uppercase;">Shipping Details (Demo)</p>
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 1rem;">
-            <input id="chkName" type="text" placeholder="Full Name" style="padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 0.82rem;" />
-            <input id="chkPhone" type="tel" placeholder="Phone Number" style="padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 0.82rem;" />
-            <input id="chkEmail" type="email" placeholder="Email Address" style="grid-column: span 2; padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 0.82rem;" />
-            <input id="chkAddress" type="text" placeholder="Street Address, City, State & Pincode" style="grid-column: span 2; padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 0.82rem;" />
+          <div style="display: flex; flex-direction: column; gap: 8px; margin-bottom: 1rem;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px;">
+              <input id="chkName" type="text" placeholder="Full Name" style="width: 100%; box-sizing: border-box; min-width: 0; padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 0.82rem;" />
+              <input id="chkPhone" type="tel" placeholder="Phone Number" style="width: 100%; box-sizing: border-box; min-width: 0; padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 0.82rem;" />
+            </div>
+            <input id="chkEmail" type="email" placeholder="Email Address" style="width: 100%; box-sizing: border-box; min-width: 0; padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 0.82rem;" />
+            <input id="chkAddress" type="text" placeholder="Street Address, City, State & Pincode" style="width: 100%; box-sizing: border-box; min-width: 0; padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 0.82rem;" />
           </div>
 
           <p style="font-size: 0.76rem; font-weight: 700; color: #374151; margin: 0 0 0.5rem 0; text-transform: uppercase;">Payment Method (Simulated)</p>
