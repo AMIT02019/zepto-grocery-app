@@ -113,11 +113,11 @@
       'spg-124': '#e8beac',
       'spg-125': '#e2b49a',
       'spg-126': '#fecdd3',
-      'spg-133': '#6d2d3e',
-      'spg-134': '#8a374b',
-      'spg-135': '#581c87',
-      'spg-136': '#701a75',
-      'spg-217': '#d9af89',
+      'spg-133': '#f3e5c8',
+      'spg-134': '#ecd2b4',
+      'spg-135': '#e5c1a1',
+      'spg-136': '#d9a78b',
+      'spg-217': 'linear-gradient(135deg, #f8fafc, #cbd5e1, #94a3b8)',
       'spg-218': 'linear-gradient(135deg, #fecdd3, #fb7185, #be123c)',
       'spg-219': 'linear-gradient(135deg, #fbcfe8, #c084fc, #60a5fa)',
       'spg-220': 'linear-gradient(135deg, #fed7aa, #f43f5e, #7c3aed)',
@@ -129,11 +129,11 @@
       'spg-238': 'linear-gradient(135deg, #fde68a, #f59e0b, #d97706)',
       'spg-241': '#bd484f',
       'spg-242': '#a5383f',
-      'spg-251': '#e5e9ec',
+      'spg-251': 'linear-gradient(135deg, #fde68a, #f5b873, #fffbeb)',
       'spg-252': '#d0d5d9',
       'spg-260': 'linear-gradient(135deg, #fbcfe8, #c084fc, #60a5fa)',
       'spg-261': 'linear-gradient(135deg, #fed7aa, #f43f5e, #7c3aed)',
-      'spg-267': 'linear-gradient(135deg, #fde68a, #f59e0b, #ec4899)',
+      'spg-267': 'linear-gradient(135deg, #34d399, #059669, #064e3b)',
       'spg-268': 'linear-gradient(135deg, #fecdd3, #fb7185, #be123c)'
     };
     if (known[l]) return known[l];
@@ -292,11 +292,12 @@
   }
 
   function setActiveMenuTab(label) {
+    const cleanLabel = (label || '').replace(/[▾▼]/g, '').trim().toLowerCase();
     document.querySelectorAll('.__8pvtm').forEach(btn => {
-      const txt = btn.textContent.trim().toLowerCase();
+      const txt = btn.textContent.replace(/[▾▼]/g, '').trim().toLowerCase();
       const span = btn.querySelector('.c2zll');
       const bar = btn.querySelector('.mh28o');
-      if (label && txt === label.toLowerCase()) {
+      if (cleanLabel && txt === cleanLabel) {
         btn.classList.add('zp-tab-active');
         if (span) span.style.color = '#111111';
         if (bar) { bar.style.opacity = '1'; bar.style.backgroundColor = '#111111'; }
@@ -1874,16 +1875,36 @@
     const title = catObj ? catObj.name : catHandle.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
     document.title = `${title} | Shills Professional`;
 
-    let matched = state.products.filter(p => p.section.toLowerCase() === title.toLowerCase());
-    if (matched.length === 0) {
-      const terms = catHandle.split('-').filter(t => t.length > 2);
-      matched = state.products.filter(p => terms.some(t => `${p.name} ${p.section} ${p.desc}`.toLowerCase().includes(t)));
+    if (state._lastCatHandle !== catHandle) {
+      state._lastCatHandle = catHandle;
+      state.plpPriceFilter = 'all';
+      state.plpTypeFilter = 'all';
     }
-    if (matched.length === 0) matched = [...state.products];
+
+    let baseMatched = state.products.filter(p => p.section.toLowerCase() === title.toLowerCase());
+    if (baseMatched.length === 0) {
+      const terms = catHandle.split('-').filter(t => t.length > 2);
+      baseMatched = state.products.filter(p => terms.some(t => `${p.name} ${p.section} ${p.desc}`.toLowerCase().includes(t)));
+    }
+    if (baseMatched.length === 0) baseMatched = [...state.products];
+
+    let matched = baseMatched.filter(p => {
+      if (state.plpPriceFilter === 'under-399' && p.price > 399) return false;
+      if (state.plpPriceFilter === '400-799' && (p.price < 400 || p.price > 799)) return false;
+      if (state.plpPriceFilter === '800-plus' && p.price < 800) return false;
+      if (state.plpTypeFilter === 'multi-shade' && !(p.variants && p.variants.length > 1)) return false;
+      if (state.plpTypeFilter === 'cat-eye' && !`${p.name} ${p.desc}`.toLowerCase().includes('cat eye')) return false;
+      if (state.plpTypeFilter === 'glitter' && !`${p.name} ${p.desc}`.toLowerCase().includes('glitter')) return false;
+      return true;
+    });
 
     if (state.activeSort === 'price-asc') matched.sort((a, b) => a.price - b.price);
     else if (state.activeSort === 'price-desc') matched.sort((a, b) => b.price - a.price);
     else if (state.activeSort === 'rating') matched.sort((a, b) => (b.rating || 0) - (a.rating || 0));
+
+    const hasMulti = baseMatched.some(p => p.variants && p.variants.length > 1);
+    const hasCatEye = baseMatched.some(p => `${p.name} ${p.desc}`.toLowerCase().includes('cat eye'));
+    const hasGlitter = baseMatched.some(p => `${p.name} ${p.desc}`.toLowerCase().includes('glitter'));
 
     const html = `
       <nav class="zp-breadcrumb">
@@ -1902,10 +1923,10 @@
         </aside>
 
         <div>
-          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 1rem; background: #ffffff; padding: 1rem 1.25rem; border-radius: 0.75rem; border: 1px solid #ece9f2;">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 0.75rem; background: #ffffff; padding: 1rem 1.25rem; border-radius: 0.75rem; border: 1px solid #ece9f2;">
             <div>
               <h1 style="margin: 0; font-size: 1.25rem; font-weight: 600; color: #111111; letter-spacing: -0.015em;">${esc(title)}</h1>
-              <p style="margin: 2px 0 0 0; font-size: 0.8rem; color: #71717a;">Showing ${matched.length} Shills Professional products</p>
+              <p style="margin: 2px 0 0 0; font-size: 0.8rem; color: #71717a;">Showing ${matched.length} of ${baseMatched.length} Shills Professional products</p>
             </div>
             <select id="zpSortSelect" style="padding: 0.45rem 0.75rem; border: 1px solid #e4e4e7; border-radius: 0.5rem; font-size: 0.8rem; font-weight: 500; color: #18181b; background: #ffffff; cursor: pointer;">
               <option value="relevance" ${state.activeSort === 'relevance' ? 'selected' : ''}>Sort: Relevance</option>
@@ -1915,9 +1936,26 @@
             </select>
           </div>
 
-          <div class="zp-prod-grid">
-            ${matched.map(renderProductCard).join('')}
+          <div class="shills-filter-bar">
+            <button type="button" class="shills-filter-pill ${state.plpPriceFilter === 'all' && state.plpTypeFilter === 'all' ? 'active' : ''}" data-filter-reset="1">All (${baseMatched.length})</button>
+            <button type="button" class="shills-filter-pill ${state.plpPriceFilter === 'under-399' ? 'active' : ''}" data-price-filter="under-399">Under ₹399</button>
+            <button type="button" class="shills-filter-pill ${state.plpPriceFilter === '400-799' ? 'active' : ''}" data-price-filter="400-799">₹400 – ₹799</button>
+            <button type="button" class="shills-filter-pill ${state.plpPriceFilter === '800-plus' ? 'active' : ''}" data-price-filter="800-plus">₹800+</button>
+            ${hasMulti ? `<button type="button" class="shills-filter-pill ${state.plpTypeFilter === 'multi-shade' ? 'active' : ''}" data-type-filter="multi-shade">🎨 Multi-Shade</button>` : ''}
+            ${hasCatEye ? `<button type="button" class="shills-filter-pill ${state.plpTypeFilter === 'cat-eye' ? 'active' : ''}" data-type-filter="cat-eye">✨ Cat Eye</button>` : ''}
+            ${hasGlitter ? `<button type="button" class="shills-filter-pill ${state.plpTypeFilter === 'glitter' ? 'active' : ''}" data-type-filter="glitter">💎 Glitter</button>` : ''}
           </div>
+
+          ${matched.length === 0 ? `
+            <div style="background: #ffffff; border: 1px solid #ece9f2; border-radius: 14px; padding: 2.5rem 1.5rem; text-align: center;">
+              <p style="font-size: 0.95rem; font-weight: 600; color: #111111; margin: 0 0 8px 0;">No products match these filters</p>
+              <button type="button" class="shills-filter-pill active" data-filter-reset="1">Clear Filters</button>
+            </div>
+          ` : `
+            <div class="zp-prod-grid">
+              ${matched.map(renderProductCard).join('')}
+            </div>
+          `}
         </div>
       </div>
     `;
@@ -1932,6 +1970,30 @@
         renderCategoryPage(catHandle, activePath);
       });
     }
+
+    document.querySelectorAll('[data-price-filter]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const val = btn.dataset.priceFilter;
+        state.plpPriceFilter = (state.plpPriceFilter === val) ? 'all' : val;
+        renderCategoryPage(catHandle, activePath);
+      });
+    });
+
+    document.querySelectorAll('[data-type-filter]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const val = btn.dataset.typeFilter;
+        state.plpTypeFilter = (state.plpTypeFilter === val) ? 'all' : val;
+        renderCategoryPage(catHandle, activePath);
+      });
+    });
+
+    document.querySelectorAll('[data-filter-reset]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.plpPriceFilter = 'all';
+        state.plpTypeFilter = 'all';
+        renderCategoryPage(catHandle, activePath);
+      });
+    });
   }
 
   // --- Full Search Page ---
@@ -2479,12 +2541,89 @@
     window.addEventListener('popstate', handleRoute);
   }
 
+  function initPredictiveSearch() {
+    const searchSlot = document.querySelector('.TCkxs');
+    if (!searchSlot) return;
+    searchSlot.innerHTML = `
+      <div class="shills-search-wrap" id="headerSearchWrap">
+        <svg fill="none" height="16" viewBox="0 0 15 15" width="16" style="flex-shrink:0; color:#52525b;">
+          <path clip-rule="evenodd" d="M2 6.5C2 4.01472 4.01472 2 6.5 2C8.98528 2 11 4.01472 11 6.5C11 8.98528 8.98528 11 6.5 11C4.01472 11 2 8.98528 2 6.5ZM6.5 1C3.46243 1 1 3.46243 1 6.5C1 9.53757 3.46243 12 6.5 12C9.53757 12 12 9.53757 12 6.5C12 3.46243 9.53757 1 6.5 1ZM11.2669 10.4068C11.0773 10.206 10.7609 10.1969 10.5601 10.3864C10.3593 10.576 10.3502 10.8924 10.5397 11.0932L13.1368 13.8442C13.3264 14.045 13.6428 14.0541 13.8436 13.8646C14.0444 13.675 14.0535 13.3585 13.864 13.1577L11.2669 10.4068Z" fill="currentColor" fill-rule="evenodd"></path>
+        </svg>
+        <input type="search" id="headerSearchInput" class="shills-search-input" placeholder="Search 310+ gel polishes, shades (SPG-061), lamps & makeup..." autocomplete="off" aria-label="Search for products" />
+        <div id="headerSearchDropdown" class="shills-search-dropdown"></div>
+      </div>
+    `;
+
+    const input = document.getElementById('headerSearchInput');
+    const dropdown = document.getElementById('headerSearchDropdown');
+    if (!input || !dropdown) return;
+
+    function renderDropdown(q) {
+      const term = (q || '').trim().toLowerCase();
+      if (term.length < 2) {
+        dropdown.classList.remove('open');
+        dropdown.innerHTML = '';
+        return;
+      }
+      const matches = state.products.filter(p => {
+        const varText = (p.variants || []).map(v => v.label).join(' ');
+        return `${p.name} ${p.section} ${p.desc} ${varText}`.toLowerCase().includes(term);
+      }).slice(0, 6);
+
+      if (matches.length === 0) {
+        dropdown.innerHTML = `<div style="padding: 14px; text-align: center; font-size: 0.8rem; color: #71717a;">No products found for "${esc(q)}"</div>`;
+      } else {
+        dropdown.innerHTML = matches.map(p => `
+          <div class="shills-search-item" data-search-url="${esc(p.url)}">
+            <img src="${esc(p.image)}" alt="${esc(p.name)}" />
+            <div style="flex:1; min-width:0;">
+              <div style="font-size: 0.8rem; font-weight: 600; color: #111111; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${esc(p.name)}</div>
+              <div style="font-size: 0.72rem; color: #71717a;">${esc(p.section)}${p.variants && p.variants.length > 1 ? ` • ${p.variants.length} Shades` : ''}</div>
+            </div>
+            <div style="font-size: 0.82rem; font-weight: 700; color: #111111; flex-shrink:0;">₹${p.price}</div>
+          </div>
+        `).join('') + `<button type="button" class="shills-search-footer-btn" id="searchViewAllBtn">View all results for "${esc(q)}" →</button>`;
+      }
+      dropdown.classList.add('open');
+
+      dropdown.querySelectorAll('.shills-search-item').forEach(el => {
+        el.addEventListener('click', () => {
+          dropdown.classList.remove('open');
+          navigateTo(el.dataset.searchUrl);
+        });
+      });
+      const allBtn = document.getElementById('searchViewAllBtn');
+      if (allBtn) {
+        allBtn.addEventListener('click', () => {
+          dropdown.classList.remove('open');
+          navigateTo(`/search?query=${encodeURIComponent(q.trim())}`);
+        });
+      }
+    }
+
+    input.addEventListener('input', () => renderDropdown(input.value));
+    input.addEventListener('focus', () => { if (input.value.trim().length >= 2) renderDropdown(input.value); });
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        dropdown.classList.remove('open');
+        navigateTo(`/search?query=${encodeURIComponent(input.value.trim())}`);
+      } else if (e.key === 'Escape') {
+        dropdown.classList.remove('open');
+      }
+    });
+    document.addEventListener('click', (e) => {
+      if (!searchSlot.contains(e.target)) dropdown.classList.remove('open');
+    });
+  }
+
   window.addEventListener('DOMContentLoaded', async () => {
     ensureContainers();
     await loadCatalog();
     updateLocationUI();
     updateUserUI();
     updateCartUI();
+    initPredictiveSearch();
     bindGlobalEvents();
     initMegaMenu();
     handleRoute();
