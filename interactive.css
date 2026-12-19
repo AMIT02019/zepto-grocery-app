@@ -1352,29 +1352,42 @@ footer img[alt="Shills Professional"] {
    LUXURY FASHION & BEAUTY THEME OVERRIDES
    ==================================================================== */
 
-/* Top Luxury Announcement Bar */
+/* Top Luxury Announcement Bar (Infinite Marquee) */
 .shills-top-announcement-bar {
   background: linear-gradient(90deg, #13071d 0%, #2c093f 50%, #13071d 100%);
   color: #f8f6fb;
   font-size: 0.74rem;
   font-weight: 500;
   letter-spacing: 0.045em;
-  padding: 8px 16px;
-  text-align: center;
+  padding: 8px 0;
   border-bottom: 1px solid rgba(231, 198, 126, 0.25);
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
 }
 .shills-top-announcement-bar strong {
   color: #e7c67e;
   font-weight: 700;
 }
+.shills-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: shillsAnnouncementMarquee 28s linear infinite;
+  will-change: transform;
+}
+.shills-top-announcement-bar:hover .shills-marquee-track {
+  animation-play-state: paused;
+}
 .shills-announcement-inner {
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 14px;
-  flex-wrap: wrap;
-  max-width: 1450px;
-  margin: 0 auto;
+  gap: 18px;
+  padding-right: 18px;
+  flex-shrink: 0;
+}
+@keyframes shillsAnnouncementMarquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
 }
 .shills-announcement-divider {
   color: #e7c67e;
@@ -2334,11 +2347,8 @@ a[data-testid="search-bar-icon"] span {
 
 @media (max-width: 768px) {
   .shills-top-announcement-bar {
-    padding: 6px 10px !important;
+    padding: 6px 0 !important;
     font-size: 0.7rem !important;
-  }
-  .shills-announcement-inner > span:not(:first-child) {
-    display: none !important;
   }
   .__9vKLE {
     width: 100% !important;
