@@ -1042,32 +1042,31 @@ footer.RuYse {
 
 .shills-cat-img {
   width: 100% !important;
-  height: 84px !important;
+  height: 102px !important;
   border-radius: 10px !important;
-  background: #fbfafc !important;
-  border: 1px solid #f5f2f9 !important;
+  background: linear-gradient(180deg, #faf8fc 0%, #f3eff9 100%) !important;
+  border: none !important;
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
   overflow: hidden !important;
-  padding: 8px !important;
-  margin-bottom: 8px !important;
-  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s, border-color 0.2s !important;
+  padding: 10px !important;
+  margin-bottom: 10px !important;
+  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), background 0.2s !important;
 }
 
 .shills-cat-tile:hover .shills-cat-img {
-  background: #fdf4ff !important;
-  border-color: #f3e8ff !important;
+  background: linear-gradient(180deg, #f8f2ff 0%, #efe6fa 100%) !important;
 }
 
 .shills-cat-img img {
-  max-width: 100% !important;
-  max-height: 100% !important;
+  max-width: 92% !important;
+  max-height: 92% !important;
   width: auto !important;
   height: auto !important;
   object-fit: contain !important;
+  mix-blend-mode: multiply !important;
   transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
-  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.04)) !important;
 }
 
 .shills-cat-tile:hover .shills-cat-img img {
@@ -1104,13 +1103,7 @@ footer.RuYse {
 }
 
 .shills-cat-sub {
-  font-family: 'Manrope', sans-serif !important;
-  font-size: 0.68rem !important;
-  font-weight: 500 !important;
-  color: #a1a1aa !important;
-  margin-top: 3px !important;
-  letter-spacing: 0.02em !important;
-  transition: color 0.15s ease !important;
+  display: none !important;
 }
 
 .shills-cat-tile:hover .shills-cat-sub {
@@ -1450,6 +1443,21 @@ header.oD_gP {
 .qYyEi button[data-testid="cart-btn"] span.text-sm {
   color: #ffffff !important;
   font-weight: 600 !important;
+}
+.qYyEi button[data-testid="cart-btn"] .animate-ping-short {
+  display: none !important;
+}
+.qYyEi button[data-testid="cart-btn"] [data-testid="cart-items-number"] {
+  background: #e7c67e !important;
+  color: #111111 !important;
+  font-weight: 800 !important;
+  font-size: 10px !important;
+  width: 20px !important;
+  height: 20px !important;
+  padding: 0 !important;
+  border-radius: 9999px !important;
+  border: 2px solid #ffffff !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2) !important;
 }
 .qO5yx button > div,
 .qYyEi button[data-testid="cart-btn"] {
