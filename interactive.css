@@ -1378,6 +1378,8 @@ footer img[alt="Shills Professional"] {
 
 /* Header & Search Bar */
 header.oD_gP {
+  position: relative !important;
+  z-index: 9600 !important;
   background: #ffffff !important;
   border-bottom: 1px solid #f0edf5 !important;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.02) !important;
@@ -1423,6 +1425,10 @@ a[data-testid="search-bar-icon"]:hover {
   font-size: 0.82rem !important;
   letter-spacing: 0.01em !important;
   transition: color 0.15s ease !important;
+}
+.__8pvtm:not(.zp-tab-active) .mh28o {
+  opacity: 0 !important;
+  background-color: transparent !important;
 }
 .__8pvtm:not(.zp-tab-active):hover .c2zll {
   color: #111111 !important;
@@ -2219,7 +2225,7 @@ a[data-testid="search-bar-icon"] span {
   .shills-slider-prev { left: 8px !important; }
   .shills-slider-next { right: 8px !important; }
   .shills-luxury-footer {
-    padding-bottom: 92px !important;
+    padding-bottom: 118px !important;
   }
   .shills-footer-bottom {
     flex-direction: column !important;
