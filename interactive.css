@@ -1500,13 +1500,14 @@ header.oD_gP {
 }
 @media (min-width: 1024px) {
   .embla__container {
-    justify-content: center !important;
-    gap: 4px !important;
+    width: 100% !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
   }
 }
 .__8pvtm {
   cursor: pointer !important;
-  padding: 10px 13px !important;
+  padding: 12px 18px !important;
   border-radius: 8px 8px 0 0 !important;
   transition: all 0.15s ease !important;
 }
