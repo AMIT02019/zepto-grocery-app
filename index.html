@@ -238,13 +238,13 @@
        <footer class="shills-luxury-footer">
         <div class="shills-footer-newsletter-wrap">
          <div class="shills-newsletter-content">
-          <span class="shills-newsletter-tag">VIP ARTIST CIRCLE</span>
-          <h3 class="shills-newsletter-title">Join The Professional Beauty Club</h3>
-          <p class="shills-newsletter-desc">Subscribe for exclusive wholesale privileges, seasonal color drop access, and 10% off your first salon order.</p>
+          <span class="shills-newsletter-tag">THE STUDIO EDIT</span>
+          <h3 class="shills-newsletter-title">Join the Shills Pro Circle</h3>
+          <p class="shills-newsletter-desc">Receive early access to seasonal shade drops, salon wholesale privileges, and 10% off your first order.</p>
          </div>
-         <form class="shills-newsletter-form" onsubmit="event.preventDefault(); alert('Welcome to Shills Pro Club! Coupon code WELCOME10 has been sent to your email.');">
-          <input type="email" placeholder="Enter your email address..." required class="shills-newsletter-input" />
-          <button type="submit" class="shills-newsletter-btn">SUBSCRIBE</button>
+         <form class="shills-newsletter-form" onsubmit="event.preventDefault(); const inp=this.querySelector('input'); if(inp){inp.value='';} const btn=this.querySelector('button'); if(btn){btn.textContent='Joined ✓'; setTimeout(()=>btn.textContent='Join Club →',3000);}">
+          <input type="email" placeholder="Enter your email address" required class="shills-newsletter-input" />
+          <button type="submit" class="shills-newsletter-btn">Join Club →</button>
          </form>
         </div>
 
@@ -252,61 +252,77 @@
          <div class="shills-footer-col shills-footer-brand-col">
           <img alt="Shills Professional" src="/assets/brand/shills-logo-white.png" class="shills-footer-logo">
           <p class="shills-footer-about">
-           India's premier salon-grade cosmetics, professional UV/LED gel polishes, nail extensions, skincare &amp; beauty essentials engineered for certified nail artists and premium studios.
+           India's premier salon-grade cosmetics, UV/LED gel polishes, nail extensions, skincare &amp; beauty essentials trusted by 5,000+ certified nail artists and studios.
           </p>
-          <div class="shills-footer-badges">
-           <span class="shills-badge-pill">💅 5,000+ Salons</span>
-           <span class="shills-badge-pill">✨ Toxin-Free 21-Day Wear</span>
-           <span class="shills-badge-pill">🔒 100% Authentic</span>
+          <div class="shills-footer-socials">
+           <a href="https://www.instagram.com/shillsprofessional/" target="_blank" rel="noopener" aria-label="Instagram" class="shills-social-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+           </a>
+           <a href="https://www.youtube.com/@ShillsProfessional.Official" target="_blank" rel="noopener" aria-label="YouTube" class="shills-social-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+           </a>
+           <a href="https://www.facebook.com/shillsprofessional/" target="_blank" rel="noopener" aria-label="Facebook" class="shills-social-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+           </a>
           </div>
          </div>
 
          <div class="shills-footer-col">
           <h4 class="shills-footer-heading">Nail Systems</h4>
           <ul class="shills-footer-links">
-           <li><a href="/cn/gel-polish" data-spa-nav="/cn/gel-polish">UV/LED Gel Polish (120+ Shades)</a></li>
-           <li><a href="/cn/cat-eye-kit" data-spa-nav="/cn/cat-eye-kit">9D Silk Cat Eye &amp; Glitters</a></li>
-           <li><a href="/cn/nail-extension" data-spa-nav="/cn/nail-extension">Poly Gel &amp; Builder Extensions</a></li>
-           <li><a href="/cn/nail-lamp" data-spa-nav="/cn/nail-lamp">High-Power UV/LED Lamps</a></li>
-           <li><a href="/cn/top-coat" data-spa-nav="/cn/top-coat">Diamond Top &amp; Base Coats</a></li>
-           <li><a href="/cn/nail-tool" data-spa-nav="/cn/nail-tool">Precision Pro Nail Tools &amp; Brushes</a></li>
+           <li><a href="/cn/gel-polish" data-spa-nav="/cn/gel-polish">UV/LED Gel Polish</a></li>
+           <li><a href="/cn/cat-eye-kit" data-spa-nav="/cn/cat-eye-kit">9D Silk Cat Eye</a></li>
+           <li><a href="/cn/nail-extension" data-spa-nav="/cn/nail-extension">Poly Gel &amp; Extensions</a></li>
+           <li><a href="/cn/nail-lamp" data-spa-nav="/cn/nail-lamp">UV/LED Nail Lamps</a></li>
+           <li><a href="/cn/top-coat" data-spa-nav="/cn/top-coat">Top &amp; Base Coats</a></li>
+           <li><a href="/cn/nail-tool" data-spa-nav="/cn/nail-tool">Nail Tools &amp; Brushes</a></li>
           </ul>
          </div>
 
          <div class="shills-footer-col">
-          <h4 class="shills-footer-heading">Beauty &amp; Makeup</h4>
+          <h4 class="shills-footer-heading">Beauty &amp; Care</h4>
           <ul class="shills-footer-links">
-           <li><a href="/cn/make-up" data-spa-nav="/cn/make-up">Amore Matte Velvet Lipsticks</a></li>
-           <li><a href="/cn/make-up" data-spa-nav="/cn/make-up">HD Foundation &amp; Palettes</a></li>
-           <li><a href="/cn/skin-care" data-spa-nav="/cn/skin-care">Retinol &amp; Vitamin C Facial Kits</a></li>
-           <li><a href="/cn/face" data-spa-nav="/cn/face">Thermal Face Care &amp; Primers</a></li>
-           <li><a href="/cn/hair" data-spa-nav="/cn/hair">Salon Hair Care &amp; Styling</a></li>
-           <li><a href="/cn/best-selling" data-spa-nav="/cn/best-selling">Top Bestsellers</a></li>
+           <li><a href="/cn/make-up" data-spa-nav="/cn/make-up">Amore Matte Lipsticks</a></li>
+           <li><a href="/cn/make-up" data-spa-nav="/cn/make-up">HD Foundations &amp; Blush</a></li>
+           <li><a href="/cn/skin-care" data-spa-nav="/cn/skin-care">De-Tan &amp; Facial Kits</a></li>
+           <li><a href="/cn/face" data-spa-nav="/cn/face">Face Care &amp; Primers</a></li>
+           <li><a href="/cn/hair" data-spa-nav="/cn/hair">Hair Care &amp; Styling</a></li>
+           <li><a href="/cn/best-selling" data-spa-nav="/cn/best-selling">Best Sellers</a></li>
           </ul>
          </div>
 
          <div class="shills-footer-col">
-          <h4 class="shills-footer-heading">Salon Pro &amp; Help</h4>
+          <h4 class="shills-footer-heading">Policies</h4>
           <ul class="shills-footer-links">
-           <li><a href="/cn/best-selling" data-spa-nav="/cn/best-selling">Salon Bulk &amp; Academy Kits</a></li>
-           <li><a href="/cn/best-selling" data-spa-nav="/cn/best-selling">Track Salon Order</a></li>
+           <li><a href="/cn/best-selling" data-spa-nav="/cn/best-selling">Shipping Policy</a></li>
+           <li><a href="/cn/best-selling" data-spa-nav="/cn/best-selling">Return &amp; Refund Policy</a></li>
            <li><a href="/cn/best-selling" data-spa-nav="/cn/best-selling">7-Day Appliance Warranty</a></li>
+           <li><a href="/cn/best-selling" data-spa-nav="/cn/best-selling">Privacy Policy</a></li>
+           <li><a href="/cn/best-selling" data-spa-nav="/cn/best-selling">Terms of Service</a></li>
+          </ul>
+         </div>
+
+         <div class="shills-footer-col">
+          <h4 class="shills-footer-heading">Connect</h4>
+          <ul class="shills-footer-links">
+           <li><span class="shills-footer-meta">Mon – Fri, 10:00 AM – 7:00 PM</span></li>
            <li><a href="mailto:customercare@shillsprofessional.com">customercare@shillsprofessional.com</a></li>
-           <li><a href="tel:+919967764352">📞 +91 9967764352 (Mon–Fri, 10–7)</a></li>
+           <li><a href="tel:+919967764352">+91 99677 64352</a></li>
+           <li><span class="shills-footer-seal">100% Authentic • Cruelty-Free</span></li>
           </ul>
          </div>
         </div>
 
         <div class="shills-footer-bottom">
          <div class="shills-copyright">
-          &copy; 2026 Shills Professional. All Rights Reserved. Crafted for Professional Salons &amp; Beauty Artists.
+          &copy; 2026 Shills Professional. All Rights Reserved.
          </div>
-         <div class="shills-trust-inline">
-          <span>🔒 256-Bit SSL Secured</span>
-          <span>•</span>
-          <span>💳 Razorpay • UPI • Cards</span>
-          <span>•</span>
-          <span>⚡ Direct Express Dispatch</span>
+         <div class="shills-payment-pills">
+          <span class="shills-pay-pill">UPI</span>
+          <span class="shills-pay-pill">VISA</span>
+          <span class="shills-pay-pill">Mastercard</span>
+          <span class="shills-pay-pill">Razorpay</span>
+          <span class="shills-pay-pill">256-Bit SSL</span>
          </div>
         </div>
        </footer>

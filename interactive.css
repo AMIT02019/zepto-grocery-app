@@ -1654,13 +1654,13 @@ header.oD_gP {
 }
 
 
-/* Luxury Salon Boutique Footer */
+/* Luxury Salon Boutique Footer (Minimalist Modern Editorial) */
 footer.shills-luxury-footer,
 .shills-luxury-footer {
-  background: #0d0d12 !important;
-  color: #d4d4d8 !important;
-  margin: 3.5rem 0 0 0 !important;
-  padding: 3.5rem 1.5rem 2.5rem 1.5rem !important;
+  background: #0a0a0d !important;
+  color: #a1a1aa !important;
+  margin: 4rem 0 0 0 !important;
+  padding: 3.5rem 1.5rem 2.25rem 1.5rem !important;
   border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
   width: 100% !important;
   max-width: 100% !important;
@@ -1669,86 +1669,89 @@ footer.shills-luxury-footer,
 .shills-footer-newsletter-wrap {
   max-width: 1450px;
   margin: 0 auto 3rem auto;
-  padding: 2.25rem;
-  background: linear-gradient(135deg, #1b0e27 0%, #2e083c 50%, #150921 100%);
-  border: 1px solid rgba(197, 160, 89, 0.3);
-  border-radius: 20px;
+  padding: 0 0 2.5rem 0;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 2rem;
   flex-wrap: wrap;
-  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
+  box-shadow: none;
 }
 .shills-newsletter-tag {
   font-size: 0.68rem;
   font-weight: 600;
-  color: #c5a059;
-  letter-spacing: 0.12em;
+  color: #e7c67e;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
 }
 .shills-newsletter-title {
   font-size: 1.45rem;
-  font-weight: 700;
+  font-weight: 600;
   color: #ffffff;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.02em;
   margin: 0.35rem 0;
 }
 .shills-newsletter-desc {
   font-size: 0.82rem;
-  color: #d4d4d8;
+  color: #a1a1aa;
   margin: 0;
-  max-width: 580px;
-  line-height: 1.5;
+  max-width: 520px;
+  line-height: 1.55;
 }
 .shills-newsletter-form {
   display: flex;
   gap: 10px;
   flex: 1;
-  max-width: 480px;
-  min-width: 280px;
+  max-width: 440px;
+  min-width: 260px;
 }
 .shills-newsletter-input {
   flex: 1;
-  padding: 11px 18px;
+  padding: 11px 16px;
   border-radius: 9999px;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
   color: #ffffff;
   font-size: 0.82rem;
   outline: none;
+  transition: border-color 0.2s, background 0.2s;
 }
 .shills-newsletter-input::placeholder {
-  color: #a1a1aa;
+  color: #71717a;
 }
 .shills-newsletter-input:focus {
-  border-color: #c5a059;
-  background: rgba(255, 255, 255, 0.12);
+  border-color: #e7c67e;
+  background: rgba(255, 255, 255, 0.08);
 }
 .shills-newsletter-btn {
-  background: #ffffff;
-  color: #111111;
+  background: #e7c67e;
+  color: #0a0a0d;
   border: none;
   border-radius: 9999px;
   padding: 11px 22px;
-  font-weight: 600;
-  font-size: 0.76rem;
-  letter-spacing: 0.04em;
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
   cursor: pointer;
-  transition: background 0.2s, transform 0.2s;
+  white-space: nowrap;
+  transition: background 0.2s, transform 0.15s;
 }
 .shills-newsletter-btn:hover {
-  background: #c5a059;
-  color: #000000;
-  transform: scale(1.02);
+  background: #ffffff;
+  color: #0a0a0d;
+  transform: translateY(-1px);
 }
 .shills-footer-main {
   max-width: 1450px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr 1fr;
-  gap: 2.5rem;
-  padding-bottom: 2.5rem;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr 1.15fr;
+  gap: 2.25rem;
+  padding-bottom: 2.75rem;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 @media (max-width: 1024px) {
@@ -1759,12 +1762,13 @@ footer.shills-luxury-footer,
 @media (max-width: 640px) {
   .shills-footer-main {
     grid-template-columns: 1fr;
+    gap: 1.75rem;
   }
 }
 .shills-footer-logo {
-  height: 38px;
+  height: 36px;
   width: auto;
-  max-width: 160px;
+  max-width: 150px;
   object-fit: contain;
   margin-bottom: 1rem;
   filter: brightness(100);
@@ -1772,31 +1776,41 @@ footer.shills-luxury-footer,
 .shills-footer-about {
   font-size: 0.8rem;
   color: #a1a1aa;
-  line-height: 1.6;
+  line-height: 1.65;
   margin: 0 0 1.25rem 0;
+  max-width: 300px;
 }
-.shills-footer-badges {
+.shills-footer-socials {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+  align-items: center;
+  gap: 10px;
 }
-.shills-badge-pill {
-  font-size: 0.7rem;
-  font-weight: 500;
-  letter-spacing: 0.02em;
+.shills-social-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.03);
   color: #d4d4d8;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 9999px;
-  padding: 4px 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: border-color 0.2s, background 0.2s, color 0.2s, transform 0.2s;
+}
+.shills-social-btn:hover {
+  border-color: #e7c67e;
+  background: rgba(231, 198, 126, 0.12);
+  color: #e7c67e;
+  transform: translateY(-2px);
 }
 .shills-footer-heading {
-  font-size: 0.76rem;
+  font-size: 0.72rem;
   font-weight: 600;
   color: #ffffff;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  margin: 0 0 1.15rem 0;
+  margin: 0 0 1.1rem 0;
 }
 .shills-footer-links {
   list-style: none;
@@ -1804,7 +1818,7 @@ footer.shills-luxury-footer,
   margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 9px;
+  gap: 10px;
 }
 .shills-footer-links li a {
   color: #a1a1aa;
@@ -1817,6 +1831,23 @@ footer.shills-luxury-footer,
   color: #ffffff;
   transform: translateX(3px);
 }
+.shills-footer-meta {
+  font-size: 0.78rem;
+  color: #71717a;
+  display: block;
+}
+.shills-footer-seal {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #e7c67e;
+  border: 1px solid rgba(231, 198, 126, 0.3);
+  background: rgba(231, 198, 126, 0.06);
+  padding: 4px 10px;
+  border-radius: 9999px;
+}
 .shills-footer-bottom {
   max-width: 1450px;
   margin: 1.5rem auto 0 auto;
@@ -1825,14 +1856,24 @@ footer.shills-luxury-footer,
   align-items: center;
   flex-wrap: wrap;
   gap: 12px;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   color: #71717a;
 }
-.shills-trust-inline {
+.shills-payment-pills {
   display: flex;
   align-items: center;
-  gap: 10px;
-  color: #a1a1aa;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.shills-pay-pill {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: #d4d4d8;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 6px;
+  padding: 4px 9px;
 }
 
 /* Luxury Cart Drawer & Checkout Buttons */
