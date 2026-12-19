@@ -498,8 +498,8 @@
     const reels = [
       {
         id: "reel-1",
-        title: "Uv/Led 9d Silk Cat Rye Soak Off Gel Polish...",
-        fullTitle: "Uv/Led 9d Silk Cat Rye Soak Off Gel Polish Magnetic Gel Nail Polish With Silky Velvet Shimmer",
+        title: "UV/LED 9D Silk Cat Eye Soak Off Gel Polish...",
+        fullTitle: "UV/LED 9D Silk Cat Eye Soak Off Gel Polish Magnetic Gel Nail Polish With Silky Velvet Shimmer",
         price: "569",
         mrp: "749",
         handle: "silk-9d-cat-eye-gel-polish-7-5ml",
@@ -534,8 +534,8 @@
       },
       {
         id: "reel-4",
-        title: "Uv/Led 9d Silk Cat Rye Soak Off Gel Polish...",
-        fullTitle: "Uv/Led 9d Silk Cat Rye Soak Off Gel Polish Magnetic Gel Nail Polish With Silky Velvet Shimmer",
+        title: "UV/LED 9D Silk Cat Eye Soak Off Gel Polish...",
+        fullTitle: "UV/LED 9D Silk Cat Eye Soak Off Gel Polish Magnetic Gel Nail Polish With Silky Velvet Shimmer",
         price: "569",
         mrp: "749",
         handle: "silk-9d-cat-eye-gel-polish-7-5ml",

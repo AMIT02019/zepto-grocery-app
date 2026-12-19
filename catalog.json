@@ -201,22 +201,26 @@
         {
           "label": "spg-123",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/123_01.jpg"
         },
         {
           "label": "spg-124",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/124_01.jpg"
         },
         {
           "label": "spg-125",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/125_01.jpg"
         },
         {
           "label": "spg-126",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/126_01.jpg"
         }
       ]
     },
@@ -254,22 +258,26 @@
         {
           "label": "spg-135",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/135_01.jpg"
         },
         {
           "label": "spg-136",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/136_01.jpg"
         },
         {
           "label": "spg-137",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/137_01.jpg"
         },
         {
           "label": "spg-138",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/138_01.jpg"
         }
       ]
     },
@@ -307,22 +315,26 @@
         {
           "label": "spg-219",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/219_1.jpg"
         },
         {
           "label": "spg-220",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/220_1.jpg"
         },
         {
           "label": "spg-221",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/221_1.jpg"
         },
         {
           "label": "spg-222",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/222_1.jpg"
         }
       ]
     },
@@ -360,22 +372,26 @@
         {
           "label": "spg-228",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/228_1.jpg"
         },
         {
           "label": "spg-273",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/273_1.jpg"
         },
         {
           "label": "spg-329",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/329_1.jpg"
         },
         {
           "label": "spg-353",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/353_01.jpg"
         }
       ]
     },
@@ -413,22 +429,26 @@
         {
           "label": "spg-231",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/231_1.jpg"
         },
         {
           "label": "spg-232",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/232_1.jpg"
         },
         {
           "label": "spg-233",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/233_1.jpg"
         },
         {
           "label": "spg-234",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/234_1.jpg"
         }
       ]
     },
@@ -466,12 +486,14 @@
         {
           "label": "spg-239",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/239_1.jpg"
         },
         {
           "label": "spg-240",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/240_1.jpg"
         }
       ]
     },
@@ -509,22 +531,26 @@
         {
           "label": "spg-243",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/243_1.jpg"
         },
         {
           "label": "spg-244",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/244_1.jpg"
         },
         {
           "label": "spg-245",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/245_1.jpg"
         },
         {
           "label": "spg-246",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/246_1.jpg"
         }
       ]
     },
@@ -562,22 +588,26 @@
         {
           "label": "spg-253",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/253_1.jpg"
         },
         {
           "label": "spg-254",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/254_1.jpg"
         },
         {
           "label": "spg-255",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/255_1.jpg"
         },
         {
           "label": "spg-256",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/256_1.jpg"
         }
       ]
     },
@@ -615,22 +645,26 @@
         {
           "label": "spg-262",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/262_1.jpg"
         },
         {
           "label": "spg-263",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/263_1.jpg"
         },
         {
           "label": "spg-264",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/264_1.jpg"
         },
         {
           "label": "spg-265",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/265_1.jpg"
         }
       ]
     },
@@ -668,22 +702,26 @@
         {
           "label": "spg-269",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/269_1.jpg"
         },
         {
           "label": "spg-270",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/270_1.jpg"
         },
         {
           "label": "spg-271",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/271_1.jpg"
         },
         {
           "label": "spg-272",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/272_1.jpg"
         }
       ]
     },
@@ -721,22 +759,26 @@
         {
           "label": "spg-276",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/276_1.jpg"
         },
         {
           "label": "spg-277",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/277_1.jpg"
         },
         {
           "label": "spg-278",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/278_1.jpg"
         },
         {
           "label": "spg-279",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/279_1.jpg"
         }
       ]
     },
@@ -774,17 +816,20 @@
         {
           "label": "spg-282",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/282_1.jpg"
         },
         {
           "label": "spg-283",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/283_1.jpg"
         },
         {
           "label": "spg-284",
           "price": 474,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/284_1.jpg"
         }
       ]
     },
@@ -855,22 +900,26 @@
         {
           "label": "SPG-301",
           "price": 269,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/301_1.jpg"
         },
         {
           "label": "SPG-302",
           "price": 269,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/302_1.jpg"
         },
         {
           "label": "SPG-303",
           "price": 269,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/303_1.jpg"
         },
         {
           "label": "SPG-304",
           "price": 269,
-          "mrp": 299
+          "mrp": 299,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/304_1.jpg"
         }
       ]
     },
@@ -908,22 +957,26 @@
         {
           "label": "spg-289",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/289_1.jpg"
         },
         {
           "label": "spg-290",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/290_1.jpg"
         },
         {
           "label": "spg-291",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/291_1.jpg"
         },
         {
           "label": "spg-292",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/292_1.jpg"
         }
       ]
     },
@@ -961,22 +1014,26 @@
         {
           "label": "SPG-311",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/311_1.jpg"
         },
         {
           "label": "SPG-312",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/312_1.jpg"
         },
         {
           "label": "SPG-313",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/313_1.jpg"
         },
         {
           "label": "SPG-314",
           "price": 539,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/314_1.jpg"
         }
       ]
     },
@@ -1014,22 +1071,26 @@
         {
           "label": "spg-319",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/319_1.jpg"
         },
         {
           "label": "spg-320",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/320_1.jpg"
         },
         {
           "label": "spg-321",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/321_1.jpg"
         },
         {
           "label": "spg-322",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/322_1.jpg"
         }
       ]
     },
@@ -1067,22 +1128,26 @@
         {
           "label": "spg-332",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/332_1.jpg"
         },
         {
           "label": "spg-333",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/333_1.jpg"
         },
         {
           "label": "spg-334",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/334_1.jpg"
         },
         {
           "label": "spg-335",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/335_1.jpg"
         }
       ]
     },
@@ -1120,22 +1185,26 @@
         {
           "label": "SPG-345",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/345_01.jpg"
         },
         {
           "label": "SPG-346",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/346_01.jpg"
         },
         {
           "label": "SPG-347",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/347_01.jpg"
         },
         {
           "label": "SPG-348",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/348_01.jpg"
         }
       ]
     },
@@ -1173,22 +1242,26 @@
         {
           "label": "spg-359",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPG-359.jpg"
         },
         {
           "label": "spg-360",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPG-360.jpg"
         },
         {
           "label": "spg-361",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPG-361.jpg"
         },
         {
           "label": "SPG-362",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SPG-362.jpg"
         }
       ]
     },
@@ -1226,22 +1299,26 @@
         {
           "label": "SPG-365",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/365_01.jpg"
         },
         {
           "label": "SPG-366",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/366_01.jpg"
         },
         {
           "label": "SPG-367",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/367_01.jpg"
         },
         {
           "label": "SPG-368",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/368_01.jpg"
         }
       ]
     },
@@ -1279,22 +1356,26 @@
         {
           "label": "SPG-377",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/377_01.jpg"
         },
         {
           "label": "SPG-378",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/378_01.jpg"
         },
         {
           "label": "SPG-379",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/379_01.jpg"
         },
         {
           "label": "SPG-380",
           "price": 569,
-          "mrp": 599
+          "mrp": 599,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/380_01.jpg"
         }
       ]
     },
@@ -1332,22 +1413,26 @@
         {
           "label": "SPG-389",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/389_01.jpg"
         },
         {
           "label": "SPG-390",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/390_01.jpg"
         },
         {
           "label": "SPG-391",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/391_01.jpg"
         },
         {
           "label": "SPG-392",
           "price": 449,
-          "mrp": 499
+          "mrp": 499,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/392_01.jpg"
         }
       ]
     },
