@@ -8942,12 +8942,9 @@
       "price": 237,
       "mrp": 249,
       "weight": "1 Unit",
-      "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_56.png?v=1766490231",
+      "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/MAKEUP_FIXER_430x_04142762-3504-40d1-976c-41b7cb397a21.jpg?v=1766492657",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_56.png?v=1766490231",
-        "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/2_54.png?v=1766490234",
-        "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/3_53.png?v=1766490235",
-        "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/4_54.png?v=1766490237"
+        "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/MAKEUP_FIXER_430x_04142762-3504-40d1-976c-41b7cb397a21.jpg?v=1766492657"
       ],
       "rating": 4.8,
       "reviews": 458,
@@ -8958,7 +8955,7 @@
           "label": "1 Unit",
           "price": 237,
           "mrp": 249,
-          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_56.png?v=1766490231"
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/MAKEUP_FIXER_430x_04142762-3504-40d1-976c-41b7cb397a21.jpg?v=1766492657"
         }
       ]
     },
@@ -9910,12 +9907,12 @@
       "url": "/pn/cat-eye-gel-polish-kit",
       "name": "Cat Eye Gel Polish Kit - Professional 9D Magnetic Nail Art Set",
       "brand": "Shills Professional",
-      "price": "4499",
-      "mrp": "5999",
+      "price": 4499,
+      "mrp": 5999,
       "weight": "1 Kit (Full Collection)",
-      "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/preview_images/190be95f8b55417ea0aa79af136773da.thumbnail.0000000000.jpg?v=1772784326",
+      "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/CE48-A.jpg?v=1773229307",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/preview_images/190be95f8b55417ea0aa79af136773da.thumbnail.0000000000.jpg?v=1772784326"
+        "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/CE48-A.jpg?v=1773229307"
       ],
       "rating": "4.9",
       "reviews": "142",
@@ -9924,8 +9921,9 @@
       "variants": [
         {
           "name": "Complete 9D Collection Kit",
-          "price": "4499",
-          "mrp": "5999"
+          "price": 4499,
+          "mrp": 5999,
+          "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/CE48-A.jpg?v=1773229307"
         }
       ]
     }

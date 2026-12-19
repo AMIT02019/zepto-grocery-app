@@ -22,6 +22,64 @@
       .replace(/"/g, '&quot;');
   }
 
+  function fmtPrice(val) {
+    const num = Number(val);
+    if (!Number.isFinite(num)) return String(val || '0');
+    return num.toLocaleString('en-IN');
+  }
+
+  function matchProducts(rawQuery) {
+    const q = (rawQuery || '').trim().toLowerCase();
+    if (!q) return state.products.slice(0, 20);
+
+    const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+    const qNorm = norm(q);
+    const tokens = q.split(/\s+/).map(t => t.replace(/[^a-z0-9]/g, '')).filter(t => t.length >= 2);
+    const isGelPolishQuery = q.includes('gel polish') || q === 'gelpolish';
+    const accessoryWords = ['lamp', 'magnet', 'brush', 'file', 'filer', 'buffer', 'tip', 'tips', 'clip', 'clips', 'remover', 'wipe', 'wipes', 'holder', 'stand', 'arm', 'rest', 'tray', 'tweezer', 'nipper', 'pusher', 'cutter', 'drill', 'bit', 'bits', 'sticker', 'foil', 'glue', 'adhesive', 'practice', 'display', 'palette', 'swatch', 'cleaner', 'dusting', 'dusitng', 'desk'];
+
+    const exactPrimary = [];
+    const tokenPrimary = [];
+
+    for (const p of state.products) {
+      const name = String(p.name || '').toLowerCase();
+      const brand = String(p.brand || '').toLowerCase();
+      const section = String(p.section || '').toLowerCase();
+      const varStr = (p.variants || []).map(v => `${v.label || ''} ${v.name || ''}`).join(' ').toLowerCase();
+      const primary = `${name} ${brand} ${section} ${varStr}`;
+      const primaryCompact = norm(primary);
+      const nameCompact = norm(name);
+
+      // For "gel polish" queries, exclude hardware/accessories/tools so only polishes & sets show
+      if (isGelPolishQuery) {
+        const isAccessory = accessoryWords.some(w => new RegExp(`\\b${w}\\b`, 'i').test(name));
+        const looksLikePolish = /polish|cat\s*eye|gel\s*paint|spider\s*gel|liner\s*gel|builder\s*gel|poly\s*gel|base\s*coat|top\s*coat|spg[- ]?\d+/i.test(`${name} ${varStr}`);
+        if (isAccessory && !/set|kit|polish/i.test(name)) continue;
+        if (isAccessory && /lamp|magnet|brush|clip|tip|file|buffer|remover|wipe|arm|rest|drill|dust/i.test(name)) continue;
+        if (!looksLikePolish) continue;
+        if (primary.includes('gel polish') || primary.includes('gel nail polish') || section === 'gel polish' || section === 'cat eye & glitters') {
+          exactPrimary.push(p);
+        }
+        continue;
+      }
+
+      if (primary.includes(q) || (qNorm.length >= 3 && (primaryCompact.includes(qNorm) || nameCompact.includes(qNorm)))) {
+        exactPrimary.push(p);
+        continue;
+      }
+
+      if (tokens.length > 1) {
+        const allInPrimary = tokens.every(t => primary.includes(t) || primaryCompact.includes(t));
+        if (allInPrimary) {
+          tokenPrimary.push(p);
+        }
+      }
+    }
+
+    // Never fall back to loose description matching for product-type queries (e.g. "lipstick")
+    return [...exactPrimary, ...tokenPrimary];
+  }
+
   function saveCart() {
     localStorage.setItem('shills_cart', JSON.stringify(state.cart));
     updateCartUI();
@@ -397,14 +455,6 @@
         sub: '18th–26th December 2026 • Shop Above ₹1,999/- & receive a FREE Mystery gift!',
         cta: 'Shop Secret Santa Sale',
         url: '/cn/best-selling'
-      },
-      {
-        img: 'https://shillsprofessional.com/cdn/shop/files/Shills_Web_Banner_-_1.png?v=1790592914&width=2400',
-        mobImg: 'https://shillsprofessional.com/cdn/shop/files/Shills_Mobile_Banner_Sep_28_2026_03_01_30_PM.png?v=1790592914&width=1000',
-        title: 'Advanced De-Tan Radiance Pack',
-        sub: '15 min Ritual for a visibly brighter, more even-toned face',
-        cta: 'Shop Skincare',
-        url: '/cn/skin-care'
       },
       {
         img: 'https://shillsprofessional.com/cdn/shop/files/Shills_Web_Banner_-_2.png?v=1790592914&width=2400',
@@ -802,19 +852,6 @@
       </section>
     `;
 
-    // Partner Marketplace Channels
-    const partnersHtml = `
-      <section class="shills-partners-bar">
-        <span style="font-size: 0.78rem; font-weight: 600; color: #6b7280; text-transform: uppercase; letter-spacing: 0.04em;">Brand Reference Channels:</span>
-        <div style="display: flex; align-items: center; gap: 2rem; flex-wrap: wrap;">
-          <a href="https://shillsprofessional.com" target="_blank" rel="noopener" style="font-size: 0.8rem; font-weight: 600; color: #18181b; text-decoration: none;">shillsprofessional.com ↗</a>
-          <a href="https://www.amazon.in/s?k=shills+professional" target="_blank" rel="noopener"><img src="https://shillsprofessional.com/cdn/shop/files/pngwing.com_1.webp?height=72&v=1765284207" alt="Amazon" style="height: 24px; width: auto; object-fit: contain;" /></a>
-          <a href="https://www.flipkart.com/search?q=shills+professional" target="_blank" rel="noopener"><img src="https://shillsprofessional.com/cdn/shop/files/pngfind.com-flipkart-logo-png-3288902.webp?height=72&v=1765284198" alt="Flipkart" style="height: 24px; width: auto; object-fit: contain;" /></a>
-          <a href="https://www.zepto.com/search?query=shills+professional" target="_blank" rel="noopener"><img src="https://shillsprofessional.com/cdn/shop/files/zepto-logo.jpg?height=64&v=1786456660" alt="Zepto" style="height: 22px; width: auto; object-fit: contain; border-radius: 4px;" /></a>
-        </div>
-      </section>
-    `;
-
     state.homeContainer.innerHTML = `
       <div style="padding: 0;">
         ${bannerHtml}
@@ -827,7 +864,6 @@
         ${videoSectionHtml}
         ${reviewsHtml}
         ${faqSectionHtml}
-        ${partnersHtml}
       </div>
     `;
 
@@ -1160,7 +1196,7 @@
         }
       ],
       spotlight: {
-        tag: 'WARRANTY INCLUDED',
+        tag: 'FEATURED LAMP',
         title: 'Manicure Hand Rest UV Lamp SPN-2105',
         price: '1,899',
         mrp: '2,499',
@@ -1264,7 +1300,7 @@
       },
       promo: {
         badge: 'STUDIO GLOW',
-        title: 'Dermatologically Tested',
+        title: 'Complete Studio Routine',
         desc: 'Active botanicals and clinical actives for radiant, glass skin results.',
         cta: 'Shop Skincare →',
         url: '/cn/skin-care'
@@ -2081,14 +2117,7 @@
   function renderSearchPage(initialQuery) {
     document.title = 'Search Shills Professional Products';
     const q = (initialQuery || '').trim();
-    const normQ = q.toLowerCase().replace(/-/g, '');
-    const matched = q
-      ? state.products.filter(p => {
-          const varStr = (p.variants || []).map(v => v.label).join(' ');
-          const hay = `${p.name} ${p.brand} ${p.section} ${p.desc} ${varStr}`.toLowerCase();
-          return hay.includes(q.toLowerCase()) || hay.replace(/-/g, '').includes(normQ);
-        })
-      : state.products.slice(0, 20);
+    const matched = matchProducts(q);
 
     const html = `
       <div style="background: #ffffff; border: 1px solid #ece9f2; border-radius: 0.75rem; padding: 1.25rem; margin-bottom: 1.5rem;">
@@ -2886,10 +2915,7 @@
         dropdown.innerHTML = '';
         return;
       }
-      const matches = state.products.filter(p => {
-        const varText = (p.variants || []).map(v => v.label).join(' ');
-        return `${p.name} ${p.section} ${p.desc} ${varText}`.toLowerCase().includes(term);
-      }).slice(0, 6);
+      const matches = matchProducts(q).slice(0, 6);
 
       if (matches.length === 0) {
         dropdown.innerHTML = `<div style="padding: 14px; text-align: center; font-size: 0.8rem; color: #71717a;">No products found for "${esc(q)}"</div>`;
