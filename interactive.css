@@ -2520,6 +2520,43 @@ a[data-testid="search-bar-icon"] span {
   color: #ffffff;
   font-weight: 600;
 }
+.shills-card-swatch-dot {
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.shills-card-swatch-dot:hover {
+  transform: scale(1.22);
+}
+.shills-card-swatch-dot.active {
+  box-shadow: 0 0 0 1.5px #ffffff, 0 0 0 3px #111111;
+}
+.shills-home-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 1rem;
+}
+.shills-home-tab {
+  padding: 5px 14px;
+  border-radius: 9999px;
+  border: 1px solid #e4e4e7;
+  background: #ffffff;
+  color: #52525b;
+  font-size: 0.76rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.shills-home-tab:hover {
+  border-color: #111111;
+  color: #111111;
+}
+.shills-home-tab.active {
+  background: #111111;
+  border-color: #111111;
+  color: #ffffff;
+  font-weight: 600;
+}
 @media (max-width: 768px) {
   .shills-search-wrap {
     padding: 6px 10px;

@@ -348,7 +348,7 @@
         <div>
           <div class="zp-card-img-wrap">
             ${discount > 0 ? `<span class="zp-discount-badge">${discount}% OFF</span>` : ''}
-            <img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" />
+            <img class="zp-card-main-img" src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" />
           </div>
           <div style="display: flex; align-items: center; justify-content: space-between; gap: 4px; margin-bottom: 5px;">
             <div class="shills-pro-badge" style="margin-bottom: 0;">★ SALON PRO</div>
@@ -361,18 +361,18 @@
           ${hasColorVars ? `
             <div class="shills-card-swatches-preview">
               <div class="shills-card-dots-row">
-                ${p.variants.slice(0, 5).map(v => `<span class="shills-card-swatch-dot" style="background: ${getVariantColor(v.label)}" title="${esc(v.label)}"></span>`).join('')}
+                ${p.variants.slice(0, 5).map((v, i) => `<span class="shills-card-swatch-dot ${i === 0 ? 'active' : ''}" data-card-swatch-idx="${i}" data-swatch-label="${esc(v.label)}" data-swatch-img="${esc(v.image || p.image)}" data-swatch-price="${v.price || p.price}" style="background: ${getVariantColor(v.label)}" title="${esc(v.label)} • ${esc(getShadeName(v.label))}"></span>`).join('')}
                 ${p.variants.length > 5 ? `<span class="shills-card-more-dots">+${p.variants.length - 5}</span>` : ''}
               </div>
-              <span style="font-size: 0.7rem; color: #71717a;">${esc(p.weight || '15ml')}</span>
+              <span class="zp-card-var-label" style="font-size: 0.7rem; color: #71717a;">${esc(p.weight || '15ml')}</span>
             </div>
           ` : `
-            <p style="margin: 0 0 8px 0; font-size: 0.72rem; color: #71717a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${esc(p.weight)}</p>
+            <p class="zp-card-var-label" style="margin: 0 0 8px 0; font-size: 0.72rem; color: #71717a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${esc(p.weight)}</p>
           `}
         </div>
         <div style="display: flex; align-items: center; justify-content: space-between; margin-top: auto; padding-top: 6px;">
           <div>
-            <span style="font-weight: 700; font-size: 0.92rem; color: #111111; letter-spacing: -0.01em;">₹${p.price}</span>
+            <span class="zp-card-price-val" style="font-weight: 700; font-size: 0.92rem; color: #111111; letter-spacing: -0.01em;">₹${p.price}</span>
             ${p.mrp > p.price ? `<span style="font-size: 0.72rem; color: #a1a1aa; text-decoration: line-through; margin-left: 4px;">₹${p.mrp}</span>` : ''}
           </div>
           <div class="zp-cta-slot" data-slot-url="${esc(p.url)}" data-full="0" style="display: contents;">
@@ -390,21 +390,24 @@
 
     const banners = [
       {
-        img: '/assets/banners/black-friday-sale.jpg',
-        title: 'Black Friday to Cyber Monday Sale',
-        sub: 'Shop More. Save More. 5% to 25% OFF site-wide on salon essentials!',
-        cta: 'Shop Mega Sale',
+        img: 'https://shillsprofessional.com/cdn/shop/files/Chrismas_Banner.jpg?v=1797535144&width=2400',
+        mobImg: 'https://shillsprofessional.com/cdn/shop/files/Chrismas_Banner_Mob_View.jpg?v=1797535144&width=1000',
+        title: 'Secret Santa Sale - Free Mystery Gift Above ₹1,999',
+        sub: '18th–26th December 2026 • Shop Above ₹1,999/- & receive a FREE Mystery gift!',
+        cta: 'Shop Secret Santa Sale',
         url: '/cn/best-selling'
       },
       {
         img: 'https://shillsprofessional.com/cdn/shop/files/Shills_Web_Banner_-_1.png?v=1790592914&width=2400',
-        title: 'UV/LED Gel Polish Collection',
-        sub: 'Over 120+ vibrant shades with 21-day chip-free salon shine',
-        cta: 'Shop Gel Polish',
-        url: '/cn/gel-polish'
+        mobImg: 'https://shillsprofessional.com/cdn/shop/files/Shills_Mobile_Banner_Sep_28_2026_03_01_30_PM.png?v=1790592914&width=1000',
+        title: 'Advanced De-Tan Radiance Pack',
+        sub: '15 min Ritual for a visibly brighter, more even-toned face',
+        cta: 'Shop Skincare',
+        url: '/cn/skin-care'
       },
       {
         img: 'https://shillsprofessional.com/cdn/shop/files/Shills_Web_Banner_-_2.png?v=1790592914&width=2400',
+        mobImg: 'https://shillsprofessional.com/cdn/shop/files/Shills_Mobile_Banner_Sep_28_2026_03_00_53_PM.png?v=1790592914&width=1000',
         title: 'Professional Cat Eye & Glitters',
         sub: 'Magical 9D magnetic effects for stunning nail artistry',
         cta: 'Explore Cat Eye',
@@ -412,8 +415,9 @@
       },
       {
         img: 'https://shillsprofessional.com/cdn/shop/files/Shills_Web_Banner_-_3.png?v=1790592914&width=2400',
+        mobImg: 'https://shillsprofessional.com/cdn/shop/files/Shills_Mobile_Banner_Sep_28_2026_02_59_01_PM.png?v=1790592914&width=1000',
         title: 'Pro Nail Extensions & Lamps',
-        sub: 'Salon-grade UV/LED lamps, tips & builder gels delivered in minutes',
+        sub: 'Salon-grade UV/LED lamps, tips & builder gels',
         cta: 'View Nail Tools',
         url: '/cn/nail-lamp'
       }
@@ -424,7 +428,10 @@
         <div class="shills-slide-track" id="homeSlideTrack">
           ${banners.map(b => `
             <div class="shills-slide-item" data-spa-nav="${esc(b.url)}">
-              <img src="${esc(b.img)}" alt="${esc(b.title)}" />
+              <picture>
+                ${b.mobImg ? `<source media="(max-width: 768px)" srcset="${esc(b.mobImg)}" />` : ''}
+                <img src="${esc(b.img)}" alt="${esc(b.title)}" />
+              </picture>
             </div>
           `).join('')}
         </div>
@@ -631,20 +638,32 @@
     const bottomSections = ['Skincare', 'Makeup'];
 
     const renderSec = (secName) => {
-      const items = state.products.filter(p => p.section === secName).slice(0, 6);
+      const allSecItems = state.products.filter(p => p.section === secName);
+      const items = allSecItems.slice(0, 6);
       if (items.length === 0) return '';
       const catObj = state.categories.find(c => c.name === secName);
       const secUrl = catObj ? catObj.url : `/cn/${secName.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
+      const isGel = secName === 'Gel Polish';
       return `
         <section style="margin-bottom: 2.5rem;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
             <div>
               <h3 style="margin: 0; font-size: 1.15rem; font-weight: 600; color: #111111; letter-spacing: -0.015em;">${esc(secName)}</h3>
               <p style="margin: 2px 0 0 0; font-size: 0.78rem; color: #71717a;">High-performance professional formulas</p>
             </div>
-            <a href="${esc(secUrl)}" data-spa-nav="${esc(secUrl)}" style="color: #3c006b; font-weight: 600; font-size: 0.82rem; text-decoration: none;">View All (${state.products.filter(p => p.section === secName).length}) ›</a>
+            <a href="${esc(secUrl)}" data-spa-nav="${esc(secUrl)}" style="color: #3c006b; font-weight: 600; font-size: 0.82rem; text-decoration: none;">View All (${allSecItems.length}) ›</a>
           </div>
-          <div class="zp-prod-grid">
+          ${isGel ? `
+            <div class="shills-home-tabs" id="homeGelTabs">
+              <button type="button" class="shills-home-tab active" data-gel-tab="all">All Shades</button>
+              <button type="button" class="shills-home-tab" data-gel-tab="solid">Solid Colors</button>
+              <button type="button" class="shills-home-tab" data-gel-tab="glitter">Glitter &amp; Sparkle</button>
+              <button type="button" class="shills-home-tab" data-gel-tab="cat eye">Cat Eye</button>
+              <button type="button" class="shills-home-tab" data-gel-tab="jelly">Jelly &amp; Glass</button>
+              <button type="button" class="shills-home-tab" data-gel-tab="platinum">Platinum</button>
+            </div>
+          ` : ''}
+          <div class="zp-prod-grid" ${isGel ? 'id="homeGelGrid"' : ''}>
             ${items.map(renderProductCard).join('')}
           </div>
         </section>
@@ -2497,6 +2516,46 @@
 
   function bindGlobalEvents() {
     document.addEventListener('click', (e) => {
+      const cardSwatch = e.target.closest('.shills-card-swatch-dot[data-card-swatch-idx]');
+      if (cardSwatch) {
+        e.preventDefault();
+        e.stopPropagation();
+        const card = cardSwatch.closest('.zp-card');
+        if (!card) return;
+        const idx = parseInt(cardSwatch.dataset.cardSwatchIdx, 10);
+        const prod = findProductByUrl(card.dataset.prodUrl);
+        if (prod && prod.variants && prod.variants[idx]) {
+          prod._activeVariant = prod.variants[idx];
+        }
+        card.querySelectorAll('.shills-card-swatch-dot').forEach(d => d.classList.remove('active'));
+        cardSwatch.classList.add('active');
+        const imgEl = card.querySelector('.zp-card-main-img');
+        if (imgEl && cardSwatch.dataset.swatchImg) imgEl.src = cardSwatch.dataset.swatchImg;
+        const lblEl = card.querySelector('.zp-card-var-label');
+        if (lblEl && cardSwatch.dataset.swatchLabel) lblEl.textContent = cardSwatch.dataset.swatchLabel;
+        const priceEl = card.querySelector('.zp-card-price-val');
+        if (priceEl && cardSwatch.dataset.swatchPrice) priceEl.textContent = `₹${cardSwatch.dataset.swatchPrice}`;
+        return;
+      }
+
+      const gelTab = e.target.closest('.shills-home-tab[data-gel-tab]');
+      if (gelTab) {
+        e.preventDefault();
+        const tabKey = gelTab.dataset.gelTab;
+        document.querySelectorAll('.shills-home-tab').forEach(t => t.classList.remove('active'));
+        gelTab.classList.add('active');
+        const grid = document.getElementById('homeGelGrid');
+        if (grid) {
+          const allGel = state.products.filter(p => p.section === 'Gel Polish');
+          let filtered = allGel;
+          if (tabKey === 'solid') filtered = allGel.filter(p => /soak off|color gel|pastel|neon/i.test(p.name));
+          else if (tabKey !== 'all') filtered = allGel.filter(p => `${p.name} ${p.desc}`.toLowerCase().includes(tabKey));
+          if (filtered.length === 0) filtered = allGel;
+          grid.innerHTML = filtered.slice(0, 6).map(renderProductCard).join('');
+        }
+        return;
+      }
+
       const addBtn = e.target.closest('.zp-add-btn[data-add-url]');
       if (addBtn) {
         e.preventDefault();
