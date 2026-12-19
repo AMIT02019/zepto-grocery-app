@@ -2224,8 +2224,9 @@ a[data-testid="search-bar-icon"] span {
   }
   .shills-slider-prev { left: 8px !important; }
   .shills-slider-next { right: 8px !important; }
+  footer.shills-luxury-footer,
   .shills-luxury-footer {
-    padding-bottom: 118px !important;
+    padding-bottom: 120px !important;
   }
   .shills-footer-bottom {
     flex-direction: column !important;
