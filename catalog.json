@@ -4203,7 +4203,7 @@
     },
     {
       "url": "/pn/combination-file",
-      "name": "Combination Filer",
+      "name": "Combination File",
       "brand": "Shills Professional",
       "price": 166,
       "mrp": 175,
@@ -4241,7 +4241,7 @@
     },
     {
       "url": "/pn/disposible-mini-filer-12pcs-spn-1287",
-      "name": "Disposable Mini Filer 12pcs SPN-1287",
+      "name": "Disposable Mini File 12pcs SPN-1287",
       "brand": "Shills Professional",
       "price": 89,
       "mrp": 99,
@@ -4292,7 +4292,7 @@
     },
     {
       "url": "/pn/nail-filer-racket-spn-1232",
-      "name": "Nail Filer Racket-SPN-1232",
+      "name": "Nail File Racket-SPN-1232",
       "brand": "Shills Professional",
       "price": 56,
       "mrp": 59,
@@ -4391,7 +4391,7 @@
     },
     {
       "url": "/pn/brown-filers",
-      "name": "Brown Nail Filer | Washable Banana, Diamond & Half Moon",
+      "name": "Brown Nail File | Washable Banana, Diamond & Half Moon",
       "brand": "Shills Professional",
       "price": 89,
       "mrp": 99,
@@ -4451,7 +4451,7 @@
     },
     {
       "url": "/pn/diamond-filer-spn-1380",
-      "name": "Diamond Filer SPN-1380",
+      "name": "Diamond File SPN-1380",
       "brand": "Shills Professional",
       "price": 56,
       "mrp": 59,
@@ -4748,7 +4748,7 @@
     },
     {
       "url": "/pn/nail-art-brush-set-golden-spn-6618",
-      "name": "Nail Art Brush Set Golden",
+      "name": "Salon Master Nail Art Brush Set - Golden (SPN-6618)",
       "brand": "Shills Professional",
       "price": 1899,
       "mrp": 1999,
@@ -4844,7 +4844,7 @@
     },
     {
       "url": "/pn/nail-art-brush-set-white-spn-6619",
-      "name": "Nail Art Brush set White",
+      "name": "Salon Master Nail Art Brush Set - White (SPN-6619)",
       "brand": "Shills Professional",
       "price": 1899,
       "mrp": 1999,
@@ -4868,7 +4868,7 @@
     },
     {
       "url": "/pn/nail-art-brush-set-nb-34",
-      "name": "Nail Art Brush Set",
+      "name": "Nail Art Brush Set (NB-34)",
       "brand": "Shills Professional",
       "price": 189,
       "mrp": 199,
@@ -7910,7 +7910,7 @@
       "rating": 4.8,
       "reviews": 887,
       "desc": "shills professional Prep nails, attach compatible nail tips, and condition cuticles with this Nail Prep Kit featuring dehydrator, primer, cuticle oil, and 401 Nail Glue.",
-      "section": "Face Care",
+      "section": "Nail Prep & Remover",
       "variants": [
         {
           "label": "1 Unit",
@@ -8424,10 +8424,9 @@
       "price": 224,
       "mrp": 249,
       "weight": "1 Unit",
-      "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SSP-04.jpg?v=1766508330",
+      "image": "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/MAKEUP_FIXER_430x_04142762-3504-40d1-976c-41b7cb397a21.jpg?v=1766492657",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SSP-04.jpg?v=1766508330",
-        "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/SSP-04-_2.jpg?v=1771059669"
+        "https://cdn.shopify.com/s/files/1/0696/6476/8172/files/MAKEUP_FIXER_430x_04142762-3504-40d1-976c-41b7cb397a21.jpg?v=1766492657"
       ],
       "rating": 4.8,
       "reviews": 419,
@@ -8590,7 +8589,7 @@
     },
     {
       "url": "/pn/eyelash-glue",
-      "name": "Eyelash glue",
+      "name": "Eyelash Glue (SPC-222)",
       "brand": "Shills Professional",
       "price": 330,
       "mrp": 350,
@@ -8670,7 +8669,7 @@
     },
     {
       "url": "/pn/eyelash-adhesive-clear-tone",
-      "name": "Eyelash adhesive clear tone",
+      "name": "Eyelash Adhesive Clear Tone (EG-5BC)",
       "brand": "Shills Professional",
       "price": 284,
       "mrp": 299,
@@ -9760,7 +9759,7 @@
     },
     {
       "url": "/pn/nail-grooming-filer-buffer-set",
-      "name": "Nail grooming filer & buffer set",
+      "name": "Nail grooming file & buffer set",
       "brand": "Shills Professional",
       "price": 349,
       "mrp": 394,

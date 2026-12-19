@@ -4,6 +4,7 @@
 
   const state = {
     cart: JSON.parse(localStorage.getItem('shills_cart') || '{}'),
+    couponCode: localStorage.getItem('shills_coupon') || '',
     location: localStorage.getItem('shills_location') || 'Mumbai 400001, Maharashtra',
     user: JSON.parse(localStorage.getItem('shills_user') || 'null'),
     products: [],
@@ -804,11 +805,12 @@
     // Partner Marketplace Channels
     const partnersHtml = `
       <section class="shills-partners-bar">
-        <span style="font-size: 0.85rem; font-weight: 700; color: #6b7280; text-transform: uppercase;">Official Brand Store Also On:</span>
-        <div style="display: flex; align-items: center; gap: 2.5rem; flex-wrap: wrap;">
-          <img src="https://shillsprofessional.com/cdn/shop/files/pngfind.com-flipkart-logo-png-3288902.webp?height=72&v=1765284198" alt="Flipkart" style="height: 28px; width: auto; object-fit: contain;" />
-          <img src="https://shillsprofessional.com/cdn/shop/files/pngwing.com_1.webp?height=72&v=1765284207" alt="Amazon" style="height: 28px; width: auto; object-fit: contain;" />
-          <img src="https://shillsprofessional.com/cdn/shop/files/zepto-logo.jpg?height=64&v=1786456660" alt="Zepto" style="height: 26px; width: auto; object-fit: contain; border-radius: 4px;" />
+        <span style="font-size: 0.78rem; font-weight: 600; color: #6b7280; text-transform: uppercase; letter-spacing: 0.04em;">Brand Reference Channels:</span>
+        <div style="display: flex; align-items: center; gap: 2rem; flex-wrap: wrap;">
+          <a href="https://shillsprofessional.com" target="_blank" rel="noopener" style="font-size: 0.8rem; font-weight: 600; color: #18181b; text-decoration: none;">shillsprofessional.com ↗</a>
+          <a href="https://www.amazon.in/s?k=shills+professional" target="_blank" rel="noopener"><img src="https://shillsprofessional.com/cdn/shop/files/pngwing.com_1.webp?height=72&v=1765284207" alt="Amazon" style="height: 24px; width: auto; object-fit: contain;" /></a>
+          <a href="https://www.flipkart.com/search?q=shills+professional" target="_blank" rel="noopener"><img src="https://shillsprofessional.com/cdn/shop/files/pngfind.com-flipkart-logo-png-3288902.webp?height=72&v=1765284198" alt="Flipkart" style="height: 24px; width: auto; object-fit: contain;" /></a>
+          <a href="https://www.zepto.com/search?query=shills+professional" target="_blank" rel="noopener"><img src="https://shillsprofessional.com/cdn/shop/files/zepto-logo.jpg?height=64&v=1786456660" alt="Zepto" style="height: 22px; width: auto; object-fit: contain; border-radius: 4px;" /></a>
         </div>
       </section>
     `;
@@ -1019,8 +1021,8 @@
       },
       promo: {
         badge: 'SALON FORMULA',
-        title: 'Chip-Free 21-Day Wear',
-        desc: 'Engineered with premium European resins for maximum adhesion, self-leveling glide, and salon gloss.',
+        title: 'Professional Gel System',
+        desc: 'Engineered for smooth self-leveling glide, rich pigment payoff, and studio-grade gloss.',
         cta: 'Shop Gel Polish →',
         url: '/cn/gel-polish'
       }
@@ -1166,9 +1168,9 @@
         url: '/cn/nail-lamp'
       },
       promo: {
-        badge: '7-DAY WARRANTY',
+        badge: 'DUAL UV/LED',
         title: 'Even 360° Flash Curing',
-        desc: 'Engineered with dual optical wavelengths (365nm+405nm) to eliminate dead curing zones.',
+        desc: 'Engineered with dual optical wavelengths (365nm+405nm) for fast, even gel curing.',
         cta: 'View All Lamps →',
         url: '/cn/nail-lamp'
       }
@@ -1713,22 +1715,22 @@
           </div>
 
           <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; margin-top: 1rem;">
-            <div style="background: #faf8fc; border: 1px solid #ece9f2; border-radius: 0.5rem; padding: 0.65rem; text-align: center; font-size: 0.74rem; color: #374151; font-weight: 500;">✓ 100% Authentic Shills</div>
-            <div style="background: #faf8fc; border: 1px solid #ece9f2; border-radius: 0.5rem; padding: 0.65rem; text-align: center; font-size: 0.74rem; color: #374151; font-weight: 500;">↺ Certified Salon Grade</div>
+            <div style="background: #faf8fc; border: 1px solid #ece9f2; border-radius: 0.5rem; padding: 0.65rem; text-align: center; font-size: 0.74rem; color: #374151; font-weight: 500;">✓ Concept Product Preview</div>
+            <div style="background: #faf8fc; border: 1px solid #ece9f2; border-radius: 0.5rem; padding: 0.65rem; text-align: center; font-size: 0.74rem; color: #374151; font-weight: 500;">↺ Salon Catalog Showcase</div>
           </div>
         </div>
 
         <div>
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px;">
             <a href="${esc(catUrl)}" data-spa-nav="${esc(catUrl)}" style="display: inline-block; font-size: 0.72rem; font-weight: 600; color: #701a75; text-transform: uppercase; letter-spacing: 0.08em; text-decoration: none;">${esc(prod.brand)} ›</a>
-            <span class="shills-pro-badge" style="margin: 0; font-size: 8.5px; padding: 3px 8px;">★ CERTIFIED SALON GRADE</span>
+            <span class="shills-pro-badge" style="margin: 0; font-size: 8.5px; padding: 3px 8px;">★ CONCEPT SHOWCASE</span>
           </div>
 
           <h1 style="font-size: 1.35rem; font-weight: 600; color: #111111; margin: 0 0 10px 0; line-height: 1.38; letter-spacing: -0.015em;">${esc(prod.name)}</h1>
 
           <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 1rem;">
             <span style="background: #ecfdf5; color: #059669; font-weight: 600; font-size: 0.8rem; padding: 3px 9px; border-radius: 6px;">★ ${prod.rating}</span>
-            <span style="font-size: 0.8rem; color: #71717a;">(${Number(prod.reviews).toLocaleString()} verified ratings)</span>
+            <span style="font-size: 0.8rem; color: #71717a;">(${Number(prod.reviews).toLocaleString()} sample ratings • illustrative)</span>
           </div>
 
           <div class="shills-pdp-variants-wrapper">
@@ -1806,7 +1808,7 @@
             <p style="margin: 0.65rem 0 0.75rem 0; font-size: 0.82rem; color: #52525b; line-height: 1.55;">${esc(prod.desc)}</p>
             <div style="display: grid; grid-template-columns: 140px 1fr; gap: 6px 12px; font-size: 0.8rem; padding-top: 0.5rem;">
               <span style="color: #71717a;">Brand</span><span style="font-weight: 600; color: #111111;">${esc(prod.brand)}</span>
-              <span style="color: #71717a;">Option</span><span style="font-weight: 600; color: #111111;">${esc(prod.weight)}</span>
+              <span style="color: #71717a;">Option</span><span id="pdpInfoOption" style="font-weight: 600; color: #111111;">${esc(variants[0].label)}</span>
               <span style="color: #71717a;">Category</span><span style="font-weight: 600; color: #111111;">${esc(prod.section)}</span>
             </div>
           </details>
@@ -1897,6 +1899,8 @@
       const mobV = document.getElementById('pdpMobileVariant');
       if (mobP) mobP.textContent = `₹${v.price}`;
       if (mobV) mobV.textContent = v.label;
+      const infoOpt = document.getElementById('pdpInfoOption');
+      if (infoOpt) infoOpt.textContent = v.label;
 
       const ctaBtn = document.querySelector(`.zp-cta-slot[data-slot-url="${prod.url}"] .zp-add-btn`);
       if (ctaBtn) {
@@ -2031,13 +2035,19 @@
       </div>
     `;
 
+    const prevY = window.scrollY;
     showSpaView(html);
+    if (state._preservePlpScroll) {
+      state._preservePlpScroll = false;
+      window.scrollTo(0, prevY);
+    }
     setActiveMenuTab(title);
 
     const sortEl = document.getElementById('zpSortSelect');
     if (sortEl) {
       sortEl.addEventListener('change', (e) => {
         state.activeSort = e.target.value;
+        state._preservePlpScroll = true;
         renderCategoryPage(catHandle, activePath);
       });
     }
@@ -2123,9 +2133,9 @@
       });
     }
     const clr = document.getElementById('zpClearSearch');
-    if (clr) clr.addEventListener('click', () => renderSearchPage(''));
+    if (clr) clr.addEventListener('click', () => navigateTo('/search'));
     document.querySelectorAll('.zp-search-chip').forEach(btn => {
-      btn.addEventListener('click', () => renderSearchPage(btn.dataset.q));
+      btn.addEventListener('click', () => navigateTo(`/search?query=${encodeURIComponent(btn.dataset.q)}`));
     });
   }
 
@@ -2447,10 +2457,12 @@
         const code = couponInp.value.trim().toUpperCase();
         if (code === 'FIRST5') {
           state.couponCode = 'FIRST5';
+          localStorage.setItem('shills_coupon', 'FIRST5');
           showToast('FIRST5 applied — 5% OFF!');
           openCartDrawer();
         } else if (!code) {
           state.couponCode = '';
+          localStorage.removeItem('shills_coupon');
           openCartDrawer();
         } else {
           showToast('Invalid code. Try FIRST5 for 5% OFF');
@@ -2662,6 +2674,7 @@
       modal.remove();
       state.cart = {};
       state.couponCode = '';
+      localStorage.removeItem('shills_coupon');
       saveCart();
 
       const successModal = document.createElement('div');
