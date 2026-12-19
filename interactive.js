@@ -459,18 +459,10 @@
       {
         img: 'https://shillsprofessional.com/cdn/shop/files/Shills_Web_Banner_-_2.png?v=1790592914&width=2400',
         mobImg: 'https://shillsprofessional.com/cdn/shop/files/Shills_Mobile_Banner_Sep_28_2026_03_00_53_PM.png?v=1790592914&width=1000',
-        title: 'Professional Cat Eye & Glitters',
-        sub: 'Magical 9D magnetic effects for stunning nail artistry',
-        cta: 'Explore Cat Eye',
-        url: '/cn/cat-eye-kit'
-      },
-      {
-        img: 'https://shillsprofessional.com/cdn/shop/files/Shills_Web_Banner_-_3.png?v=1790592914&width=2400',
-        mobImg: 'https://shillsprofessional.com/cdn/shop/files/Shills_Mobile_Banner_Sep_28_2026_02_59_01_PM.png?v=1790592914&width=1000',
-        title: 'Pro Nail Extensions & Lamps',
-        sub: 'Salon-grade UV/LED lamps, tips & builder gels',
-        cta: 'View Nail Tools',
-        url: '/cn/nail-lamp'
+        title: 'Advanced De-Tan Radiance Pack',
+        sub: '15 min Ritual for a visibly brighter, more even-toned face',
+        cta: 'Shop Skincare',
+        url: '/cn/skin-care'
       }
     ];
 
