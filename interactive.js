@@ -1265,12 +1265,12 @@
           ]
         },
         {
-          heading: 'Serums & Facial Prep',
+          heading: 'Hydration & Facial Prep',
           links: [
-            { text: 'Hyaluronic Acid Hydrating Serum', url: '/cn/face' },
-            { text: 'Niacinamide Pore Refining Elixir', url: '/cn/face' },
-            { text: 'Thermal Soothing Rose Mist', url: '/cn/face' },
-            { text: 'Gentle Cleansing Milks & Toners', url: '/cn/face' }
+            { text: 'H2O Hyaluronic Acid Hydrating Gel', url: '/pn/h2o-hyaluronic-acid-hydrating-gel' },
+            { text: 'Vitamin C Face Sheet Mask 25g', url: '/pn/vitamin-c-face-sheet-mask' },
+            { text: 'Cucumber Skin Toner 150ml', url: '/pn/cucumber-skin-toner-sest' },
+            { text: 'Face Wash 100ml', url: '/pn/face-wash-100ml' }
           ]
         },
         {
@@ -1354,7 +1354,7 @@
           heading: 'Salon Treatments',
           links: [
             { text: 'Keratin Deep Repair Hair Mask', url: '/cn/hair', badge: 'POPULAR' },
-            { text: 'Argan Oil Anti-Frizz Serum', url: '/cn/hair' },
+            { text: 'Hair Care & Styling Essentials', url: '/cn/hair' },
             { text: 'Intensive Scalp Tonic', url: '/cn/hair' }
           ]
         },
@@ -2120,7 +2120,7 @@
         </div>
         <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 0.85rem; align-items: center;">
           <span style="font-size: 0.75rem; font-weight: 700; color: #6b7280;">TRENDING:</span>
-          ${['Gel Polish', 'Cat Eye', 'Nail Lamp', 'Nail Tips', 'Brush', 'Top Coat', 'Serum', 'Lip Gloss'].map(tag => `
+          ${['Gel Polish', 'Cat Eye', 'Nail Lamp', 'Nail Tips', 'Brush', 'Top Coat', 'Vitamin C', 'Lip Gloss'].map(tag => `
             <button type="button" class="zp-search-chip" data-q="${tag}" style="background: #f3f4f6; border: none; padding: 4px 12px; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; color: #374151; cursor: pointer;">${tag}</button>
           `).join('')}
         </div>
@@ -2133,7 +2133,7 @@
       ${matched.length === 0 ? `
         <div style="text-align: center; padding: 3rem; background: #ffffff; border-radius: 0.75rem; border: 1px solid #ece9f2;">
           <p style="font-size: 1.1rem; font-weight: 600; color: #374151;">No products matched "${esc(q)}"</p>
-          <p style="color: #6b7280; font-size: 0.9rem;">Try searching for Gel Polish, Cat Eye, Lamp, Tips, or Serum.</p>
+          <p style="color: #6b7280; font-size: 0.9rem;">Try searching for Gel Polish, Cat Eye, Lamp, Tips, or Vitamin C.</p>
         </div>
       ` : `
         <div class="zp-prod-grid">
@@ -2143,6 +2143,8 @@
     `;
 
     showSpaView(html);
+    const hdrInp = document.getElementById('headerSearchInput');
+    if (hdrInp && hdrInp.value !== q) hdrInp.value = q;
     const inp = document.getElementById('zpPageSearchInput');
     if (inp) {
       inp.focus();
