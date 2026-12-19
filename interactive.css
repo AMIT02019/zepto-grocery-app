@@ -284,10 +284,11 @@ footer.RuYse {
   overflow: hidden;
 }
 .zp-pdp-img-box img {
-  max-height: 320px;
+  max-height: 340px;
   max-width: 100%;
   object-fit: contain;
-  transition: transform 0.25s ease;
+  mix-blend-mode: multiply;
+  transition: transform 0.25s ease, opacity 0.15s ease;
 }
 .zp-pdp-img-box:hover img {
   transform: scale(1.06);
@@ -1469,6 +1470,7 @@ a[data-testid="search-bar-icon"]:hover {
   max-height: 145px !important;
   max-width: 100% !important;
   object-fit: contain !important;
+  mix-blend-mode: multiply !important;
   transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
 }
 .zp-card:hover .zp-card-img-wrap img {
