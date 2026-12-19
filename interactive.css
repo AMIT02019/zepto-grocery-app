@@ -1757,13 +1757,25 @@ body {
   overscroll-behavior-y: auto;
 }
 
-/* Allow mega menu dropdown to render visibly outside tab strip */
-.PP02U, #outer-container {
+/* Allow mega menu dropdown to render visibly outside tab strip & prevent floating overlap */
+#outer-container, .XzXPq {
   overflow: visible !important;
+}
+.PP02U {
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  scrollbar-width: none;
+}
+.PP02U::-webkit-scrollbar {
+  display: none;
 }
 
 .__6E3Wm {
-  z-index: 1000 !important;
+  position: relative !important;
+  top: auto !important;
+  z-index: 9500 !important;
+  padding-top: 4px !important;
+  background: #ffffff !important;
 }
 
 .shills-menu-arrow {
