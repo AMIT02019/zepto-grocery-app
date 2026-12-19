@@ -448,29 +448,29 @@
         <div class="shills-trust-item">
           <div class="shills-trust-icon">💅</div>
           <div>
-            <h4 style="margin: 0; font-size: 0.85rem; font-weight: 600; color: #111111;">Salon-Grade Formulas</h4>
-            <p style="margin: 2px 0 0 0; font-size: 0.76rem; color: #71717a;">Trusted by 5,000+ nail studios &amp; artists</p>
+            <h4 style="margin: 0; font-size: 0.85rem; font-weight: 600; color: #111111;">Salon-Grade Range</h4>
+            <p style="margin: 2px 0 0 0; font-size: 0.76rem; color: #71717a;">Gel polishes, lamps &amp; nail care</p>
           </div>
         </div>
         <div class="shills-trust-item">
           <div class="shills-trust-icon">📦</div>
           <div>
-            <h4 style="margin: 0; font-size: 0.85rem; font-weight: 600; color: #111111;">Pan-India Shipping</h4>
-            <p style="margin: 2px 0 0 0; font-size: 0.76rem; color: #71717a;">Safe, insured dispatch to your doorstep or studio</p>
+            <h4 style="margin: 0; font-size: 0.85rem; font-weight: 600; color: #111111;">Free Shipping ₹999+</h4>
+            <p style="margin: 2px 0 0 0; font-size: 0.76rem; color: #71717a;">Use code FIRST5 for 5% OFF</p>
           </div>
         </div>
         <div class="shills-trust-item">
-          <div class="shills-trust-icon">✓</div>
+          <div class="shills-trust-icon">🎁</div>
           <div>
-            <h4 style="margin: 0; font-size: 0.85rem; font-weight: 600; color: #111111;">100% Genuine &amp; Toxin-Free</h4>
-            <p style="margin: 2px 0 0 0; font-size: 0.76rem; color: #71717a;">Direct from official Shills inventory</p>
+            <h4 style="margin: 0; font-size: 0.85rem; font-weight: 600; color: #111111;">Secret Santa Gift</h4>
+            <p style="margin: 2px 0 0 0; font-size: 0.76rem; color: #71717a;">Free mystery gift above ₹1,999</p>
           </div>
         </div>
         <div class="shills-trust-item">
-          <div class="shills-trust-icon">💬</div>
+          <div class="shills-trust-icon">✨</div>
           <div>
-            <h4 style="margin: 0; font-size: 0.85rem; font-weight: 600; color: #111111;">Dedicated Pro Support</h4>
-            <p style="margin: 2px 0 0 0; font-size: 0.76rem; color: #71717a;">Expert help for artists &amp; salon owners</p>
+            <h4 style="margin: 0; font-size: 0.85rem; font-weight: 600; color: #111111;">Concept Redesign</h4>
+            <p style="margin: 2px 0 0 0; font-size: 0.76rem; color: #71717a;">Unofficial UX demo by Amit Vishwakarma</p>
           </div>
         </div>
       </div>
@@ -739,9 +739,9 @@
     const reviewsHtml = `
       <section style="margin-bottom: 2.75rem;">
         <div style="text-align: center; max-width: 620px; margin: 0 auto 1.75rem auto;">
-          <span style="color: #701a75; font-weight: 600; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em;">Artist Feedback</span>
-          <h2 style="font-size: 1.35rem; font-weight: 600; color: #111111; margin: 0.35rem 0 0.5rem 0; letter-spacing: -0.015em;">Loved by 10,000+ Beauty Professionals</h2>
-          <p style="font-size: 0.82rem; color: #71717a; margin: 0;">Real reviews from verified salon owners, nail technicians, and freelance artists across India.</p>
+          <span style="color: #701a75; font-weight: 600; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em;">Illustrative Testimonials (Concept Demo)</span>
+          <h2 style="font-size: 1.35rem; font-weight: 600; color: #111111; margin: 0.35rem 0 0.5rem 0; letter-spacing: -0.015em;">Sample Artist Feedback</h2>
+          <p style="font-size: 0.82rem; color: #71717a; margin: 0;">Illustrative UI cards demonstrating social proof layout for salon professionals.</p>
         </div>
         <div class="shills-reviews-grid">
           ${reviews.map(r => `
@@ -767,24 +767,20 @@
     // FAQ Section
     const faqs = [
       {
-        q: 'What makes Shills Professional products salon-grade?',
-        a: 'Shills Professional formulations use high-grade European resins and pigments engineered specifically for high adhesion, vibrant color payoff, and 21+ days of chip-resistant wear under professional UV/LED lamps.'
+        q: 'What offers are currently active in this concept storefront?',
+        a: 'Use code FIRST5 in the cart drawer for 5% OFF your order, enjoy free shipping on orders above ₹999, and unlock a complimentary Secret Santa Mystery Gift on orders above ₹1,999 (18th–26th Dec).'
       },
       {
-        q: 'How long do Shills Gel Polishes need to be cured?',
-        a: 'Under a 48W or higher Shills UV/LED Nail Lamp, base coats cure in 30 seconds, color gel coats in 60 seconds, and no-wipe top coats in 60 seconds.'
+        q: 'How long do UV/LED Gel Polishes need to be cured?',
+        a: 'Under a 48W or higher UV/LED Nail Lamp, base coats typically cure in 30 seconds, color gel coats in 60 seconds, and no-wipe top coats in 60 seconds.'
       },
       {
-        q: 'Do you offer bulk/B2B pricing for salons and beauty academies?',
-        a: 'Yes! We supply beauty academies, nail bars, and salon chains across India with exclusive wholesale tiers and combo kits. You can connect via our Pro Support.'
+        q: 'Is this the official Shills Professional website?',
+        a: 'No — this is an unofficial UX/UI concept redesign built by Amit Vishwakarma for portfolio and demonstration purposes. Checkout and order placement are simulated.'
       },
       {
-        q: 'How fast is delivery?',
-        a: 'We offer instant local delivery in select metro zones and 1-3 day express courier across the rest of India with live order tracking.'
-      },
-      {
-        q: 'What is your return & exchange policy?',
-        a: 'We offer easy replacements for any transit-damaged or defective electrical appliances (lamps, drills) within 7 days of delivery.'
+        q: 'What is the shipping & return policy?',
+        a: 'Orders above ₹999 qualify for free express shipping in this demo. Full placeholder policy details are available in the footer under Policies (Concept).'
       }
     ];
 
@@ -1137,7 +1133,7 @@
           heading: 'UV/LED Curing Lamps',
           links: [
             { text: 'High-Power 48W/72W Smart Lamps', url: '/cn/nail-lamp', badge: 'PRO' },
-            { text: 'Blush Beam Smart UV Lamp', url: '/cn/nail-lamp', badge: 'FEATURED' },
+            { text: 'Smart 2.0 T2 72W UV/LED Lamp', url: '/cn/nail-lamp', badge: 'FEATURED' },
             { text: 'Portable Cordless Flash Cure Torch', url: '/cn/nail-lamp' },
             { text: 'Low-Heat Sensor Preset Lamps', url: '/cn/nail-lamp' }
           ]
@@ -1274,39 +1270,38 @@
     },
 
     'make-up': {
-      title: 'Makeup & Cosmetics',
+      title: 'Makeup',
       categoryUrl: '/cn/make-up',
       columns: [
         {
-          heading: 'Velvet Lip Collection',
+          heading: 'Face & Cheeks',
           links: [
-            { text: 'Non-Transfer Waterproof Lip Gloss', url: '/pn/non-transfer-lip-gloss', badge: 'VIRAL' },
-            { text: 'Amore Matte Long-Wear Lipstick', url: '/cn/make-up' },
-            { text: 'Precision Lip Definer Liners', url: '/cn/make-up' },
-            { text: 'Hydrating Peptide Lip Treatment', url: '/cn/make-up' }
+            { text: 'Velvet Liquid Blusher', url: '/cn/face', badge: 'POPULAR' },
+            { text: 'Perfecting Loose Powder', url: '/cn/face' },
+            { text: 'Complete Coverage Concealer', url: '/cn/face' },
+            { text: 'Makeup Setting & Fixer Sprays', url: '/cn/make-up' }
           ]
         },
         {
-          heading: 'Base & Face Artistry',
+          heading: 'Lips & Gloss',
           links: [
-            { text: 'Amore Matte Full Coverage Foundation', url: '/cn/make-up', badge: 'PRO' },
-            { text: 'HD Highlighter Glow Palette', url: '/cn/make-up' },
-            { text: 'Stainless Steel Mixing Palette', url: '/cn/make-up' },
-            { text: 'All-Day Makeup Fixer Spray', url: '/cn/make-up' }
+            { text: 'Non-Transfer Waterproof Lip Gloss', url: '/pn/non-transfer-lip-gloss', badge: 'VIRAL' },
+            { text: 'Hydrating Lip Care', url: '/cn/make-up' }
           ]
         },
         {
           heading: 'Eye Artistry & Lashes',
           links: [
-            { text: 'Aqua Resist Waterproof Bold Kajal', url: '/cn/make-up' },
-            { text: 'Liquid Glitter Sparkle Eyeshadow', url: '/cn/make-up' },
-            { text: 'Lash Luxury Glue & Remover Set', url: '/cn/make-up' }
+            { text: 'Aqua Resist Waterproof Kajal', url: '/cn/make-up' },
+            { text: 'Eyeshadow & Shimmer Palettes', url: '/cn/make-up' },
+            { text: 'Lash & Luxury Glue & Cleanser', url: '/cn/make-up' },
+            { text: 'Makeup Brushes & Blenders', url: '/cn/make-up' }
           ]
         }
       ],
       spotlight: {
         tag: 'FAN FAVORITE',
-        title: 'Non-Transfer Lip Gloss (All Day)',
+        title: 'Non-Transfer Lip Gloss',
         price: '404',
         mrp: '449',
         image: 'https://cdn.shopify.com/s/files/1/0696/6476/8172/files/1_8f60779d-24ae-4bc5-9a41-87133278dd33.jpg?v=1766489125',
@@ -1315,7 +1310,7 @@
       promo: {
         badge: 'REFINED BEAUTY',
         title: 'Timeless Elegance Collection',
-        desc: 'Weightless high-pigment formulas engineered for high-definition photography and bridal wear.',
+        desc: 'Weightless high-pigment formulas engineered for studio photography and everyday glam.',
         cta: 'Shop Makeup →',
         url: '/cn/make-up'
       }
@@ -1382,17 +1377,17 @@
         {
           heading: 'Promotions & Combos',
           links: [
-            { text: 'Black Friday Deals (Up to 25% OFF)', url: '/cn/best-selling', badge: 'SALE' },
-            { text: 'Pro Starter Combos for Academies', url: '/cn/best-selling' },
+            { text: 'Secret Santa Gift (Orders ₹1,999+)', url: '/cn/best-selling', badge: 'GIFT' },
+            { text: '5% Off First Order (Code: FIRST5)', url: '/cn/best-selling', badge: 'FIRST5' },
             { text: 'Free Shipping on Orders ₹999+', url: '/cn/best-selling' }
           ]
         },
         {
-          heading: 'Salon Guarantees',
+          heading: 'Concept Storefront',
           links: [
-            { text: '100% Genuine Certified Stock', url: '/cn/best-selling' },
-            { text: 'Bulk Salon Pricing Orders', url: '/cn/best-selling' },
-            { text: '7-Day Replacement Guarantee', url: '/cn/best-selling' }
+            { text: 'All 308 Products', url: '/cn/all-products' },
+            { text: 'FAQ & Offer Terms', url: '/pages/faq' },
+            { text: 'About This Concept', url: '/pages/about' }
           ]
         }
       ],
@@ -1445,12 +1440,24 @@
         return;
       }
 
+      const catObj = state.categories.find(c => c.url === data.categoryUrl || c.handle === id);
+      const catName = catObj ? catObj.name : (data.title || id);
       const catProducts = state.products.filter(p =>
-        p.section.toLowerCase() === (data.title || '').toLowerCase() ||
-        p.section.toLowerCase().includes(id.replace('-', ' '))
+        p.section.toLowerCase() === catName.toLowerCase() ||
+        p.section.toLowerCase() === (data.title || '').toLowerCase()
       );
+      const liveSpotProd = (data.spotlight && findProductByUrl(data.spotlight.url)) || catProducts[0] || null;
+      const spot = liveSpotProd ? {
+        tag: (data.spotlight && data.spotlight.tag) || 'FEATURED',
+        title: liveSpotProd.name,
+        price: liveSpotProd.price,
+        mrp: liveSpotProd.mrp > liveSpotProd.price ? liveSpotProd.mrp : null,
+        image: liveSpotProd.image,
+        url: liveSpotProd.url
+      } : data.spotlight;
+
       const trendingItems = (catProducts.length ? catProducts : state.products)
-        .filter(p => !data.spotlight || p.url !== data.spotlight.url)
+        .filter(p => !spot || p.url !== spot.url)
         .slice(0, 3);
 
       root.innerHTML = `
@@ -1473,19 +1480,19 @@
               </div>
             `).join('')}
 
-            ${data.spotlight ? `
-              <div class="shills-mega-spotlight-card" data-spa-nav="${esc(data.spotlight.url)}" style="grid-row: span 2;">
+            ${spot ? `
+              <div class="shills-mega-spotlight-card" data-spa-nav="${esc(spot.url)}" style="grid-row: span 2;">
                 <div>
-                  <div class="shills-spotlight-badge">★ ${esc(data.spotlight.tag)}</div>
+                  <div class="shills-spotlight-badge">★ ${esc(spot.tag)}</div>
                   <div class="shills-spotlight-img-wrap">
-                    <img src="${esc(data.spotlight.image)}" alt="${esc(data.spotlight.title)}" loading="lazy" />
+                    <img src="${esc(spot.image)}" alt="${esc(spot.title)}" loading="lazy" />
                   </div>
-                  <div class="shills-spotlight-title" title="${esc(data.spotlight.title)}">${esc(data.spotlight.title)}</div>
+                  <div class="shills-spotlight-title" title="${esc(spot.title)}">${esc(spot.title)}</div>
                 </div>
                 <div class="shills-spotlight-footer">
                   <div>
-                    <span class="shills-spotlight-price">₹${esc(data.spotlight.price)}</span>
-                    ${data.spotlight.mrp ? `<span class="shills-spotlight-mrp">₹${esc(data.spotlight.mrp)}</span>` : ''}
+                    <span class="shills-spotlight-price">₹${esc(spot.price)}</span>
+                    ${spot.mrp ? `<span class="shills-spotlight-mrp">₹${esc(spot.mrp)}</span>` : ''}
                   </div>
                   <button type="button" class="shills-spotlight-btn">Shop Now</button>
                 </div>
@@ -1523,14 +1530,14 @@
 
           <div class="shills-mega-bottom-bar">
             <div class="shills-mega-trust-badges">
-              <span class="shills-mega-trust-tag">✨ Salon-Grade Quality</span>
+              <span class="shills-mega-trust-tag">Concept Storefront</span>
               <span class="shills-mega-dot">•</span>
-              <span class="shills-mega-trust-tag">🛡️ 100% Genuine Shills</span>
+              <span class="shills-mega-trust-tag">Free Shipping ₹999+</span>
               <span class="shills-mega-dot">•</span>
-              <span class="shills-mega-trust-tag">📦 Pan-India Shipping</span>
+              <span class="shills-mega-trust-tag">Code: FIRST5</span>
             </div>
             <a href="${esc(data.categoryUrl)}" data-spa-nav="${esc(data.categoryUrl)}" class="shills-mega-view-all-btn">
-              View All ${esc(data.title)} (${state.products.filter(p => p.section === data.title || p.section.toLowerCase().includes(id.replace('-',' '))).length || '25+'}) →
+              View All ${esc(catName)} (${catProducts.length}) →
             </a>
           </div>
         </div>
@@ -1780,17 +1787,17 @@
           </div>
 
           <div class="zp-offers-box">
-            <div style="font-size: 0.78rem; font-weight: 600; color: #4c1d95; margin-bottom: 4px; letter-spacing: 0.01em;">🏷️ Shills Pro Offers</div>
-            <div style="font-size: 0.76rem; color: #5b21b6;">• Use code <strong>SHILLS10</strong> for flat 10% instant discount on orders above ₹999</div>
-            <div style="font-size: 0.76rem; color: #5b21b6; margin-top: 2px;">• Free express delivery unlocked on orders above ₹499</div>
+            <div style="font-size: 0.78rem; font-weight: 600; color: #4c1d95; margin-bottom: 4px; letter-spacing: 0.01em;">🏷️ Active Offers (Concept Storefront)</div>
+            <div style="font-size: 0.76rem; color: #5b21b6;">• Use code <strong>FIRST5</strong> in cart for 5% instant discount</div>
+            <div style="font-size: 0.76rem; color: #5b21b6; margin-top: 2px;">• Free express shipping above ₹999 • Secret Santa Gift above ₹1,999</div>
           </div>
 
           <div style="background: #faf9fc; border: 1px solid #ece9f2; border-radius: 0.75rem; padding: 1rem; margin-bottom: 1rem;">
-            <h3 style="margin: 0 0 0.65rem 0; font-size: 0.85rem; font-weight: 600; color: #111111;">Why shop Shills Professional?</h3>
+            <h3 style="margin: 0 0 0.65rem 0; font-size: 0.85rem; font-weight: 600; color: #111111;">Concept Storefront Highlights</h3>
             <div style="display: flex; flex-direction: column; gap: 0.55rem; font-size: 0.8rem; color: #52525b;">
-              <div><strong>💅 Salon-Grade Formulas:</strong> Trusted by professional nail artists and beauty salons across India.</div>
-              <div><strong>✓ 100% Genuine Guarantee:</strong> Direct from Shills Professional official authorized inventory.</div>
-              <div><strong>🛡️ Safe &amp; Toxin-Free:</strong> Formulated according to global professional cosmetic standards.</div>
+              <div><strong>💅 Salon-Grade Catalog:</strong> Curated UV/LED gel polishes, lamps, extensions &amp; beauty essentials.</div>
+              <div><strong>📦 Express Shipping:</strong> Complimentary shipping on orders above ₹999.</div>
+              <div><strong>ℹ️ Demo Notice:</strong> Unofficial concept redesign — no real orders or payments are processed.</div>
             </div>
           </div>
 
@@ -1932,8 +1939,12 @@
 
   // --- Full Category / Listing Page (PLP) ---
   function renderCategoryPage(catHandle, activePath) {
+    const isAllProducts = catHandle === 'all-products';
     const catObj = state.categories.find(c => c.handle === catHandle || c.url === activePath);
-    const title = catObj ? catObj.name : catHandle.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+    if (!isAllProducts && !catObj) {
+      return render404Page(activePath || `/cn/${catHandle}`);
+    }
+    const title = isAllProducts ? 'All Products' : catObj.name;
     document.title = `${title} | Shills Professional`;
 
     if (state._lastCatHandle !== catHandle) {
@@ -1942,12 +1953,11 @@
       state.plpTypeFilter = 'all';
     }
 
-    let baseMatched = state.products.filter(p => p.section.toLowerCase() === title.toLowerCase());
-    if (baseMatched.length === 0) {
+    let baseMatched = isAllProducts ? [...state.products] : state.products.filter(p => p.section.toLowerCase() === title.toLowerCase());
+    if (!isAllProducts && baseMatched.length === 0) {
       const terms = catHandle.split('-').filter(t => t.length > 2);
       baseMatched = state.products.filter(p => terms.some(t => `${p.name} ${p.section} ${p.desc}`.toLowerCase().includes(t)));
     }
-    if (baseMatched.length === 0) baseMatched = [...state.products];
 
     let matched = baseMatched.filter(p => {
       if (state.plpPriceFilter === 'under-399' && p.price > 399) return false;
@@ -2061,8 +2071,13 @@
   function renderSearchPage(initialQuery) {
     document.title = 'Search Shills Professional Products';
     const q = (initialQuery || '').trim();
+    const normQ = q.toLowerCase().replace(/-/g, '');
     const matched = q
-      ? state.products.filter(p => `${p.name} ${p.brand} ${p.section} ${p.desc}`.toLowerCase().includes(q.toLowerCase()))
+      ? state.products.filter(p => {
+          const varStr = (p.variants || []).map(v => v.label).join(' ');
+          const hay = `${p.name} ${p.brand} ${p.section} ${p.desc} ${varStr}`.toLowerCase();
+          return hay.includes(q.toLowerCase()) || hay.replace(/-/g, '').includes(normQ);
+        })
       : state.products.slice(0, 20);
 
     const html = `
@@ -2074,7 +2089,7 @@
         </div>
         <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 0.85rem; align-items: center;">
           <span style="font-size: 0.75rem; font-weight: 700; color: #6b7280;">TRENDING:</span>
-          ${['Gel Polish', 'Cat Eye', 'Nail Lamp', 'Nail Tips', 'Brush', 'Top Coat', 'Serum', 'Lipstick'].map(tag => `
+          ${['Gel Polish', 'Cat Eye', 'Nail Lamp', 'Nail Tips', 'Brush', 'Top Coat', 'Serum', 'Lip Gloss'].map(tag => `
             <button type="button" class="zp-search-chip" data-q="${tag}" style="background: #f3f4f6; border: none; padding: 4px 12px; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; color: #374151; cursor: pointer;">${tag}</button>
           `).join('')}
         </div>
@@ -2126,6 +2141,92 @@
     window.scrollTo({ top: 0, behavior: 'instant' });
   }
 
+  function render404Page(badPath) {
+    document.title = '404 Page Not Found | Shills Professional Concept';
+    setActiveMenuTab('');
+    const html = `
+      <div style="max-width: 680px; margin: 3rem auto; text-align: center; background: #ffffff; border: 1px solid #ece9f2; border-radius: 16px; padding: 3rem 2rem;">
+        <div style="font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; color: #701a75; text-transform: uppercase; margin-bottom: 8px;">404 • Page Not Found</div>
+        <h1 style="font-size: 1.65rem; font-weight: 700; color: #111111; margin: 0 0 10px 0;">We couldn't find "${esc(badPath)}"</h1>
+        <p style="font-size: 0.88rem; color: #52525b; margin: 0 0 1.75rem 0; line-height: 1.55;">The product, category, or page you requested does not exist in this concept storefront.</p>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 1.75rem;">
+          <button type="button" data-spa-nav="/" style="background: #111111; color: #ffffff; border: none; border-radius: 9999px; padding: 10px 22px; font-size: 0.82rem; font-weight: 600; cursor: pointer;">Back to Home</button>
+          <button type="button" data-spa-nav="/cn/all-products" style="background: #faf8fc; color: #111111; border: 1px solid #e4e4e7; border-radius: 9999px; padding: 10px 22px; font-size: 0.82rem; font-weight: 600; cursor: pointer;">Browse All Products</button>
+          <button type="button" data-spa-nav="/search" style="background: #faf8fc; color: #111111; border: 1px solid #e4e4e7; border-radius: 9999px; padding: 10px 22px; font-size: 0.82rem; font-weight: 600; cursor: pointer;">Search Catalog</button>
+        </div>
+        <div style="border-top: 1px solid #f4f4f5; padding-top: 1.25rem;">
+          <div style="font-size: 0.74rem; font-weight: 600; color: #71717a; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 10px;">Popular Categories</div>
+          <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;">
+            <button type="button" class="shills-filter-pill" data-spa-nav="/cn/gel-polish">Gel Polish</button>
+            <button type="button" class="shills-filter-pill" data-spa-nav="/cn/cat-eye-kit">Cat Eye &amp; Glitters</button>
+            <button type="button" class="shills-filter-pill" data-spa-nav="/cn/nail-lamp">UV/LED Nail Lamps</button>
+            <button type="button" class="shills-filter-pill" data-spa-nav="/cn/skin-care">Skincare</button>
+          </div>
+        </div>
+      </div>
+    `;
+    showSpaView(html);
+  }
+
+  function renderInfoPage(slug) {
+    setActiveMenuTab('');
+    const pages = {
+      'shipping': {
+        title: 'Shipping Policy (Concept Placeholder)',
+        body: 'In this concept storefront demo, orders above ₹999 qualify for complimentary express shipping across India, while orders below ₹999 carry a flat ₹79 demo shipping fee. No real shipments are dispatched from this site.'
+      },
+      'returns': {
+        title: 'Return & Refund Policy (Concept Placeholder)',
+        body: 'This is a concept placeholder page. In a live store, unopened and unused cosmetic items are typically eligible for return or replacement within the brand’s official return window.'
+      },
+      'warranty': {
+        title: 'Appliance Warranty Info (Concept Placeholder)',
+        body: 'This is a concept placeholder page for UV/LED nail lamps and electric drills. Please refer to the official brand site (shillsprofessional.com) for authoritative warranty terms.'
+      },
+      'privacy': {
+        title: 'Privacy Policy (Concept Placeholder)',
+        body: 'This concept storefront stores your demo cart and wishlist locally in your browser (localStorage) only. No personal data, phone numbers, or payment credentials are transmitted to any backend server.'
+      },
+      'terms': {
+        title: 'Terms of Service (Concept Placeholder)',
+        body: 'This website is an unofficial UI/UX concept redesign created by Amit Vishwakarma and is not affiliated with, endorsed by, or operated by Shills Professional.'
+      },
+      'about': {
+        title: 'About This Concept Redesign',
+        body: 'Built by Amit Vishwakarma as an e-commerce UX/UI concept redesign showcasing category navigation, shade swatch previews, faceted filtering, predictive search, and responsive mobile checkout flows.'
+      },
+      'faq': {
+        title: 'FAQ & Active Demo Offer Terms',
+        body: 'Active concept storefront offers: Use code FIRST5 in the cart drawer for 5% OFF, get Free Express Shipping on orders above ₹999, and unlock a complimentary Secret Santa Mystery Gift on orders above ₹1,999 (18–26 Dec).'
+      },
+      'track-order': {
+        title: 'Track Order (Concept Demo)',
+        body: 'Order tracking is simulated in this static concept storefront because no real orders are placed or fulfilled.'
+      },
+      'contact': {
+        title: 'Contact (Reference Only)',
+        body: 'This concept demo does not provide live customer support. Official brand reference contact listed on shillsprofessional.com: customercare@shillsprofessional.com | +91 99677 64352 (Mon–Fri, 10 AM – 7 PM).'
+      }
+    };
+    const info = pages[slug];
+    if (!info) return render404Page(window.location.pathname);
+    document.title = `${info.title} | Shills Professional Concept`;
+    const html = `
+      <nav class="zp-breadcrumb">
+        <a href="/" data-spa-nav="/">Home</a>
+        <span>›</span>
+        <span style="color: #111111; font-weight: 500; font-size: 0.74rem;">${esc(info.title)}</span>
+      </nav>
+      <div style="max-width: 780px; margin: 1.5rem auto 3rem auto; background: #ffffff; border: 1px solid #ece9f2; border-radius: 16px; padding: 2.25rem;">
+        <span style="display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #701a75; background: #fdf4ff; border: 1px solid #f5d0fe; padding: 4px 10px; border-radius: 9999px; margin-bottom: 12px;">Unofficial Concept Storefront</span>
+        <h1 style="font-size: 1.5rem; font-weight: 700; color: #111111; margin: 0 0 1rem 0;">${esc(info.title)}</h1>
+        <p style="font-size: 0.92rem; color: #3f3f46; line-height: 1.7; margin: 0 0 1.75rem 0;">${esc(info.body)}</p>
+        <button type="button" data-spa-nav="/" style="background: #111111; color: #ffffff; border: none; border-radius: 9999px; padding: 10px 22px; font-size: 0.82rem; font-weight: 600; cursor: pointer;">← Back to Storefront</button>
+      </div>
+    `;
+    showSpaView(html);
+  }
+
   function handleRoute() {
     if (typeof window.closeMegaMenu === 'function') {
       window.closeMegaMenu();
@@ -2145,16 +2246,28 @@
       renderSearchPage(params.get('query') || '');
       return;
     }
+    if (path.startsWith('/policies/') || path.startsWith('/pages/')) {
+      const slug = path.split('/').filter(Boolean)[1] || '';
+      renderInfoPage(slug);
+      return;
+    }
     if (path.includes('/pn/')) {
       setActiveMenuTab('');
-      const prod = findProductByUrl(path) || state.products[0];
+      const prod = findProductByUrl(path);
+      if (!prod) {
+        render404Page(path);
+        return;
+      }
       renderProductPage(prod);
       return;
     }
-
-    const parts = path.split('/').filter(Boolean);
-    const handle = parts[1] || parts[0] || 'best-selling';
-    renderCategoryPage(handle, path);
+    if (path.startsWith('/cn/')) {
+      const parts = path.split('/').filter(Boolean);
+      const handle = parts[1] || '';
+      renderCategoryPage(handle, path);
+      return;
+    }
+    render404Page(path);
   }
 
   // --- Cart Drawer ---
@@ -2169,16 +2282,38 @@
     const count = getCartCount();
     const total = getCartTotal();
     const items = Object.values(state.cart);
+    const couponApplied = (state.couponCode || '').toUpperCase() === 'FIRST5';
+    const discountAmt = couponApplied ? Math.round(total * 0.05) : 0;
+    const afterDiscount = Math.max(0, total - discountAmt);
+    const shippingFee = total >= 999 || total === 0 ? 0 : 79;
+    const finalTotal = afterDiscount + shippingFee;
+    const shipRemain = Math.max(0, 999 - total);
+    const shipPct = Math.min(100, Math.round((total / 999) * 100));
+    const giftUnlocked = total >= 1999;
 
     drawerOverlay.innerHTML = `
       <div class="zepto-drawer">
-        <div style="padding: 1.25rem; border-bottom: 1px solid #e5e7eb; display: flex; align-items: center; justify-content: space-between;">
+        <div style="padding: 1.15rem 1.25rem; border-bottom: 1px solid #e5e7eb; display: flex; align-items: center; justify-content: space-between;">
           <div>
             <h2 style="font-size: 1.1rem; font-weight: 600; color: #111111; margin: 0; letter-spacing: -0.01em;">Your Cart</h2>
-            <p style="font-size: 0.8rem; color: #71717a; margin: 2px 0 0 0;">${count} ${count === 1 ? 'item' : 'items'} • Shills Professional</p>
+            <p style="font-size: 0.78rem; color: #71717a; margin: 2px 0 0 0;">${count} ${count === 1 ? 'item' : 'items'} • Concept Storefront</p>
           </div>
           <button type="button" id="closeCartBtn" style="background: none; border: none; font-size: 1.3rem; cursor: pointer; color: #71717a; padding: 4px;">✕</button>
         </div>
+
+        ${items.length > 0 ? `
+          <div style="padding: 0.75rem 1.25rem; background: #faf8fc; border-bottom: 1px solid #ece9f2;">
+            <div style="font-size: 0.76rem; font-weight: 600; color: ${shipRemain === 0 ? '#059669' : '#3c006b'}; margin-bottom: 6px;">
+              ${shipRemain === 0 ? '✓ FREE Express Shipping unlocked!' : `Add ₹${shipRemain} more for FREE Express Shipping (₹999+)`}
+            </div>
+            <div style="width: 100%; height: 6px; background: #e9e4f2; border-radius: 9999px; overflow: hidden;">
+              <div style="width: ${shipPct}%; height: 100%; background: ${shipRemain === 0 ? '#10b981' : '#701a75'}; transition: width 0.25s;"></div>
+            </div>
+            <div style="font-size: 0.72rem; color: #52525b; margin-top: 6px;">
+              ${giftUnlocked ? '🎁 Secret Santa Mystery Gift unlocked (Order ₹1,999+)!' : `Add ₹${1999 - total} more for a FREE Secret Santa Mystery Gift`}
+            </div>
+          </div>
+        ` : ''}
 
         <div style="flex: 1; overflow-y: auto; padding: 1.25rem;">
           ${items.length === 0 ? `
@@ -2196,30 +2331,54 @@
                   <div style="flex: 1; min-width: 0;">
                     <h4 style="font-size: 0.82rem; font-weight: 500; color: #18181b; margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.35;">${esc(it.name)}</h4>
                     ${it.variantLabel ? `<div class="cart-item-variant">Variant: ${esc(it.variantLabel)}</div>` : `<p style="font-size: 0.72rem; color: #71717a; margin: 2px 0 0 0;">${esc(it.weight || '')}</p>`}
-                    <p style="font-size: 0.85rem; color: #111111; margin: 3px 0 0 0; font-weight: 700;">₹${it.price}</p>
+                    <p style="font-size: 0.82rem; color: #111111; margin: 3px 0 0 0; font-weight: 700;">₹${it.price * it.quantity} <span style="font-weight:400; font-size:0.72rem; color:#71717a;">(₹${it.price} × ${it.quantity})</span></p>
                   </div>
-                  <div class="qty-stepper">
-                    <button type="button" class="cart-minus" data-id="${esc(it.id)}">−</button>
-                    <span>${it.quantity}</span>
-                    <button type="button" class="cart-plus" data-id="${esc(it.id)}">+</button>
+                  <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px;">
+                    <button type="button" class="cart-remove-item" data-id="${esc(it.id)}" title="Remove item" style="background:none; border:none; font-size:0.75rem; color:#a1a1aa; cursor:pointer; padding:0;">✕ Remove</button>
+                    <div class="qty-stepper">
+                      <button type="button" class="cart-minus" data-id="${esc(it.id)}">−</button>
+                      <span>${it.quantity}</span>
+                      <button type="button" class="cart-plus" data-id="${esc(it.id)}">+</button>
+                    </div>
                   </div>
                 </div>
               `).join('')}
+              ${giftUnlocked ? `
+                <div style="display: flex; align-items: center; gap: 0.75rem; padding: 0.65rem 0.75rem; background: #fdf4ff; border: 1px dashed #d8b4fe; border-radius: 0.5rem;">
+                  <span style="font-size: 1.35rem;">🎁</span>
+                  <div style="flex:1;">
+                    <div style="font-size: 0.8rem; font-weight: 600; color: #581c87;">Secret Santa Mystery Gift</div>
+                    <div style="font-size: 0.7rem; color: #7e22ce;">Unlocked for orders above ₹1,999</div>
+                  </div>
+                  <span style="font-size: 0.78rem; font-weight: 700; color: #059669;">FREE</span>
+                </div>
+              ` : ''}
             </div>
 
-            <div style="margin-top: 1.5rem; background: #f9fafb; padding: 1rem; border-radius: 0.5rem; border: 1px solid #e5e7eb;">
+            <div style="margin-top: 1.25rem; display: flex; gap: 8px;">
+              <input id="cartCouponInput" type="text" placeholder="Promo code (try FIRST5)" value="${esc(state.couponCode || '')}" style="flex:1; padding: 8px 12px; border: 1px solid #d4d4d8; border-radius: 8px; font-size: 0.8rem; text-transform: uppercase;" />
+              <button type="button" id="applyCouponBtn" style="background: #111111; color: #ffffff; border: none; border-radius: 8px; padding: 8px 14px; font-size: 0.78rem; font-weight: 600; cursor: pointer;">${couponApplied ? 'Applied ✓' : 'Apply'}</button>
+            </div>
+
+            <div style="margin-top: 1rem; background: #f9fafb; padding: 1rem; border-radius: 0.5rem; border: 1px solid #e5e7eb;">
               <h4 style="font-size: 0.82rem; font-weight: 600; color: #111111; margin: 0 0 0.75rem 0; letter-spacing: 0.02em;">Bill Details</h4>
               <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: #52525b; margin-bottom: 0.35rem;">
                 <span>Subtotal</span>
                 <span>₹${total}</span>
               </div>
+              ${couponApplied ? `
+                <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: #059669; margin-bottom: 0.35rem;">
+                  <span>Coupon (FIRST5 • 5% OFF)</span>
+                  <span>−₹${discountAmt}</span>
+                </div>
+              ` : ''}
               <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: #52525b; margin-bottom: 0.35rem;">
-                <span>Express Delivery</span>
-                <span style="color: #059669; font-weight: 600;">FREE</span>
+                <span>Express Shipping</span>
+                <span style="color: ${shippingFee === 0 ? '#059669' : '#111111'}; font-weight: 600;">${shippingFee === 0 ? 'FREE' : `₹${shippingFee}`}</span>
               </div>
-              <div style="border-top: 1px dashed #e4e4e7; padding-top: 0.5rem; display: flex; justify-content: space-between; font-weight: 600; font-size: 0.95rem; color: #111111;">
+              <div style="border-top: 1px dashed #e4e4e7; padding-top: 0.5rem; display: flex; justify-content: space-between; font-weight: 700; font-size: 0.95rem; color: #111111;">
                 <span>To Pay</span>
-                <span>₹${total}</span>
+                <span>₹${finalTotal}</span>
               </div>
             </div>
           `}
@@ -2227,8 +2386,8 @@
 
         ${items.length > 0 ? `
           <div style="padding: 1.25rem; border-top: 1px solid #e5e7eb; background: #ffffff;">
-            <button type="button" id="checkoutBtn" style="width: 100%; background: #111111; color: white; border: none; padding: 0.8rem; border-radius: 9999px; font-weight: 600; font-size: 0.88rem; cursor: pointer; display: flex; justify-content: space-between; align-items: center; letter-spacing: 0.02em;">
-              <span>₹${total} • Proceed to Checkout</span>
+            <button type="button" id="checkoutBtn" style="width: 100%; background: #111111; color: white; border: none; padding: 0.8rem 1.2rem; border-radius: 9999px; font-weight: 600; font-size: 0.88rem; cursor: pointer; display: flex; justify-content: space-between; align-items: center; letter-spacing: 0.02em;">
+              <span>₹${finalTotal} • Proceed to Demo Checkout</span>
               <span>→</span>
             </button>
           </div>
@@ -2268,6 +2427,36 @@
         }
       });
     });
+
+    drawerOverlay.querySelectorAll('.cart-remove-item').forEach(b => {
+      b.addEventListener('click', () => {
+        const id = b.dataset.id;
+        if (state.cart[id]) {
+          delete state.cart[id];
+          saveCart();
+          syncInlineCartButtons(id.split('__')[0]);
+          openCartDrawer();
+        }
+      });
+    });
+
+    const applyBtn = drawerOverlay.querySelector('#applyCouponBtn');
+    const couponInp = drawerOverlay.querySelector('#cartCouponInput');
+    if (applyBtn && couponInp) {
+      applyBtn.addEventListener('click', () => {
+        const code = couponInp.value.trim().toUpperCase();
+        if (code === 'FIRST5') {
+          state.couponCode = 'FIRST5';
+          showToast('FIRST5 applied — 5% OFF!');
+          openCartDrawer();
+        } else if (!code) {
+          state.couponCode = '';
+          openCartDrawer();
+        } else {
+          showToast('Invalid code. Try FIRST5 for 5% OFF');
+        }
+      });
+    }
 
     const checkoutBtn = drawerOverlay.querySelector('#checkoutBtn');
     if (checkoutBtn) {
@@ -2361,13 +2550,17 @@
         </div>
         <div style="padding: 0 1.5rem 2rem 1.5rem;">
           <div style="width: 56px; height: 56px; background: #ffe4e9; color: #3c006b; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.75rem; margin: 0 auto 1rem auto;">💅</div>
-          <h2 style="font-size: 1.25rem; font-weight: 700; color: #111827; margin: 0 0 0.5rem 0;">Shills Professional</h2>
-          <p style="font-size: 0.85rem; color: #6b7280; margin: 0 0 1.5rem 0;">Log in or Sign up for salon pro offers and order tracking</p>
-          <div style="display: flex; border: 1px solid #d1d5db; border-radius: 0.5rem; overflow: hidden; margin-bottom: 1rem;">
-            <span style="background: #f9fafb; padding: 0.75rem 0.85rem; font-weight: 600; font-size: 0.95rem; color: #374151; border-right: 1px solid #d1d5db;">+91</span>
-            <input id="loginPhoneInput" type="tel" maxlength="10" placeholder="Enter Phone Number" style="flex: 1; border: none; outline: none; padding: 0.75rem; font-size: 0.95rem;" />
+          <h2 style="font-size: 1.25rem; font-weight: 700; color: #111827; margin: 0 0 0.35rem 0;">Concept Sign In (Demo)</h2>
+          <p style="font-size: 0.82rem; color: #6b7280; margin: 0 0 1.25rem 0;">Demo login UI only — no real OTP or account data is sent.</p>
+          <div style="display: flex; border: 1px solid #d1d5db; border-radius: 0.5rem; overflow: hidden; margin-bottom: 0.75rem;">
+            <span style="background: #f9fafb; padding: 0.75rem 0.85rem; font-weight: 600; font-size: 0.9rem; color: #374151; border-right: 1px solid #d1d5db;">+91</span>
+            <input id="loginPhoneInput" type="tel" maxlength="10" placeholder="Enter 10-digit Phone" style="flex: 1; border: none; outline: none; padding: 0.75rem; font-size: 0.9rem;" />
           </div>
-          <button type="button" id="sendOtpBtn" style="width: 100%; background: #111111; color: white; border: none; padding: 0.85rem; border-radius: 0.5rem; font-weight: 700; font-size: 1rem; cursor: pointer;">Continue with Phone</button>
+          <input id="loginEmailInput" type="email" placeholder="Or enter Email (optional)" style="width: 100%; box-sizing: border-box; border: 1px solid #d1d5db; border-radius: 0.5rem; padding: 0.72rem 0.85rem; font-size: 0.88rem; margin-bottom: 1rem;" />
+          <button type="button" id="sendOtpBtn" style="width: 100%; background: #111111; color: white; border: none; padding: 0.85rem; border-radius: 0.5rem; font-weight: 700; font-size: 0.95rem; cursor: pointer;">Continue (Demo)</button>
+          <p style="font-size: 0.72rem; color: #71717a; margin: 0.85rem 0 0 0; line-height: 1.45;">
+            By continuing, you acknowledge this is an unofficial concept demo and agree to our <a href="/policies/terms" data-spa-nav="/policies/terms" style="color:#111111; text-decoration:underline;">Terms</a> &amp; <a href="/policies/privacy" data-spa-nav="/policies/privacy" style="color:#111111; text-decoration:underline;">Privacy Policy</a>.
+          </p>
         </div>
       </div>
     `;
@@ -2401,44 +2594,59 @@
     modal.className = 'zepto-modal-overlay';
     modal.id = 'zeptoCheckoutModal';
 
+    const count = getCartCount();
     const total = getCartTotal();
+    const couponApplied = (state.couponCode || '').toUpperCase() === 'FIRST5';
+    const discountAmt = couponApplied ? Math.round(total * 0.05) : 0;
+    const shippingFee = total >= 999 || total === 0 ? 0 : 79;
+    const finalTotal = Math.max(0, total - discountAmt) + shippingFee;
 
     modal.innerHTML = `
-      <div class="zepto-modal-card" style="max-width: 480px;">
-        <div style="padding: 1.25rem; border-bottom: 1px solid #e5e7eb; display: flex; justify-content: space-between; align-items: center;">
-          <h3 style="margin: 0; font-size: 1.1rem; font-weight: 700; color: #111827;">Confirm &amp; Place Order</h3>
+      <div class="zepto-modal-card" style="max-width: 520px; max-height: 90vh; overflow-y: auto;">
+        <div style="padding: 1.15rem 1.25rem; border-bottom: 1px solid #e5e7eb; display: flex; justify-content: space-between; align-items: center;">
+          <div>
+            <h3 style="margin: 0; font-size: 1.05rem; font-weight: 700; color: #111827;">Concept Checkout (Demo Only)</h3>
+            <p style="margin: 2px 0 0 0; font-size: 0.74rem; color: #701a75; font-weight: 600;">No real orders or payments are processed</p>
+          </div>
           <button type="button" id="closeCheckoutModal" style="background: none; border: none; font-size: 1.3rem; cursor: pointer; color: #6b7280;">✕</button>
         </div>
         <div style="padding: 1.25rem;">
-          <div style="background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 0.5rem; padding: 0.75rem 1rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 8px;">
-            <span style="font-size: 1.2rem;">📦</span>
-            <div>
-              <p style="margin: 0; font-size: 0.85rem; font-weight: 700; color: #065f46;">Pan-India Express Dispatch</p>
-              <p style="margin: 0; font-size: 0.8rem; color: #047857;">Delivering to: ${esc(state.location)}</p>
-            </div>
+          <div style="background: #fdf4ff; border: 1px solid #f5d0fe; border-radius: 0.5rem; padding: 0.7rem 0.9rem; margin-bottom: 1rem; font-size: 0.78rem; color: #581c87;">
+            <strong>Concept Demo Notice:</strong> This is an unofficial UI redesign by Amit Vishwakarma. Submitting simulates an order locally without charging any card or UPI account.
           </div>
 
-          <p style="font-size: 0.85rem; font-weight: 700; color: #374151; margin: 0 0 0.5rem 0;">CHOOSE PAYMENT METHOD</p>
-          <div style="display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1.25rem;">
-            <label style="display: flex; align-items: center; gap: 8px; padding: 0.65rem; border: 1px solid #d1d5db; border-radius: 0.375rem; cursor: pointer;">
+          <p style="font-size: 0.76rem; font-weight: 700; color: #374151; margin: 0 0 0.5rem 0; text-transform: uppercase;">Shipping Details (Demo)</p>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 1rem;">
+            <input id="chkName" type="text" placeholder="Full Name" style="padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 0.82rem;" />
+            <input id="chkPhone" type="tel" placeholder="Phone Number" style="padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 0.82rem;" />
+            <input id="chkEmail" type="email" placeholder="Email Address" style="grid-column: span 2; padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 0.82rem;" />
+            <input id="chkAddress" type="text" placeholder="Street Address, City, State & Pincode" style="grid-column: span 2; padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 0.82rem;" />
+          </div>
+
+          <p style="font-size: 0.76rem; font-weight: 700; color: #374151; margin: 0 0 0.5rem 0; text-transform: uppercase;">Payment Method (Simulated)</p>
+          <div style="display: flex; gap: 8px; margin-bottom: 1rem;">
+            <label style="flex:1; display: flex; align-items: center; gap: 6px; padding: 0.6rem; border: 1px solid #d1d5db; border-radius: 6px; cursor: pointer; font-size: 0.82rem;">
               <input type="radio" name="paymethod" value="upi" checked />
-              <span style="font-size: 0.9rem; font-weight: 600;">Google Pay / PhonePe / UPI</span>
+              <span>UPI (Demo)</span>
             </label>
-            <label style="display: flex; align-items: center; gap: 8px; padding: 0.65rem; border: 1px solid #d1d5db; border-radius: 0.375rem; cursor: pointer;">
+            <label style="flex:1; display: flex; align-items: center; gap: 6px; padding: 0.6rem; border: 1px solid #d1d5db; border-radius: 6px; cursor: pointer; font-size: 0.82rem;">
               <input type="radio" name="paymethod" value="cod" />
-              <span style="font-size: 0.9rem; font-weight: 600;">Cash on Delivery (COD)</span>
+              <span>COD (Demo)</span>
             </label>
           </div>
 
-          <div style="border-top: 1px solid #e5e7eb; padding-top: 1rem; margin-bottom: 1.25rem;">
-            <div style="display: flex; justify-content: space-between; font-size: 1rem; font-weight: 800; color: #111827;">
-              <span>Total Payable</span>
-              <span>₹${total}</span>
+          <div style="background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 8px; padding: 0.85rem; margin-bottom: 1rem; font-size: 0.82rem;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 4px; color: #52525b;"><span>Items (${count})</span><span>₹${total}</span></div>
+            ${couponApplied ? `<div style="display: flex; justify-content: space-between; margin-bottom: 4px; color: #059669;"><span>FIRST5 Discount</span><span>−₹${discountAmt}</span></div>` : ''}
+            <div style="display: flex; justify-content: space-between; margin-bottom: 6px; color: #52525b;"><span>Shipping</span><span>${shippingFee === 0 ? 'FREE' : `₹${shippingFee}`}</span></div>
+            <div style="border-top: 1px dashed #d4d4d8; padding-top: 6px; display: flex; justify-content: space-between; font-size: 0.95rem; font-weight: 700; color: #111111;">
+              <span>Demo Total</span>
+              <span>₹${finalTotal}</span>
             </div>
           </div>
 
-          <button type="button" id="placeOrderFinalBtn" style="width: 100%; background: #10b981; color: white; border: none; padding: 0.85rem; border-radius: 0.5rem; font-weight: 700; font-size: 1rem; cursor: pointer;">
-            Place Order • ₹${total}
+          <button type="button" id="placeOrderFinalBtn" style="width: 100%; background: #111111; color: white; border: none; padding: 0.85rem; border-radius: 9999px; font-weight: 700; font-size: 0.92rem; cursor: pointer;">
+            Simulate Demo Order • ₹${finalTotal}
           </button>
         </div>
       </div>
@@ -2453,16 +2661,17 @@
     modal.querySelector('#placeOrderFinalBtn').addEventListener('click', () => {
       modal.remove();
       state.cart = {};
+      state.couponCode = '';
       saveCart();
 
       const successModal = document.createElement('div');
       successModal.className = 'zepto-modal-overlay';
       successModal.innerHTML = `
-        <div class="zepto-modal-card" style="text-align: center; padding: 2.5rem 1.5rem;">
-          <div style="font-size: 3.5rem; margin-bottom: 1rem;">🎉</div>
-          <h2 style="font-size: 1.4rem; font-weight: 800; color: #111827; margin: 0 0 0.5rem 0;">Order Placed Successfully!</h2>
-          <p style="font-size: 0.95rem; color: #4b5563; margin: 0 0 1.5rem 0;">Your Shills Professional order is being packed for delivery to ${esc(state.location.split(',')[0])}.</p>
-          <button type="button" id="successOkBtn" style="background: #111111; color: white; border: none; padding: 0.75rem 2rem; border-radius: 0.5rem; font-weight: 700; cursor: pointer;">Awesome, Thanks!</button>
+        <div class="zepto-modal-card" style="text-align: center; padding: 2.25rem 1.5rem;">
+          <div style="font-size: 3rem; margin-bottom: 0.75rem;">✓</div>
+          <h2 style="font-size: 1.3rem; font-weight: 700; color: #111827; margin: 0 0 0.5rem 0;">Demo Order Simulated!</h2>
+          <p style="font-size: 0.88rem; color: #4b5563; margin: 0 0 1.5rem 0;">No real payment was charged and no order was placed. Thank you for testing the Shills Professional concept redesign.</p>
+          <button type="button" id="successOkBtn" style="background: #111111; color: white; border: none; padding: 0.75rem 2rem; border-radius: 9999px; font-weight: 600; cursor: pointer;">Done</button>
         </div>
       `;
       document.body.appendChild(successModal);
@@ -2472,22 +2681,18 @@
 
   function updateCartUI() {
     const count = getCartCount();
-    const cartBtn = Array.from(document.querySelectorAll('header button')).find(b => b.textContent.includes('Cart'));
-    if (cartBtn) {
-      let badge = cartBtn.querySelector('.cart-count-badge');
-      if (!badge && count > 0) {
-        badge = document.createElement('span');
-        badge.className = 'cart-count-badge';
-        cartBtn.style.position = 'relative';
-        cartBtn.appendChild(badge);
-      }
-      if (badge) {
-        if (count > 0) {
-          badge.textContent = count;
-          badge.style.display = 'flex';
-        } else {
-          badge.style.display = 'none';
-        }
+    const badgeWrap = document.getElementById('headerCartBadgeWrap');
+    const badgeNum = document.querySelector('[data-testid="cart-items-number"]');
+    const tooltip = document.getElementById('_R_1ttbsnnl3etb_');
+    if (badgeNum) badgeNum.textContent = String(count);
+    if (badgeWrap) badgeWrap.style.display = count > 0 ? '' : 'none';
+    if (tooltip) {
+      const textNode = tooltip.firstChild;
+      const msg = count === 0 ? 'Your cart is empty.' : `You have ${count} ${count === 1 ? 'item' : 'items'} in your cart.`;
+      if (textNode && textNode.nodeType === 3) {
+        textNode.nodeValue = msg;
+      } else {
+        tooltip.textContent = msg;
       }
     }
   }
