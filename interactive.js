@@ -1403,12 +1403,36 @@
     let closeTimer = null;
     let openTimer = null;
 
+    function getMegaLinkDot(text) {
+      const t = (text || '').toLowerCase();
+      if (t.includes('cat eye') || t.includes('9d')) return 'linear-gradient(135deg, #c084fc, #6366f1, #e2e8f0)';
+      if (t.includes('glitter') || t.includes('shimmer') || t.includes('sparkle')) return 'linear-gradient(135deg, #fde68a, #f472b6, #a855f7)';
+      if (t.includes('red') || t.includes('wine') || t.includes('lip')) return '#9f1239';
+      if (t.includes('platinum') || t.includes('silver') || t.includes('chrome')) return 'linear-gradient(135deg, #f8fafc, #94a3b8)';
+      if (t.includes('gold') || t.includes('diamond')) return 'linear-gradient(135deg, #fef08a, #d97706)';
+      if (t.includes('jelly') || t.includes('glass') || t.includes('clear')) return 'linear-gradient(135deg, #fbcfe8, #ffffff)';
+      if (t.includes('matte') || t.includes('black')) return '#27272a';
+      if (t.includes('rose') || t.includes('pink') || t.includes('blush')) return '#f43f5e';
+      if (t.includes('base') || t.includes('primer') || t.includes('nude')) return '#e8beac';
+      if (t.includes('oil') || t.includes('serum') || t.includes('aloe') || t.includes('skin')) return '#10b981';
+      if (t.includes('lamp') || t.includes('uv')) return '#7c3aed';
+      return '#a855f7';
+    }
+
     function renderMegaMenu(id) {
       const data = megaMenuData[id];
       if (!data) {
         closeMegaMenu();
         return;
       }
+
+      const catProducts = state.products.filter(p =>
+        p.section.toLowerCase() === (data.title || '').toLowerCase() ||
+        p.section.toLowerCase().includes(id.replace('-', ' '))
+      );
+      const trendingItems = (catProducts.length ? catProducts : state.products)
+        .filter(p => !data.spotlight || p.url !== data.spotlight.url)
+        .slice(0, 3);
 
       root.innerHTML = `
         <div class="shills-mega-menu-panel">
@@ -1420,6 +1444,7 @@
                   ${col.links.map(link => `
                     <li>
                       <a href="${esc(link.url)}" data-spa-nav="${esc(link.url)}" class="shills-mega-link">
+                        <span class="shills-mega-link-dot" style="background: ${getMegaLinkDot(link.text)};"></span>
                         <span class="shills-mega-link-text">${esc(link.text)}</span>
                         ${link.badge ? `<span class="shills-mega-tag ${link.badge.toLowerCase().includes('sale') || link.badge.includes('%') ? 'sale' : (link.badge.toLowerCase().includes('hot') ? 'hot' : '')}">${esc(link.badge)}</span>` : ''}
                       </a>
@@ -1430,7 +1455,7 @@
             `).join('')}
 
             ${data.spotlight ? `
-              <div class="shills-mega-spotlight-card" data-spa-nav="${esc(data.spotlight.url)}">
+              <div class="shills-mega-spotlight-card" data-spa-nav="${esc(data.spotlight.url)}" style="grid-row: span 2;">
                 <div>
                   <div class="shills-spotlight-badge">★ ${esc(data.spotlight.tag)}</div>
                   <div class="shills-spotlight-img-wrap">
@@ -1449,13 +1474,30 @@
             ` : ''}
 
             ${data.promo ? `
-              <div class="shills-mega-promo-card" data-spa-nav="${esc(data.promo.url)}">
+              <div class="shills-mega-promo-card" data-spa-nav="${esc(data.promo.url)}" style="grid-row: span 2;">
                 <div>
                   <span class="shills-mega-promo-badge">${esc(data.promo.badge)}</span>
                   <div class="shills-mega-promo-title">${esc(data.promo.title)}</div>
                   <div class="shills-mega-promo-desc">${esc(data.promo.desc)}</div>
                 </div>
                 <button type="button" class="shills-mega-promo-btn">${esc(data.promo.cta)}</button>
+              </div>
+            ` : ''}
+
+            ${trendingItems.length ? `
+              <div class="shills-mega-trending-strip">
+                ${trendingItems.map(tp => `
+                  <div class="shills-mega-mini-card" data-spa-nav="${esc(tp.url)}">
+                    <img src="${esc(tp.image)}" alt="${esc(tp.name)}" loading="lazy" />
+                    <div style="flex:1; min-width:0;">
+                      <div style="font-size: 0.75rem; font-weight: 600; color: #111111; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${esc(tp.name)}</div>
+                      <div style="font-size: 0.7rem; color: #71717a; margin-top: 2px;">
+                        <strong style="color:#111111;">₹${tp.price}</strong>
+                        ${tp.variants && tp.variants.length > 1 ? ` • ${tp.variants.length} Shades` : ''}
+                      </div>
+                    </div>
+                  </div>
+                `).join('')}
               </div>
             ` : ''}
           </div>

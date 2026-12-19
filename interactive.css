@@ -1869,18 +1869,28 @@ body {
 }
 
 .shills-mega-link {
-  font-size: 0.82rem;
-  font-weight: 400;
-  color: #52525b;
+  font-size: 0.81rem;
+  font-weight: 450;
+  color: #3f3f46;
   text-decoration: none;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  padding: 2.5px 0;
-  transition: color 0.15s ease, transform 0.15s ease;
+  padding: 5px 8px;
+  margin: 0 -8px;
+  border-radius: 8px;
+  transition: color 0.15s ease, background 0.15s ease, transform 0.15s ease;
   line-height: 1.35;
-  width: 100%;
+  width: calc(100% + 16px);
+}
+
+.shills-mega-link-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 1px solid rgba(0, 0, 0, 0.12);
 }
 
 .shills-mega-link-text {
@@ -1892,8 +1902,49 @@ body {
 
 .shills-mega-link:hover {
   color: #111111;
-  font-weight: 500;
+  background: #faf6ff;
+  font-weight: 600;
   transform: translateX(3px);
+}
+
+.shills-mega-trending-strip {
+  grid-column: 1 / 4;
+  margin-top: 0.85rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid #f2eff7;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.shills-mega-mini-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #f1edf7;
+  background: #fcfbfe;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, transform 0.15s;
+  min-width: 0;
+}
+
+.shills-mega-mini-card:hover {
+  border-color: #c4b5fd;
+  background: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(60, 0, 107, 0.08);
+}
+
+.shills-mega-mini-card img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid #f0eef5;
+  flex-shrink: 0;
 }
 
 .shills-mega-tag {
