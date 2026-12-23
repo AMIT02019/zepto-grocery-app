@@ -893,7 +893,7 @@
         });
         document.querySelectorAll('#homeCatGrid .shills-cat-tile').forEach(tile => {
           const match = filter === 'all' || tile.dataset.catGroup === filter;
-          tile.style.display = match ? '' : 'none';
+          tile.classList.toggle('is-hidden', !match);
         });
       });
     });
