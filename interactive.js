@@ -523,10 +523,17 @@
       <section class="shills-cat-section">
         <div class="shills-cat-header">
           <div class="shills-cat-title-wrap">
-            <h2>Shop by Category</h2>
-            <p>Explore salon-grade nail systems, extensions, UV lamps &amp; pro beauty</p>
+            <span class="shills-cat-eyebrow">Curated Departments</span>
+            <h2>Shop by <em>Category</em></h2>
+            <p>Salon-grade nail systems, extensions, UV lamps &amp; beauty essentials</p>
           </div>
-          <a href="/cn/best-selling" data-spa-nav="/cn/best-selling" class="shills-cat-view-all">View All (16) →</a>
+          <a href="/cn/all-products" data-spa-nav="/cn/all-products" class="shills-cat-view-all">
+            <span>View All ${state.categories.length || 16} Categories</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
         </div>
         <div class="shills-cat-grid">
           ${state.categories.map(c => `

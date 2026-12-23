@@ -943,48 +943,111 @@ footer.RuYse {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
-  margin-bottom: 1.15rem;
-  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #ece9f0;
+  gap: 1.25rem;
+  position: relative;
+}
+
+.shills-cat-header::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 64px;
+  height: 2px;
+  background: #111111;
+}
+
+.shills-cat-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 0.66rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.18em !important;
+  text-transform: uppercase !important;
+  color: #701a75 !important;
+  margin-bottom: 6px !important;
+}
+
+.shills-cat-eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 18px;
+  height: 1px;
+  background: #701a75;
 }
 
 .shills-cat-title-wrap h2 {
-  font-family: 'Manrope', sans-serif !important;
-  font-size: 1.3rem !important;
-  font-weight: 600 !important;
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: clamp(1.55rem, 2.3vw, 2rem) !important;
+  font-weight: 500 !important;
   color: #111111 !important;
   letter-spacing: -0.02em !important;
+  line-height: 1.15 !important;
   margin: 0 !important;
+}
+
+.shills-cat-title-wrap h2 em {
+  font-style: italic !important;
+  font-weight: 500 !important;
+  color: #3c006b !important;
 }
 
 .shills-cat-title-wrap p {
   font-family: 'Manrope', sans-serif !important;
-  font-size: 0.82rem !important;
-  color: #71717a !important;
-  margin: 3px 0 0 0 !important;
+  font-size: 0.84rem !important;
+  color: #6b7280 !important;
+  margin: 5px 0 0 0 !important;
+  letter-spacing: 0.01em !important;
 }
 
 .shills-cat-view-all {
   font-family: 'Manrope', sans-serif !important;
-  font-size: 0.78rem !important;
-  font-weight: 600 !important;
-  color: #3c006b !important;
+  font-size: 0.72rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+  color: #111111 !important;
   text-decoration: none !important;
-  padding: 6px 14px !important;
-  border-radius: 9999px !important;
-  background: #faf5ff !important;
-  border: 1px solid #f3e8ff !important;
-  transition: all 0.2s ease !important;
+  padding: 6px 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1.5px solid #111111 !important;
+  transition: color 0.2s ease, border-color 0.2s ease !important;
   white-space: nowrap !important;
   display: inline-flex !important;
   align-items: center !important;
-  gap: 4px !important;
+  gap: 8px !important;
+  flex-shrink: 0 !important;
+}
+
+.shills-cat-view-all svg {
+  transition: transform 0.22s cubic-bezier(0.4, 0, 0.2, 1) !important;
 }
 
 .shills-cat-view-all:hover {
-  background: #3c006b !important;
-  color: #ffffff !important;
-  border-color: #3c006b !important;
-  transform: translateX(2px) !important;
+  background: transparent !important;
+  color: #701a75 !important;
+  border-color: #701a75 !important;
+  transform: none !important;
+}
+
+.shills-cat-view-all:hover svg {
+  transform: translateX(4px) !important;
+}
+
+@media (max-width: 640px) {
+  .shills-cat-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding-bottom: 0.85rem;
+  }
 }
 
 .shills-cat-grid {
