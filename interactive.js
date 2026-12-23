@@ -519,25 +519,39 @@
       </div>
     `;
 
+    const getCatGroup = (url) => {
+      if (['/cn/skin-care', '/cn/face'].includes(url)) return 'skin';
+      if (['/cn/make-up', '/cn/hair'].includes(url)) return 'beauty';
+      if (url === '/cn/best-selling') return 'bestsellers';
+      return 'nails';
+    };
+
     const catGridHtml = `
       <section class="shills-cat-section">
         <div class="shills-cat-header">
           <div class="shills-cat-title-wrap">
-            <span class="shills-cat-eyebrow">Curated Departments</span>
-            <h2>Shop by <em>Category</em></h2>
-            <p>Salon-grade nail systems, extensions, UV lamps &amp; beauty essentials</p>
+            <h2>Shop by Category</h2>
           </div>
-          <a href="/cn/all-products" data-spa-nav="/cn/all-products" class="shills-cat-view-all">
-            <span>View All ${state.categories.length || 16} Categories</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="5" y1="12" x2="19" y2="12"></line>
-              <polyline points="12 5 19 12 12 19"></polyline>
-            </svg>
-          </a>
+          <div class="shills-cat-controls">
+            <div class="shills-cat-tabs" role="tablist" aria-label="Filter categories by department">
+              <button type="button" class="shills-cat-tab active" data-cat-filter="all" role="tab" aria-selected="true">All</button>
+              <button type="button" class="shills-cat-tab" data-cat-filter="nails" role="tab" aria-selected="false">Nails</button>
+              <button type="button" class="shills-cat-tab" data-cat-filter="skin" role="tab" aria-selected="false">Skin &amp; Face</button>
+              <button type="button" class="shills-cat-tab" data-cat-filter="beauty" role="tab" aria-selected="false">Makeup &amp; Hair</button>
+            </div>
+            <span class="shills-cat-divider" aria-hidden="true"></span>
+            <a href="/cn/all-products" data-spa-nav="/cn/all-products" class="shills-cat-view-all">
+              View all
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
         </div>
-        <div class="shills-cat-grid">
+        <div class="shills-cat-grid" id="homeCatGrid">
           ${state.categories.map(c => `
-            <div class="shills-cat-tile" data-spa-nav="${esc(c.url)}">
+            <div class="shills-cat-tile" data-cat-group="${getCatGroup(c.url)}" data-spa-nav="${esc(c.url)}">
               <div class="shills-cat-img">
                 <img src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy" />
               </div>
@@ -866,9 +880,23 @@
       </div>
     `;
 
-    // Initialize Banner Carousel & Reels Slider
+    // Initialize Banner Carousel, Reels Slider & Category Tabs
     initBannerSlider(banners.length);
     initReelsSlider(reels);
+    document.querySelectorAll('.shills-cat-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        const filter = tab.dataset.catFilter;
+        document.querySelectorAll('.shills-cat-tab').forEach(t => {
+          const active = t === tab;
+          t.classList.toggle('active', active);
+          t.setAttribute('aria-selected', String(active));
+        });
+        document.querySelectorAll('#homeCatGrid .shills-cat-tile').forEach(tile => {
+          const match = filter === 'all' || tile.dataset.catGroup === filter;
+          tile.style.display = match ? '' : 'none';
+        });
+      });
+    });
   }
 
   function initBannerSlider(totalSlides) {
