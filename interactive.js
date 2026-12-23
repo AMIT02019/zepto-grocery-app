@@ -709,24 +709,32 @@
       const secUrl = catObj ? catObj.url : `/cn/${secName.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
       const isGel = secName === 'Gel Polish';
       return `
-        <section style="margin-bottom: 2.5rem;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
-            <div>
-              <h3 style="margin: 0; font-size: 1.15rem; font-weight: 600; color: #111111; letter-spacing: -0.015em;">${esc(secName)}</h3>
-              <p style="margin: 2px 0 0 0; font-size: 0.78rem; color: #71717a;">High-performance professional formulas</p>
+        <section class="shills-prod-section">
+          <div class="shills-cat-header shills-prod-header">
+            <div class="shills-cat-title-wrap">
+              <h2>${esc(secName)}</h2>
             </div>
-            <a href="${esc(secUrl)}" data-spa-nav="${esc(secUrl)}" style="color: #3c006b; font-weight: 600; font-size: 0.82rem; text-decoration: none;">View All (${allSecItems.length}) ›</a>
+            <div class="shills-cat-controls">
+              ${isGel ? `
+                <div class="shills-cat-tabs" id="homeGelTabs" role="tablist" aria-label="Filter gel polish finishes">
+                  <button type="button" class="shills-cat-tab shills-home-tab active" data-gel-tab="all" role="tab" aria-selected="true">All Shades</button>
+                  <button type="button" class="shills-cat-tab shills-home-tab" data-gel-tab="solid" role="tab" aria-selected="false">Solid Colors</button>
+                  <button type="button" class="shills-cat-tab shills-home-tab" data-gel-tab="glitter" role="tab" aria-selected="false">Glitter &amp; Sparkle</button>
+                  <button type="button" class="shills-cat-tab shills-home-tab" data-gel-tab="cat eye" role="tab" aria-selected="false">Cat Eye</button>
+                  <button type="button" class="shills-cat-tab shills-home-tab" data-gel-tab="jelly" role="tab" aria-selected="false">Jelly &amp; Glass</button>
+                  <button type="button" class="shills-cat-tab shills-home-tab" data-gel-tab="platinum" role="tab" aria-selected="false">Platinum</button>
+                </div>
+                <span class="shills-cat-divider" aria-hidden="true"></span>
+              ` : ''}
+              <a href="${esc(secUrl)}" data-spa-nav="${esc(secUrl)}" class="shills-cat-view-all">
+                View all (${allSecItems.length})
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
           </div>
-          ${isGel ? `
-            <div class="shills-home-tabs" id="homeGelTabs">
-              <button type="button" class="shills-home-tab active" data-gel-tab="all">All Shades</button>
-              <button type="button" class="shills-home-tab" data-gel-tab="solid">Solid Colors</button>
-              <button type="button" class="shills-home-tab" data-gel-tab="glitter">Glitter &amp; Sparkle</button>
-              <button type="button" class="shills-home-tab" data-gel-tab="cat eye">Cat Eye</button>
-              <button type="button" class="shills-home-tab" data-gel-tab="jelly">Jelly &amp; Glass</button>
-              <button type="button" class="shills-home-tab" data-gel-tab="platinum">Platinum</button>
-            </div>
-          ` : ''}
           <div class="zp-prod-grid" ${isGel ? 'id="homeGelGrid"' : ''}>
             ${items.map(renderProductCard).join('')}
           </div>
